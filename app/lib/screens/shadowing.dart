@@ -6,10 +6,12 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
+import 'package:speech_to_text/speech_to_text.dart' as stt;
 
 import '../app_state.dart';
 import '../common.dart';
 import '../models.dart';
+import '../pronunciation.dart';
 import '../speech_service.dart';
 
 class _ShadowItem {
@@ -47,6 +49,13 @@ class _ShadowingPageState extends State<ShadowingPage> {
   String? _takePath;
   String? _error;
   Timer? _timer;
+  final stt.SpeechToText _speech = stt.SpeechToText();
+  bool _speechReady = false;
+  bool _listening = false;
+  String _recognized = '';
+  double? _similarity;
+  String? _speechMessage;
+  bool _speechError = false;
 
   @override
   void initState() {
@@ -78,6 +87,7 @@ class _ShadowingPageState extends State<ShadowingPage> {
     unawaited(_player.stop().catchError((_) => null));
     unawaited(_player.dispose());
     unawaited(_deleteTakeFile());
+    unawaited(_speech.cancel().catchError((_) {}));
     super.dispose();
   }
 
@@ -118,6 +128,7 @@ class _ShadowingPageState extends State<ShadowingPage> {
 
   Future<void> _startRecording() async {
     if (_busy) return;
+    if (_listening) await _stopSpeech();
     setState(() {
       _busy = true;
       _error = null;
@@ -221,16 +232,118 @@ class _ShadowingPageState extends State<ShadowingPage> {
     }
   }
 
+  Future<bool> _ensureSpeech() async {
+    if (_speechReady) return true;
+    try {
+      _speechReady = await _speech.initialize(
+        onStatus: (status) {
+          if (!mounted) return;
+          if (status == 'done' || status == 'notListening') {
+            setState(() => _listening = false);
+          }
+        },
+        onError: (error) {
+          if (!mounted) return;
+          setState(() {
+            _listening = false;
+            _speechError = true;
+            _speechMessage = '语音识别错误：${error.errorMsg}';
+          });
+        },
+      );
+    } catch (_) {
+      _speechReady = false;
+    }
+    if (!_speechReady && mounted) {
+      setState(() {
+        _speechError = true;
+        _speechMessage = '当前设备没有可用的语音识别服务。可安装系统日语识别/语音包后重试；不影响听范例、录音回听与自评。';
+      });
+    }
+    return _speechReady;
+  }
+
+  Future<void> _startSpeechCheck() async {
+    if (_recording) {
+      showSnack(context, '正在录音，先停止录音再开始识别检查。');
+      return;
+    }
+    if (!await _ensureSpeech()) return;
+    try {
+      final locales = await _speech.locales();
+      final japanese = locales.where((l) => l.localeId.toLowerCase().startsWith('ja')).toList();
+      if (japanese.isEmpty) {
+        if (mounted) {
+          setState(() {
+            _speechError = true;
+            _speechMessage = '当前设备没有日语语音识别语言包。请在系统语音设置中添加日语后重试。';
+          });
+        }
+        return;
+      }
+      await _speech.listen(
+        onResult: (result) {
+          final words = result.recognizedWords.trim();
+          final score = words.isEmpty ? null : pronunciationSimilarity(_current.variant.jp, words);
+          if (!mounted) return;
+          setState(() {
+            _recognized = words;
+            _similarity = score;
+            _speechError = false;
+            _speechMessage = null;
+          });
+        },
+        listenOptions: stt.SpeechListenOptions(
+          localeId: japanese.first.localeId,
+          listenFor: const Duration(seconds: 12),
+          pauseFor: const Duration(seconds: 2),
+          partialResults: true,
+          cancelOnError: true,
+        ),
+      );
+      if (mounted) {
+        setState(() {
+          _listening = true;
+          _recognized = '';
+          _similarity = null;
+          _speechError = false;
+          _speechMessage = null;
+        });
+      }
+    } catch (_) {
+      if (mounted) {
+        setState(() {
+          _listening = false;
+          _speechError = true;
+          _speechMessage = '无法启动语音识别。请检查麦克风权限、网络和系统语音识别设置。';
+        });
+      }
+    }
+  }
+
+  Future<void> _stopSpeech() async {
+    try {
+      await _speech.stop();
+    } catch (_) {}
+    if (mounted) setState(() => _listening = false);
+  }
+
   Future<void> _switchTo(int newIndex) async {
     if (_recording) {
       await _stopRecording();
     }
+    if (_listening) await _stopSpeech();
     await _clearTake();
     if (!mounted) return;
     setState(() {
       _index = newIndex;
       _rating = widget.state.shadowingRating(_current.key);
       _error = null;
+      _recognized = '';
+      _similarity = null;
+      _speechMessage = null;
+      _speechError = false;
+      _listening = false;
     });
   }
 
@@ -385,6 +498,69 @@ class _ShadowingPageState extends State<ShadowingPage> {
                   children: [
                     Row(
                       children: [
+                        const Icon(Icons.record_voice_over_outlined, size: 19, color: kTeal),
+                        const SizedBox(width: 7),
+                        Expanded(child: Text('语音识别检查（实验）', style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800))),
+                        if (_similarity != null)
+                          Pill('字面相似度 ${(_similarity! * 100).round()}%', color: _similarity! >= 0.8 ? kTeal : kAmber),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    Text('识别出的话会与当前参考句做字面相似度比对，仅供自查；它不是声学或音素级发音评分。需要设备提供日语语音识别。',
+                        style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.45)),
+                    const SizedBox(height: 10),
+                    Wrap(
+                      spacing: 9,
+                      runSpacing: 9,
+                      children: [
+                        FilledButton.tonalIcon(
+                          onPressed: _recording
+                              ? null
+                              : () async {
+                                  if (_listening) {
+                                    await _stopSpeech();
+                                  } else {
+                                    await _startSpeechCheck();
+                                  }
+                                },
+                          icon: Icon(_listening ? Icons.stop_rounded : Icons.mic_none_rounded),
+                          label: Text(_listening ? '停止识别' : '开始识别'),
+                        ),
+                        if (_recognized.isNotEmpty)
+                          Pill('已识别 ${_recognized.runes.length} 字', color: theme.colorScheme.onSurfaceVariant),
+                      ],
+                    ),
+                    if (_recognized.isNotEmpty) ...[
+                      const SizedBox(height: 10),
+                      Text('识别结果', style: theme.textTheme.labelMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+                      const SizedBox(height: 3),
+                      Text(_recognized, style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700, height: 1.45)),
+                      if (_similarity != null) ...[
+                        const SizedBox(height: 4),
+                        Text(similarityFeedback(_similarity!),
+                            style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.4)),
+                      ],
+                    ],
+                    if (_speechMessage != null) ...[
+                      const SizedBox(height: 10),
+                      NoticeBanner(_speechMessage!, warn: _speechError),
+                    ],
+                  ],
+                ),
+              ),
+              const SizedBox(height: 14),
+              Container(
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.surface,
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: theme.colorScheme.outlineVariant.withValues(alpha: 0.7)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
                         const Icon(Icons.fact_check_outlined, size: 19, color: kTeal),
                         const SizedBox(width: 7),
                         Text('回听后自评', style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
@@ -428,7 +604,7 @@ class _ShadowingPageState extends State<ShadowingPage> {
                 ],
               ),
               const SizedBox(height: 12),
-              const NoticeBanner('隐私说明：录音只写入应用临时目录，离开本页会删除，不进入学习备份，也不会上传。跟读自评不是语音识别或发音评分；正式录音对比评测仍需后续实现。'),
+              const NoticeBanner('隐私说明：录音只写入应用临时目录，离开本页会删除，不进入学习备份，也不会上传。三档自评是主观自评；语音识别检查仅做字面相似度比对，不是音素级发音评分，识别结果也不会写入学习记录。'),
             ],
           ),
         ),

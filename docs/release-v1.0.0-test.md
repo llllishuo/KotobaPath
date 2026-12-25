@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `daabeb1eea9d643f450bfef3b308021ca4c8306bd98bae83654076b10958c921` |
-| Android | `KotobaPath-Android.apk` | `60f400486b0b22662b59fcda1345e621acb66c159e4e1890900d188530d7e630` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `810a604188f0d5f1d069fe7eaaa091618b4c0bbdc74435649e706d411dd05c3a` |
+| Android | `KotobaPath-Android.apk` | `b8504ea61d8e97f6a0d109297a2fc9d7919a4bb5b2d5dddb5c63fab3782e8a75` |
 
 校验命令（PowerShell）：
 
@@ -26,7 +26,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 13 段多轮情景对话（41 轮），支持错误反馈、隐藏中文和无字幕挑战。
 - 整句听写：只播放音频与场合线索、要求写出完整句子；支持重复播放，纳入场景语体复习与综合挑战。
 - 学习偏好实际参与计划：听力优先 → 听音/听写；键盘输入 → 回忆/听写；均衡 → 混合题型。
-- 口语跟读：听范例 / 慢速、录音、回听、三档自评（不是自动发音评分；录音离页删除、不上传）。
+- 口语跟读：听范例 / 慢速、录音、回听、三档自评（不是自动发音评分；录音离页删除、不上传）；新增实验性语音识别检查，与参考句做字面相似度比对。
 - 假名、词汇、听音、输入、语体判断、语义理解、综合与间隔复习。
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
 - WebDAV 远端备份/恢复（实验）：兼容 Nextcloud/群晖等标准 WebDAV，可测试连接、上传和恢复；密码不持久化；当前为手动整包备份，不做自动同步/冲突合并。
@@ -51,7 +51,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 ## 已知限制
 
 - 全部日语内容为 AI 种子样稿，尚未经过日语教师或母语编辑逐条审核；审校状态初始为全部 `pending`。
-- 没有语音识别、自动发音评分或声调/音节级反馈；跟读录音的实际麦克风录放需在 Windows 与 Android 真机人工验证。
+- 没有声学/音素级发音评分或声调/音节级反馈；只有实验性语音识别字面相似度。识别依赖系统语音服务与日语语言包，Windows 支持为 beta；跟读录音与识别的实际麦克风录放需在 Windows 与 Android 真机人工验证。
 - 多轮对话为固定选项反馈，不是自由角色互换、开放交流或 AI 陪练。
 - 只有本地备份与手动 WebDAV 整包备份/恢复，没有账号、后台自动云同步或自动冲突合并。
 - Android 未做真机/模拟器运行测试；Windows 已验证启动与页面渲染，但无交互式麦克风验证。
@@ -61,7 +61,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 ## 验证
 
 - `flutter analyze`：No issues found
-- `flutter test`：12 项通过
+- `flutter test`：13 项通过
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
 - `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）

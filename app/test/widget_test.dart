@@ -9,6 +9,7 @@ import 'package:kotobapath/app_state.dart';
 import 'package:kotobapath/exercises.dart';
 import 'package:kotobapath/main.dart';
 import 'package:kotobapath/models.dart';
+import 'package:kotobapath/pronunciation.dart';
 import 'package:kotobapath/screens/dialogues.dart';
 import 'package:kotobapath/screens/shadowing.dart';
 import 'package:kotobapath/screens/review_mode.dart';
@@ -117,6 +118,14 @@ void main() {
     }
   });
 
+  test('speech recognition match is textual and punctuation-tolerant', () {
+    expect(pronunciationSimilarity('持ち帰りでお願いします', '持ち帰りでお願いします。'), 1.0);
+    expect(pronunciationSimilarity('持ち帰りでお願いします', '持ち帰りでおねがいします'), lessThan(1.0));
+    expect(pronunciationSimilarity('持ち帰りでお願いします', 'ぜんぜんちがう'), lessThan(0.5));
+    expect(similarityFeedback(0.9), contains('高度接近'));
+    expect(similarityFeedback(0.2), contains('差异较大'));
+  });
+
   testWidgets('onboarding starts daily plan and all main tabs render', (tester) async {
     final state = AppState.memory(repo);
     await tester.pumpWidget(KotobaApp(repo: repo, state: state));
@@ -160,6 +169,8 @@ void main() {
     expect(find.text('口语跟读'), findsOneWidget);
     expect(find.text('听范例'), findsOneWidget);
     expect(find.text('开始录音'), findsOneWidget);
+    expect(find.text('语音识别检查（实验）'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('比较顺'), 200, scrollable: find.byType(Scrollable).first);
     await tester.tap(find.text('比较顺'));
     await tester.pump();
     expect(state.shadowingCount, 1);
