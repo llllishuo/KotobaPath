@@ -127,6 +127,14 @@ void main() {
     expect(similarityFeedback(0.2), contains('差异较大'));
   });
 
+  test('Android manifest declares network, microphone, and speech recognition', () {
+    final manifest = File('android/app/src/main/AndroidManifest.xml').readAsStringSync();
+    expect(manifest, contains('android.permission.INTERNET'));
+    expect(manifest, contains('android.permission.RECORD_AUDIO'));
+    expect(manifest, contains('android.speech.RecognitionService'));
+    expect(manifest, contains('android.intent.action.TTS_SERVICE'));
+  });
+
   testWidgets('onboarding starts daily plan and all main tabs render', (tester) async {
     final state = AppState.memory(repo);
     await tester.pumpWidget(KotobaApp(repo: repo, state: state));

@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `12400a1399f4cd048986a1b47cedefff23b0aabb23de73738327f024ab6cc752` |
-| Android | `KotobaPath-Android.apk` | `dcc66a15659c1acaf0c9c11410548b78a5fe3f3c524353c4594fafed1865829d` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `ae130e146a5c052d0ceeafee84d4b6805311408a377967df6ece3fca54072365` |
+| Android | `KotobaPath-Android.apk` | `547b0acf629ce5db961af62274603053860c983ec1491fcf10dd9b1a26562012` |
 
 校验命令（PowerShell）：
 
@@ -31,6 +31,8 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
 - WebDAV 远端备份/恢复（实验）：兼容 Nextcloud/群晖等标准 WebDAV，可测试连接、上传和恢复；新增“合并并同步”：按规则合并后写回，ETag/If-Match 并发保护（远端变化时 HTTP 412 中止）；密码不持久化；学习设置以本机为准；不是无损 CRDT，无后台自动同步。
 - 应用内审校模式（场景 200 / 对话 13 / 词汇 190，共 403 项）：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
+- Android 主 Manifest 声明 `RECORD_AUDIO` + `INTERNET`，语音识别查询与 TTS 查询；修复了 Release 版此前缺少网络权限、WebDAV/系统语音识别可能无法联网的问题。
+- 数据与隐私：见仓库 `PRIVACY.md`（本地数据、临时录音、系统语音识别、WebDAV、权限与删除方式）；正式发布前检查见 `docs/RELEASE_CHECKLIST.md`。
 - Windows 与 Android Release 构建脚本，可复现生成安装包与校验值。
 - Android 发布签名配置：当前内测 APK 使用项目本地发布密钥（证书 DN：`CN=KotobaPath, OU=Learning, O=KotobaPath, L=Beijing, ST=Beijing, C=CN`），不再是 Android Debug 证书；密钥与密码不提交仓库，需所有者离线备份。
 
@@ -55,17 +57,17 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 多轮对话为固定选项反馈，不是自由角色互换、开放交流或 AI 陪练。
 - 只有本地备份、WebDAV 手动备份/恢复与带 ETag 的尽力合并同步，没有账号、后台自动云同步、冲突询问界面或无损合并。
 - Android 未做真机/模拟器运行测试；Windows 已验证启动与页面渲染，但无交互式麦克风验证。
-- Android 已使用项目本地发布密钥内测签名，但密钥未提交、未完成离线备份与 Play 上传密钥配置；Windows 未签名；未上架应用商店，无隐私政策与多语言界面。
+- Android 已使用项目本地发布密钥内测签名，但密钥未提交、未完成离线备份与 Play 上传密钥配置；Windows 未签名；未上架应用商店；隐私说明已在仓库 `PRIVACY.md`，但尚未托管到公开 URL；无多语言界面。
 - 当前内容规模为 200 场景 / 190 词汇 / 142 假名 / 13 对话，未达到设计计划中后期 800–1200 词等目标。
 
 ## 验证
 
 - `flutter analyze`：No issues found
-- `flutter test`：16 项通过
+- `flutter test`：17 项通过
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
 - `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13、词汇 190）
-- Android APK：`aapt` 核对包名 `com.kotobapath.kotobapath`、应用名「言路 KotobaPath」、minSdk 24 / targetSdk 36、`RECORD_AUDIO` 权限、Flutter 资源与三 ABI 引擎库；`apksigner verify` 确认签名证书 DN 为 `CN=KotobaPath`
+- Android APK：`aapt` 核对包名 `com.kotobapath.kotobapath`、应用名「言路 KotobaPath」、minSdk 24 / targetSdk 36、`RECORD_AUDIO` + `INTERNET` 权限、Flutter 资源与三 ABI 引擎库；`apksigner verify` 确认签名证书 DN 为 `CN=KotobaPath`
 
 ## 反馈
 

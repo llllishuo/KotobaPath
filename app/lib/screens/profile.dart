@@ -221,7 +221,7 @@ class ProfilePage extends StatelessWidget {
               ),
             ]),
             const SizedBox(height: 14),
-            const NoticeBanner('言路 KotobaPath · 学习数据与录音（未来功能）默认本地处理；本版本不包含录音上传、账号登录或云同步。'),
+            const NoticeBanner('隐私提示：学习进度与设置默认只保存在本机；使用 WebDAV 时会把你主动选择的备份发送到你自己配置的服务器；口语识别会调用设备的系统语音服务。应用没有账号体系、统计埋点或开发者云端账户。详见项目 PRIVACY.md。'),
           ],
         ),
       ),

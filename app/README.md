@@ -3,6 +3,8 @@
 Windows / Android 日语学习应用。当前版本把“学习计划 → 场景语体学习 → 多样练习 → 间隔复习 → 本地备份”的完整学习闭环做成了可运行应用，并内置 38 个领域的种子内容。
 
 > **内容状态**：场景与词汇为 AI 编写的样稿（`0.3.0-seed`），尚未经过日语母语审校。敬语、方言、医疗、法律、灾害等场景正式发布前必须逐条复核，不能当作权威翻译或专业建议。
+>
+> **数据与隐私**：见 [PRIVACY.md](../PRIVACY.md)；正式发布前检查见 [RELEASE_CHECKLIST.md](../docs/RELEASE_CHECKLIST.md)。
 
 ## 已实现
 
@@ -83,7 +85,7 @@ storeFile=signing/kotobapath-release.jks
 
 ## 语音识别依赖
 
-口语跟读中的“语音识别检查（实验）”使用 `speech_to_text` 7.5.0。Android 已声明 `RECORD_AUDIO` 权限和 `android.speech.RecognitionService` 查询；Windows 实现仍为 beta。设备没有日语识别语言包或语音服务时，页面会给出提示并保留录音回听/自评功能；它只做字面相似度，不做音素级发音评分。
+口语跟读中的“语音识别检查（实验）”使用 `speech_to_text` 7.5.0。Android 主 Manifest 已声明 `RECORD_AUDIO`、`INTERNET` 权限与 `android.speech.RecognitionService` 查询（WebDAV 也需要 INTERNET）；Windows 实现仍为 beta。设备没有日语识别语言包或语音服务时，页面会给出提示并保留录音回听/自评功能；它只做字面相似度，不做音素级发音评分。
 
 ## 代码结构
 
@@ -134,7 +136,7 @@ python D:\Soft\KotobaPath\tools\generate_content.py
 已执行并通过：
 
 - `flutter analyze`：No issues found
-- `flutter test`：16 项测试通过（38 领域 / 200 场景 / 190 词汇 / 142 假名 / 13 段对话 41 轮、答案归一化、输入判题、整句听写、学习偏好题型组合、语音识别字面相似度、首次设置与五个主页面渲染、多轮对话选择/自由回答、跟读自评、审校默认待审与导出、场景与词汇审校保存、WebDAV 上传下载/ETag/If-Match、备份合并规则与页面渲染）
+- `flutter test`：17 项测试通过（38 领域 / 200 场景 / 190 词汇 / 142 假名 / 13 段对话 41 轮、答案归一化、输入判题、整句听写、学习偏好题型组合、语音识别字面相似度、Android Manifest 网络/录音/语音查询、首次设置与五个主页面渲染、多轮对话选择/自由回答、跟读自评、审校默认待审与导出、场景与词汇审校保存、WebDAV 上传下载/ETag/If-Match、备份合并规则与页面渲染）
 - `flutter build windows --release`：构建成功，zip 解压后窗口可启动
 - `flutter build apk --release`：构建成功（约 49 MB，当前使用项目本地发布密钥签名；若无 `android/key.properties` 则回退 Debug 签名）
 - 进度与已知差距见 [实施进度](../实施进度.md)

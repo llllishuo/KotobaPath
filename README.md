@@ -164,7 +164,7 @@ python tools/apply_review.py review/review_result.json
 | 检查 | 结果 |
 |---|---|
 | `flutter analyze` | No issues found |
-| `flutter test` | 16 项通过：内容完整性、答案归一化、输入判题、整句听写、学习偏好题型组合、语音识别字面相似度、首次设置与五个主页面、多轮对话选择/自由回答、跟读自评、审校默认待审/导出、场景与词汇审校保存、WebDAV 上传/下载/ETag/If-Match、备份合并规则与页面渲染 |
+| `flutter test` | 17 项通过：内容完整性、答案归一化、输入判题、整句听写、学习偏好题型组合、语音识别字面相似度、Android 网络/录音/语音查询 Manifest、首次设置与五个主页面、多轮对话选择/自由回答、跟读自评、审校默认待审/导出、场景与词汇审校保存、WebDAV 上传/下载/ETag/If-Match、备份合并规则与页面渲染 |
 | Windows Release | 构建成功，zip 解压后窗口可启动并响应 |
 | Android Release | 构建成功，`aapt` 核对包名、SDK、权限、资源与三 ABI 引擎库 |
 | 审校导出校验 | 全待审 JSON 验证通过：场景 200 / 对话 13 / 词汇 190 均保持 pending |
@@ -204,13 +204,15 @@ tools/                       内容生成、审校校验、发布构建脚本
 - [ ] 自动语义评估、自由角色互换、开放对话与 AI 陪练
 - [x] WebDAV 手动备份/恢复与合并同步（ETag 并发保护，非自动同步）
 - [ ] 账号、后台自动云同步、冲突询问界面与无损合并
-- [ ] Android 真机矩阵、应用商店上传/签名与上架、Windows 代码签名、隐私政策与多语言界面
+- [ ] Android 真机矩阵、应用商店上传/签名与上架、Windows 代码签名、隐私政策托管与多语言界面
 
 ## 文档
 
 - [设计与开发计划](产品设计与开发计划.md)
 - [实施进度与已知差距](实施进度.md)
 - [应用说明与手动构建](app/README.md)
+- [隐私说明](PRIVACY.md)
+- [发布前检查清单](docs/RELEASE_CHECKLIST.md)
 - [内容审校说明](review/审校说明.md)
 - [审校状态快照](review/review_status.json)
 - [Pre-release v1.0.0-test 发行说明](docs/release-v1.0.0-test.md)
