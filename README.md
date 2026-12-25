@@ -21,7 +21,7 @@
 
 > [!WARNING]
 > **这是内测预发布版。** 应用可以运行，核心学习闭环完整，但全部日语内容为 AI 种子样稿，尚未经过日语教师或母语编辑逐条审核。敬语、方言、医疗、法律、灾害等场景不能作为权威翻译或专业建议。  
-> Windows 包未签名，Android 包使用 Debug 证书签名；正式发布前仍需真机测试、正式签名与母语审校。
+> Windows 包未签名，Android 包使用项目本地发布密钥签名（内测签名密钥，未提交仓库）；正式发布前仍需真机测试、应用商店签名与母语审校。
 
 ## 下载
 
@@ -30,7 +30,7 @@
 | 平台 | 安装包 | 大小 | 说明 |
 |---|---|---:|---|
 | Windows x64 | [KotobaPath-Windows-x64.zip](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/KotobaPath-Windows-x64.zip) | 约 12 MB | 解压后运行 `kotobapath.exe`；未签名，SmartScreen 可能提示 |
-| Android | [KotobaPath-Android.apk](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/KotobaPath-Android.apk) | 约 51 MB | Android 7.0+（minSdk 24）；Debug 签名；需允许安装未知来源应用 |
+| Android | [KotobaPath-Android.apk](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/KotobaPath-Android.apk) | 约 51 MB | Android 7.0+（minSdk 24）；项目本地发布密钥签名；需允许安装未知来源应用 |
 | 校验 | [SHA256SUMS.txt](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/SHA256SUMS.txt) | — | 下载后核对文件完整性 |
 
 > 安装包由 `tools/build_release.ps1` 生成；仓库不提交二进制，发行附件与源码提交一一对应。
@@ -200,7 +200,7 @@ tools/                       内容生成、审校校验、发布构建脚本
 - [ ] 语音识别、自动发音评分与声调/音节级反馈
 - [ ] 自由角色互换、开放对话与 AI 陪练
 - [ ] 账号、云同步与跨端冲突合并
-- [ ] Android 真机矩阵、正式签名、商店上架、隐私政策与多语言界面
+- [ ] Android 真机矩阵、应用商店上传/签名与上架、Windows 代码签名、隐私政策与多语言界面
 
 ## 文档
 

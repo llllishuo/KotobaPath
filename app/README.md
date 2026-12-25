@@ -65,7 +65,20 @@ flutter build apk --release
 - Windows：`app\build\windows\x64\runner\Release\`（包含 `kotobapath.exe`、DLL 与 `data` 目录，需整体分发）
 - Android：`app\build\app\outputs\flutter-apk\app-release.apk`
 
-本仓库的 [release](../release/) 目录保存打包好的内测产物（以实际构建结果为准）。
+本仓库的本地 `release/` 目录由构建脚本生成，不提交到 Git（见根目录 `.gitignore`）。
+
+## Android 发布签名
+
+本机发布构建使用 `app/android/key.properties`（已被 Git 忽略）读取密钥信息，格式：
+
+```properties
+storePassword=...
+keyPassword=...
+alias=kotobapath
+storeFile=signing/kotobapath-release.jks
+```
+
+`storeFile` 相对 `app/android/`。密钥文件 `app/android/signing/kotobapath-release.jks` 与 `key.properties` 都不可提交；当前本地密钥证书 DN 为 `CN=KotobaPath, OU=Learning, O=KotobaPath, L=Beijing, ST=Beijing, C=CN`，内测 APK 已使用该密钥签名。密钥丢失后无法用同一签名升级已安装应用，请项目所有者离线备份；发布应用商店前还应配置正式的 Play 上传/应用签名密钥。若新环境缺少 `key.properties`，Gradle 会回退 Debug 签名并在构建中体现。
 
 ## 代码结构
 
@@ -114,7 +127,7 @@ python D:\Soft\KotobaPath\tools\generate_content.py
 - `flutter analyze`：No issues found
 - `flutter test`：10 项测试通过（38 领域 / 200 场景 / 190 词汇 / 142 假名 / 13 段对话 41 轮、答案归一化、输入判题、整句听写判题与隐藏原句、学习偏好题型组合、首次设置与五个主页面渲染、多轮对话推进、跟读页渲染与自评保存、审校默认待审与导出、审校保存）
 - `flutter build windows --release`：构建成功，zip 解压后窗口可启动
-- `flutter build apk --release`：构建成功（约 48 MB，当前使用 Android Debug 证书，仅用于测试）
+- `flutter build apk --release`：构建成功（约 49 MB，当前使用项目本地发布密钥签名；若无 `android/key.properties` 则回退 Debug 签名）
 - 进度与已知差距见 [实施进度](../实施进度.md)
 
 ## 与完整计划的差距

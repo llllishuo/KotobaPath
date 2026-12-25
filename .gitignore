@@ -50,6 +50,12 @@ tools/download_ndk_parallel.py
 # Local desktop capture; docs/screenshot.png is the curated image
 /screenshot_initial.png
 
+# Android release signing secrets (local only, never commit)
+app/android/key.properties
+app/android/signing/
+**/*.jks
+**/*.keystore
+
 # Python
 __pycache__/
 *.pyc

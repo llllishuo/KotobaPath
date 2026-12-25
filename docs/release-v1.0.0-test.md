@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `cd3692427b69b8597f70cf244531dffb86b19c1b68707b24043a2259d1f6d887` |
-| Android | `KotobaPath-Android.apk` | `377b144297d4a4f09d1f4ed30f7e5d0dce191d93b8fb024cb7bb858cebe03f97` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `a554c6e58b2be251dfcd79f4a760a2e9300df730d6b109f32420403c70687655` |
+| Android | `KotobaPath-Android.apk` | `bc07c3c69f9a0420ead3a03f48d16923b5cf6be486a972de736322457a9ef07f` |
 
 校验命令（PowerShell）：
 
@@ -31,6 +31,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
 - 应用内审校模式：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
 - Windows 与 Android Release 构建脚本，可复现生成安装包与校验值。
+- Android 发布签名配置：当前内测 APK 使用项目本地发布密钥（证书 DN：`CN=KotobaPath, OU=Learning, O=KotobaPath, L=Beijing, ST=Beijing, C=CN`），不再是 Android Debug 证书；密钥与密码不提交仓库，需所有者离线备份。
 
 ## 安装
 
@@ -44,7 +45,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 
 1. 下载 `KotobaPath-Android.apk`。
 2. 在设备上允许安装未知来源应用。
-3. 安装并启动；当前 APK 使用 Android Debug 证书签名，仅用于内测，不能作为商店发布包。
+3. 安装并启动；当前 APK 使用项目本地发布密钥签名（`CN=KotobaPath`），仅用于内测；该密钥未提交仓库、未配置应用商店上传密钥，不能直接作为商店发布包。
 
 ## 已知限制
 
@@ -53,7 +54,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 多轮对话为固定选项反馈，不是自由角色互换、开放交流或 AI 陪练。
 - 只有本地存储与手动备份迁移，没有账号、云同步或自动冲突合并。
 - Android 未做真机/模拟器运行测试；Windows 已验证启动与页面渲染，但无交互式麦克风验证。
-- Android Debug 签名、Windows 未签名；未上架应用商店，无隐私政策与多语言界面。
+- Android 已使用项目本地发布密钥内测签名，但密钥未提交、未完成离线备份与 Play 上传密钥配置；Windows 未签名；未上架应用商店，无隐私政策与多语言界面。
 - 当前内容规模为 200 场景 / 190 词汇 / 142 假名 / 13 对话，未达到设计计划中后期 800–1200 词等目标。
 
 ## 验证
@@ -63,7 +64,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
 - `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）
-- Android APK：`aapt` 核对包名 `com.kotobapath.kotobapath`、应用名「言路 KotobaPath」、minSdk 24 / targetSdk 36、`RECORD_AUDIO` 权限、Flutter 资源与三 ABI 引擎库
+- Android APK：`aapt` 核对包名 `com.kotobapath.kotobapath`、应用名「言路 KotobaPath」、minSdk 24 / targetSdk 36、`RECORD_AUDIO` 权限、Flutter 资源与三 ABI 引擎库；`apksigner verify` 确认签名证书 DN 为 `CN=KotobaPath`
 
 ## 反馈
 
