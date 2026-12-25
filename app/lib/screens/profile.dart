@@ -6,6 +6,7 @@ import '../app_state.dart';
 import '../common.dart';
 import '../models.dart';
 import 'review_mode.dart';
+import 'sync.dart';
 
 class ProfilePage extends StatelessWidget {
   final ContentRepository repo;
@@ -177,6 +178,15 @@ class ProfilePage extends StatelessWidget {
                     ),
                   ),
                 ],
+              ),
+              const SizedBox(height: 10),
+              OutlinedButton.icon(
+                onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+                  builder: (_) => SyncPage(state: state),
+                )),
+                icon: const Icon(Icons.cloud_outlined, size: 18),
+                label: const Text('WebDAV 云备份（实验）'),
+                style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(44)),
               ),
               if (!state.storageAvailable) ...[
                 const SizedBox(height: 8),

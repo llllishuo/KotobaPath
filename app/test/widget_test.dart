@@ -3,6 +3,8 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 import 'package:kotobapath/app_state.dart';
 import 'package:kotobapath/exercises.dart';
 import 'package:kotobapath/main.dart';
@@ -10,6 +12,8 @@ import 'package:kotobapath/models.dart';
 import 'package:kotobapath/screens/dialogues.dart';
 import 'package:kotobapath/screens/shadowing.dart';
 import 'package:kotobapath/screens/review_mode.dart';
+import 'package:kotobapath/screens/sync.dart';
+import 'package:kotobapath/webdav_sync.dart';
 
 void main() {
   late ContentRepository repo;
@@ -194,6 +198,45 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(state.reviewStatusOf(scene.id), 'needs-change');
     expect(state.reviewComments[scene.id], '需要母语审校');
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  test('WebDAV upload and download round-trip JSON with basic auth', () async {
+    String? stored;
+    final requests = <http.Request>[];
+    final client = MockClient((request) async {
+      requests.add(request);
+      if (request.method == 'PUT') {
+        stored = request.body;
+        return http.Response('', 201);
+      }
+      if (request.method == 'GET') {
+        if (stored == null) return http.Response('', 404);
+        return http.Response(stored!, 200, headers: {'content-type': 'application/json; charset=utf-8'});
+      }
+      return http.Response('', 405);
+    });
+    final service = WebDavSyncService(client: client);
+    const url = 'https://dav.example.test/KotobaPath/backup.json';
+    await service.upload(url: url, username: 'u', password: 'p', jsonText: '{"a":1}');
+    expect(requests.first.method, 'PUT');
+    expect(stored, '{"a":1}');
+    expect(requests.first.headers['authorization'], 'Basic ${base64Encode(utf8.encode('u:p'))}');
+    expect(await service.download(url: url, username: 'u', password: 'p'), '{"a":1}');
+    final probe = await service.probe(url: url, username: 'u', password: 'p');
+    expect(probe, contains('连接成功'));
+    service.close();
+  });
+
+  testWidgets('sync page renders the manual WebDAV backup controls', (tester) async {
+    final state = AppState.memory(repo);
+    await tester.pumpWidget(MaterialApp(home: SyncPage(state: state)));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('WebDAV 云备份（实验）'), findsOneWidget);
+    expect(find.text('测试连接'), findsOneWidget);
+    expect(find.text('上传备份'), findsOneWidget);
+    expect(find.text('下载并恢复'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 1));
   });

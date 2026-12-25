@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `a554c6e58b2be251dfcd79f4a760a2e9300df730d6b109f32420403c70687655` |
-| Android | `KotobaPath-Android.apk` | `bc07c3c69f9a0420ead3a03f48d16923b5cf6be486a972de736322457a9ef07f` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `daabeb1eea9d643f450bfef3b308021ca4c8306bd98bae83654076b10958c921` |
+| Android | `KotobaPath-Android.apk` | `60f400486b0b22662b59fcda1345e621acb66c159e4e1890900d188530d7e630` |
 
 校验命令（PowerShell）：
 
@@ -29,6 +29,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 口语跟读：听范例 / 慢速、录音、回听、三档自评（不是自动发音评分；录音离页删除、不上传）。
 - 假名、词汇、听音、输入、语体判断、语义理解、综合与间隔复习。
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
+- WebDAV 远端备份/恢复（实验）：兼容 Nextcloud/群晖等标准 WebDAV，可测试连接、上传和恢复；密码不持久化；当前为手动整包备份，不做自动同步/冲突合并。
 - 应用内审校模式：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
 - Windows 与 Android Release 构建脚本，可复现生成安装包与校验值。
 - Android 发布签名配置：当前内测 APK 使用项目本地发布密钥（证书 DN：`CN=KotobaPath, OU=Learning, O=KotobaPath, L=Beijing, ST=Beijing, C=CN`），不再是 Android Debug 证书；密钥与密码不提交仓库，需所有者离线备份。
@@ -52,7 +53,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 全部日语内容为 AI 种子样稿，尚未经过日语教师或母语编辑逐条审核；审校状态初始为全部 `pending`。
 - 没有语音识别、自动发音评分或声调/音节级反馈；跟读录音的实际麦克风录放需在 Windows 与 Android 真机人工验证。
 - 多轮对话为固定选项反馈，不是自由角色互换、开放交流或 AI 陪练。
-- 只有本地存储与手动备份迁移，没有账号、云同步或自动冲突合并。
+- 只有本地备份与手动 WebDAV 整包备份/恢复，没有账号、后台自动云同步或自动冲突合并。
 - Android 未做真机/模拟器运行测试；Windows 已验证启动与页面渲染，但无交互式麦克风验证。
 - Android 已使用项目本地发布密钥内测签名，但密钥未提交、未完成离线备份与 Play 上传密钥配置；Windows 未签名；未上架应用商店，无隐私政策与多语言界面。
 - 当前内容规模为 200 场景 / 190 词汇 / 142 假名 / 13 对话，未达到设计计划中后期 800–1200 词等目标。
@@ -60,7 +61,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 ## 验证
 
 - `flutter analyze`：No issues found
-- `flutter test`：10 项通过
+- `flutter test`：12 项通过
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
 - `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）

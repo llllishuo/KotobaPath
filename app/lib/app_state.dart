@@ -18,6 +18,8 @@ class AppSettings {
   bool showRomaji;
   bool ttsEnabled;
   String reviewerName;
+  String webDavUrl;
+  String webDavUser;
 
   AppSettings({
     this.goal = '日常生活',
@@ -29,6 +31,8 @@ class AppSettings {
     this.showRomaji = true,
     this.ttsEnabled = true,
     this.reviewerName = '',
+    this.webDavUrl = '',
+    this.webDavUser = '',
   });
 
   Map<String, dynamic> toJson() => {
@@ -41,6 +45,8 @@ class AppSettings {
         'showRomaji': showRomaji,
         'ttsEnabled': ttsEnabled,
         'reviewerName': reviewerName,
+        'webDavUrl': webDavUrl,
+        'webDavUser': webDavUser,
       };
 
   factory AppSettings.fromJson(Map<String, dynamic> j) => AppSettings(
@@ -56,6 +62,8 @@ class AppSettings {
         showRomaji: j['showRomaji'] as bool? ?? true,
         ttsEnabled: j['ttsEnabled'] as bool? ?? true,
         reviewerName: j['reviewerName'] as String? ?? '',
+        webDavUrl: j['webDavUrl'] as String? ?? '',
+        webDavUser: j['webDavUser'] as String? ?? '',
       );
 }
 

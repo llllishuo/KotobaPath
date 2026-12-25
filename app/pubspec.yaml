@@ -13,6 +13,7 @@ dependencies:
   flutter_tts: ^4.2.5
   record: ^7.2.0
   audioplayers: ^6.8.1
+  http: ^1.2.2
   path_provider: ^2.1.7
   # 2.3.x pulls the JNI native bridge (requires CMake 3.22.1 in the SDK).
   # This app only needs the app-support directory, so use the method-channel
