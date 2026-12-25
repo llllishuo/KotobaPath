@@ -1,1 +1,34 @@
-IyBUaGlzIGZpbGUgY29uZmlndXJlcyB0aGUgYW5hbHl6ZXIsIHdoaWNoIHN0YXRpY2FsbHkgYW5hbHl6ZXMgRGFydCBjb2RlIHRvDQojIGNoZWNrIGZvciBlcnJvcnMsIHdhcm5pbmdzLCBhbmQgbGludHMuDQojDQojIFRoZSBpc3N1ZXMgaWRlbnRpZmllZCBieSB0aGUgYW5hbHl6ZXIgYXJlIHN1cmZhY2VkIGluIHRoZSBVSSBvZiBEYXJ0LWVuYWJsZWQNCiMgSURFcyAoaHR0cHM6Ly9kYXJ0LmRldi90b29scyNpZGVzLWFuZC1lZGl0b3JzKS4gVGhlIGFuYWx5emVyIGNhbiBhbHNvIGJlDQojIGludm9rZWQgZnJvbSB0aGUgY29tbWFuZCBsaW5lIGJ5IHJ1bm5pbmcgYGZsdXR0ZXIgYW5hbHl6ZWAuDQoNCiMgVGhlIGZvbGxvd2luZyBsaW5lIGFjdGl2YXRlcyBhIHNldCBvZiByZWNvbW1lbmRlZCBsaW50cyBmb3IgRmx1dHRlciBhcHBzLA0KIyBwYWNrYWdlcywgYW5kIHBsdWdpbnMgZGVzaWduZWQgdG8gZW5jb3VyYWdlIGdvb2QgY29kaW5nIHByYWN0aWNlcy4NCmluY2x1ZGU6IHBhY2thZ2U6Zmx1dHRlcl9saW50cy9mbHV0dGVyLnlhbWwNCg0KYW5hbHl6ZXI6DQogIGV4Y2x1ZGU6DQogICAgLSBidWlsZC8qKg0KICAgIC0gYW5kcm9pZC8qKg0KICAgIC0gd2luZG93cy8qKg0KDQpsaW50ZXI6DQogICMgVGhlIGxpbnQgcnVsZXMgYXBwbGllZCB0byB0aGlzIHByb2plY3QgY2FuIGJlIGN1c3RvbWl6ZWQgaW4gdGhlDQogICMgc2VjdGlvbiBiZWxvdyB0byBkaXNhYmxlIHJ1bGVzIGZyb20gdGhlIGBwYWNrYWdlOmZsdXR0ZXJfbGludHMvZmx1dHRlci55YW1sYA0KICAjIGluY2x1ZGVkIGFib3ZlIG9yIHRvIGVuYWJsZSBhZGRpdGlvbmFsIHJ1bGVzLiBBIGxpc3Qgb2YgYWxsIGF2YWlsYWJsZSBsaW50cw0KICAjIGFuZCB0aGVpciBkb2N1bWVudGF0aW9uIGlzIHB1Ymxpc2hlZCBhdCBodHRwczovL2RhcnQuZGV2L2xpbnRzLg0KICAjDQogICMgSW5zdGVhZCBvZiBkaXNhYmxpbmcgYSBsaW50IHJ1bGUgZm9yIHRoZSBlbnRpcmUgcHJvamVjdCBpbiB0aGUNCiAgIyBzZWN0aW9uIGJlbG93LCBpdCBjYW4gYWxzbyBiZSBzdXBwcmVzc2VkIGZvciBhIHNpbmdsZSBsaW5lIG9mIGNvZGUNCiAgIyBvciBhIHNwZWNpZmljIGRhcnQgZmlsZSBieSB1c2luZyB0aGUgYC8vIGlnbm9yZTogbmFtZV9vZl9saW50YCBhbmQNCiAgIyBgLy8gaWdub3JlX2Zvcl9maWxlOiBuYW1lX29mX2xpbnRgIHN5bnRheCBvbiB0aGUgbGluZSBvciBpbiB0aGUgZmlsZQ0KICAjIHByb2R1Y2luZyB0aGUgbGludC4NCiAgcnVsZXM6DQogICAgIyBhdm9pZF9wcmludDogZmFsc2UgICMgVW5jb21tZW50IHRvIGRpc2FibGUgdGhlIGBhdm9pZF9wcmludGAgcnVsZQ0KICAgICMgcHJlZmVyX3NpbmdsZV9xdW90ZXM6IHRydWUgICMgVW5jb21tZW50IHRvIGVuYWJsZSB0aGUgYHByZWZlcl9zaW5nbGVfcXVvdGVzYCBydWxlDQoNCiMgQWRkaXRpb25hbCBpbmZvcm1hdGlvbiBhYm91dCB0aGlzIGZpbGUgY2FuIGJlIGZvdW5kIGF0DQojIGh0dHBzOi8vZGFydC5kZXYvZ3VpZGVzL2xhbmd1YWdlL2FuYWx5c2lzLW9wdGlvbnMNCg==
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - windows/**
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options

@@ -1,1 +1,365 @@
-Ly8g6KiA6LevIEtvdG9iYVBhdGgg5pWw5o2u5qih5Z6L5LiO5YaF5a655LuT5bqTDQppbXBvcnQgJ2RhcnQ6Y29udmVydCc7DQppbXBvcnQgJ3BhY2thZ2U6Zmx1dHRlci9zZXJ2aWNlcy5kYXJ0JyBzaG93IHJvb3RCdW5kbGU7DQoNCmNsYXNzIENvbnRlbnRSZXBvc2l0b3J5IHsNCiAgZmluYWwgTWFwPFN0cmluZywgZHluYW1pYz4gcmF3Ow0KICBmaW5hbCBMaXN0PERvbWFpbj4gZG9tYWluczsNCiAgZmluYWwgTGlzdDxTY2VuZT4gc2NlbmVzOw0KICBmaW5hbCBMaXN0PFdvcmRJdGVtPiB3b3JkczsNCiAgZmluYWwgTGlzdDxLYW5hSXRlbT4ga2FuYTsNCiAgZmluYWwgTGlzdDxLZWlnb0NhdGVnb3J5PiBrZWlnb0NhdGVnb3JpZXM7DQogIGZpbmFsIExpc3Q8VmVyYkZvcm0+IHZlcmJzOw0KICBmaW5hbCBMaXN0PEZvcm1SdWxlPiBmb3JtUnVsZXM7DQogIGZpbmFsIExpc3Q8RGlhbG9ndWU+IGRpYWxvZ3VlczsNCiAgZmluYWwgU3RyaW5nIHJldmlld1N0YXR1czsNCiAgZmluYWwgU3RyaW5nIGNvbnRlbnRWZXJzaW9uOw0KDQogIENvbnRlbnRSZXBvc2l0b3J5Ll8oew0KICAgIHJlcXVpcmVkIHRoaXMucmF3LA0KICAgIHJlcXVpcmVkIHRoaXMuZG9tYWlucywNCiAgICByZXF1aXJlZCB0aGlzLnNjZW5lcywNCiAgICByZXF1aXJlZCB0aGlzLndvcmRzLA0KICAgIHJlcXVpcmVkIHRoaXMua2FuYSwNCiAgICByZXF1aXJlZCB0aGlzLmtlaWdvQ2F0ZWdvcmllcywNCiAgICByZXF1aXJlZCB0aGlzLnZlcmJzLA0KICAgIHJlcXVpcmVkIHRoaXMuZm9ybVJ1bGVzLA0KICAgIHJlcXVpcmVkIHRoaXMuZGlhbG9ndWVzLA0KICAgIHJlcXVpcmVkIHRoaXMucmV2aWV3U3RhdHVzLA0KICAgIHJlcXVpcmVkIHRoaXMuY29udGVudFZlcnNpb24sDQogIH0pOw0KDQogIHN0YXRpYyBGdXR1cmU8Q29udGVudFJlcG9zaXRvcnk+IGxvYWQoKSBhc3luYyB7DQogICAgZmluYWwgc3RyID0gYXdhaXQgcm9vdEJ1bmRsZS5sb2FkU3RyaW5nKCdhc3NldHMvY29udGVudC9jdXJyaWN1bHVtLmpzb24nKTsNCiAgICBmaW5hbCBtYXAgPSBqc29uLmRlY29kZShzdHIpIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+Ow0KICAgIGZpbmFsIGRsZ1N0ciA9IGF3YWl0IHJvb3RCdW5kbGUubG9hZFN0cmluZygnYXNzZXRzL2NvbnRlbnQvZGlhbG9ndWVzLmpzb24nKTsNCiAgICBmaW5hbCBkbGdNYXAgPSBqc29uLmRlY29kZShkbGdTdHIpIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+Ow0KICAgIHJldHVybiBDb250ZW50UmVwb3NpdG9yeS5fKA0KICAgICAgcmF3OiBtYXAsDQogICAgICBkb21haW5zOiAobWFwWydkb21haW5zJ10gYXMgTGlzdCkubWFwKChlKSA9PiBEb21haW4uZnJvbUpzb24oZSkpLnRvTGlzdCgpLA0KICAgICAgc2NlbmVzOiAobWFwWydzY2VuZXMnXSBhcyBMaXN0KS5tYXAoKGUpID0+IFNjZW5lLmZyb21Kc29uKGUpKS50b0xpc3QoKSwNCiAgICAgIHdvcmRzOiAobWFwWyd3b3JkcyddIGFzIExpc3QpLm1hcCgoZSkgPT4gV29yZEl0ZW0uZnJvbUpzb24oZSkpLnRvTGlzdCgpLA0KICAgICAga2FuYTogKG1hcFsna2FuYSddIGFzIExpc3QpLm1hcCgoZSkgPT4gS2FuYUl0ZW0uZnJvbUpzb24oZSkpLnRvTGlzdCgpLA0KICAgICAga2VpZ29DYXRlZ29yaWVzOiAobWFwWydrZWlnb0NhdGVnb3JpZXMnXSBhcyBMaXN0KQ0KICAgICAgICAgIC5tYXAoKGUpID0+IEtlaWdvQ2F0ZWdvcnkuZnJvbUpzb24oZSkpDQogICAgICAgICAgLnRvTGlzdCgpLA0KICAgICAgdmVyYnM6IChtYXBbJ3ZlcmJzJ10gYXMgTGlzdCkubWFwKChlKSA9PiBWZXJiRm9ybS5mcm9tSnNvbihlKSkudG9MaXN0KCksDQogICAgICBmb3JtUnVsZXM6IChtYXBbJ2Zvcm1SdWxlcyddIGFzIExpc3QpDQogICAgICAgICAgLm1hcCgoZSkgPT4gRm9ybVJ1bGUuZnJvbUpzb24oZSkpDQogICAgICAgICAgLnRvTGlzdCgpLA0KICAgICAgZGlhbG9ndWVzOiAoZGxnTWFwWydkaWFsb2d1ZXMnXSBhcyBMaXN0KQ0KICAgICAgICAgIC5tYXAoKGUpID0+IERpYWxvZ3VlLmZyb21Kc29uKGUpKQ0KICAgICAgICAgIC50b0xpc3QoKSwNCiAgICAgIHJldmlld1N0YXR1czogbWFwWydtZXRhJ11bJ3Jldmlld1N0YXR1cyddIGFzIFN0cmluZz8gPz8gJ2RyYWZ0JywNCiAgICAgIGNvbnRlbnRWZXJzaW9uOiBtYXBbJ21ldGEnXVsndmVyc2lvbiddIGFzIFN0cmluZz8gPz8gJzAnLA0KICAgICk7DQogIH0NCg0KICBEb21haW4/IGRvbWFpbkJ5SWQoU3RyaW5nIGlkKSB7DQogICAgZm9yIChmaW5hbCBkIGluIGRvbWFpbnMpIHsNCiAgICAgIGlmIChkLmlkID09IGlkKSByZXR1cm4gZDsNCiAgICB9DQogICAgcmV0dXJuIG51bGw7DQogIH0NCg0KICBTY2VuZT8gc2NlbmVCeUlkKFN0cmluZyBpZCkgew0KICAgIGZvciAoZmluYWwgcyBpbiBzY2VuZXMpIHsNCiAgICAgIGlmIChzLmlkID09IGlkKSByZXR1cm4gczsNCiAgICB9DQogICAgcmV0dXJuIG51bGw7DQogIH0NCg0KICBXb3JkSXRlbT8gd29yZEJ5SWQoU3RyaW5nIGlkKSB7DQogICAgZm9yIChmaW5hbCB3IGluIHdvcmRzKSB7DQogICAgICBpZiAody5pZCA9PSBpZCkgcmV0dXJuIHc7DQogICAgfQ0KICAgIHJldHVybiBudWxsOw0KICB9DQoNCiAgS2FuYUl0ZW0/IGthbmFCeUlkKFN0cmluZyBpZCkgew0KICAgIGZvciAoZmluYWwgayBpbiBrYW5hKSB7DQogICAgICBpZiAoay5pZCA9PSBpZCkgcmV0dXJuIGs7DQogICAgfQ0KICAgIHJldHVybiBudWxsOw0KICB9DQoNCiAgRGlhbG9ndWU/IGRpYWxvZ3VlQnlJZChTdHJpbmcgaWQpIHsNCiAgICBmb3IgKGZpbmFsIGQgaW4gZGlhbG9ndWVzKSB7DQogICAgICBpZiAoZC5pZCA9PSBpZCkgcmV0dXJuIGQ7DQogICAgfQ0KICAgIHJldHVybiBudWxsOw0KICB9DQoNCiAgTGlzdDxTY2VuZT4gc2NlbmVzT2YoU3RyaW5nIGRvbWFpbklkKSA9Pg0KICAgICAgc2NlbmVzLndoZXJlKChzKSA9PiBzLmRvbWFpbklkID09IGRvbWFpbklkKS50b0xpc3QoKTsNCg0KICBMaXN0PFdvcmRJdGVtPiB3b3Jkc09mKFN0cmluZyBkb21haW5JZCkgPT4NCiAgICAgIHdvcmRzLndoZXJlKCh3KSA9PiB3LmRvbWFpbklkID09IGRvbWFpbklkKS50b0xpc3QoKTsNCg0KICBMaXN0PFN0cmluZz4gZ2V0IGdyb3VwcyB7DQogICAgZmluYWwgc2VlbiA9IDxTdHJpbmc+e307DQogICAgZmluYWwgb3V0ID0gPFN0cmluZz5bXTsNCiAgICBmb3IgKGZpbmFsIGQgaW4gZG9tYWlucykgew0KICAgICAgaWYgKHNlZW4uYWRkKGQuZ3JvdXApKSBvdXQuYWRkKGQuZ3JvdXApOw0KICAgIH0NCiAgICByZXR1cm4gb3V0Ow0KICB9DQp9DQoNCmNsYXNzIERvbWFpbiB7DQogIGZpbmFsIFN0cmluZyBpZCwgbmFtZSwgZ3JvdXAsIGljb24sIHRpcDsNCiAgZmluYWwgaW50IHNjZW5lQ291bnQ7DQogIERvbWFpbih7DQogICAgcmVxdWlyZWQgdGhpcy5pZCwNCiAgICByZXF1aXJlZCB0aGlzLm5hbWUsDQogICAgcmVxdWlyZWQgdGhpcy5ncm91cCwNCiAgICByZXF1aXJlZCB0aGlzLmljb24sDQogICAgcmVxdWlyZWQgdGhpcy50aXAsDQogICAgcmVxdWlyZWQgdGhpcy5zY2VuZUNvdW50LA0KICB9KTsNCiAgZmFjdG9yeSBEb21haW4uZnJvbUpzb24oTWFwPFN0cmluZywgZHluYW1pYz4gaikgPT4gRG9tYWluKA0KICAgICAgICBpZDogalsnaWQnXSBhcyBTdHJpbmcsDQogICAgICAgIG5hbWU6IGpbJ25hbWUnXSBhcyBTdHJpbmcsDQogICAgICAgIGdyb3VwOiBqWydncm91cCddIGFzIFN0cmluZywNCiAgICAgICAgaWNvbjogalsnaWNvbiddIGFzIFN0cmluZywNCiAgICAgICAgdGlwOiBqWyd0aXAnXSBhcyBTdHJpbmcsDQogICAgICAgIHNjZW5lQ291bnQ6IGpbJ3NjZW5lQ291bnQnXSBhcyBpbnQ/ID8/IDAsDQogICAgICApOw0KfQ0KDQpjbGFzcyBTY2VuZVZhcmlhbnQgew0KICBmaW5hbCBTdHJpbmcganAsIGNuLCBjb250ZXh0LCBzdHlsZSwgbGFiZWw7DQogIFNjZW5lVmFyaWFudCh7DQogICAgcmVxdWlyZWQgdGhpcy5qcCwNCiAgICByZXF1aXJlZCB0aGlzLmNuLA0KICAgIHJlcXVpcmVkIHRoaXMuY29udGV4dCwNCiAgICByZXF1aXJlZCB0aGlzLnN0eWxlLA0KICAgIHJlcXVpcmVkIHRoaXMubGFiZWwsDQogIH0pOw0KICBmYWN0b3J5IFNjZW5lVmFyaWFudC5mcm9tSnNvbihNYXA8U3RyaW5nLCBkeW5hbWljPiBqKSA9PiBTY2VuZVZhcmlhbnQoDQogICAgICAgIGpwOiBqWydqcCddIGFzIFN0cmluZywNCiAgICAgICAgY246IGpbJ2NuJ10gYXMgU3RyaW5nLA0KICAgICAgICBjb250ZXh0OiBqWydjb250ZXh0J10gYXMgU3RyaW5nLA0KICAgICAgICBzdHlsZTogalsnc3R5bGUnXSBhcyBTdHJpbmcsDQogICAgICAgIGxhYmVsOiBqWydsYWJlbCddIGFzIFN0cmluZywNCiAgICAgICk7DQp9DQoNCmNsYXNzIFNjZW5lIHsNCiAgZmluYWwgU3RyaW5nIGlkLCBkb21haW5JZCwgZG9tYWluTmFtZSwgdGl0bGUsIGxldmVsLCBub3RlOw0KICBmaW5hbCBTY2VuZVZhcmlhbnQgZm9ybWFsLCBjYXN1YWw7DQogIFNjZW5lKHsNCiAgICByZXF1aXJlZCB0aGlzLmlkLA0KICAgIHJlcXVpcmVkIHRoaXMuZG9tYWluSWQsDQogICAgcmVxdWlyZWQgdGhpcy5kb21haW5OYW1lLA0KICAgIHJlcXVpcmVkIHRoaXMudGl0bGUsDQogICAgcmVxdWlyZWQgdGhpcy5sZXZlbCwNCiAgICByZXF1aXJlZCB0aGlzLm5vdGUsDQogICAgcmVxdWlyZWQgdGhpcy5mb3JtYWwsDQogICAgcmVxdWlyZWQgdGhpcy5jYXN1YWwsDQogIH0pOw0KICBmYWN0b3J5IFNjZW5lLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IFNjZW5lKA0KICAgICAgICBpZDogalsnaWQnXSBhcyBTdHJpbmcsDQogICAgICAgIGRvbWFpbklkOiBqWydkb21haW5JZCddIGFzIFN0cmluZywNCiAgICAgICAgZG9tYWluTmFtZTogalsnZG9tYWluTmFtZSddIGFzIFN0cmluZywNCiAgICAgICAgdGl0bGU6IGpbJ3RpdGxlJ10gYXMgU3RyaW5nLA0KICAgICAgICBsZXZlbDogalsnbGV2ZWwnXSBhcyBTdHJpbmcsDQogICAgICAgIG5vdGU6IGpbJ25vdGUnXSBhcyBTdHJpbmcsDQogICAgICAgIGZvcm1hbDogU2NlbmVWYXJpYW50LmZyb21Kc29uKGpbJ2Zvcm1hbCddKSwNCiAgICAgICAgY2FzdWFsOiBTY2VuZVZhcmlhbnQuZnJvbUpzb24oalsnY2FzdWFsJ10pLA0KICAgICAgKTsNCiAgU3RyaW5nIGdldCBwb2xpdGVLZXkgPT4gJyRpZDpwJzsNCiAgU3RyaW5nIGdldCBjYXN1YWxLZXkgPT4gJyRpZDpjJzsNCn0NCg0KY2xhc3MgV29yZEl0ZW0gew0KICBmaW5hbCBTdHJpbmcgaWQsIGRvbWFpbklkLCBrYW5qaSwga2FuYSwgY247DQogIFdvcmRJdGVtKHsNCiAgICByZXF1aXJlZCB0aGlzLmlkLA0KICAgIHJlcXVpcmVkIHRoaXMuZG9tYWluSWQsDQogICAgcmVxdWlyZWQgdGhpcy5rYW5qaSwNCiAgICByZXF1aXJlZCB0aGlzLmthbmEsDQogICAgcmVxdWlyZWQgdGhpcy5jbiwNCiAgfSk7DQogIGZhY3RvcnkgV29yZEl0ZW0uZnJvbUpzb24oTWFwPFN0cmluZywgZHluYW1pYz4gaikgPT4gV29yZEl0ZW0oDQogICAgICAgIGlkOiBqWydpZCddIGFzIFN0cmluZywNCiAgICAgICAgZG9tYWluSWQ6IGpbJ2RvbWFpbklkJ10gYXMgU3RyaW5nLA0KICAgICAgICBrYW5qaTogalsna2FuamknXSBhcyBTdHJpbmcsDQogICAgICAgIGthbmE6IGpbJ2thbmEnXSBhcyBTdHJpbmcsDQogICAgICAgIGNuOiBqWydjbiddIGFzIFN0cmluZywNCiAgICAgICk7DQp9DQoNCmNsYXNzIEthbmFJdGVtIHsNCiAgZmluYWwgU3RyaW5nIGlkLCBzY3JpcHQsIHNjcmlwdE5hbWUsIHJvdywga2FuYSwgcm9tYWppOw0KICBmaW5hbCBib29sIGJhc2ljOw0KICBLYW5hSXRlbSh7DQogICAgcmVxdWlyZWQgdGhpcy5pZCwNCiAgICByZXF1aXJlZCB0aGlzLnNjcmlwdCwNCiAgICByZXF1aXJlZCB0aGlzLnNjcmlwdE5hbWUsDQogICAgcmVxdWlyZWQgdGhpcy5yb3csDQogICAgcmVxdWlyZWQgdGhpcy5rYW5hLA0KICAgIHJlcXVpcmVkIHRoaXMucm9tYWppLA0KICAgIHJlcXVpcmVkIHRoaXMuYmFzaWMsDQogIH0pOw0KICBmYWN0b3J5IEthbmFJdGVtLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IEthbmFJdGVtKA0KICAgICAgICBpZDogalsnaWQnXSBhcyBTdHJpbmcsDQogICAgICAgIHNjcmlwdDogalsnc2NyaXB0J10gYXMgU3RyaW5nLA0KICAgICAgICBzY3JpcHROYW1lOiBqWydzY3JpcHROYW1lJ10gYXMgU3RyaW5nLA0KICAgICAgICByb3c6IGpbJ3JvdyddIGFzIFN0cmluZywNCiAgICAgICAga2FuYTogalsna2FuYSddIGFzIFN0cmluZywNCiAgICAgICAgcm9tYWppOiBqWydyb21hamknXSBhcyBTdHJpbmcsDQogICAgICAgIGJhc2ljOiBqWydiYXNpYyddIGFzIGJvb2wsDQogICAgICApOw0KfQ0KDQpjbGFzcyBLZWlnb0NhdGVnb3J5IHsNCiAgZmluYWwgU3RyaW5nIG5hbWUsIHJvbGUsIGV4YW1wbGVzLCBub3RlOw0KICBLZWlnb0NhdGVnb3J5KHsNCiAgICByZXF1aXJlZCB0aGlzLm5hbWUsDQogICAgcmVxdWlyZWQgdGhpcy5yb2xlLA0KICAgIHJlcXVpcmVkIHRoaXMuZXhhbXBsZXMsDQogICAgcmVxdWlyZWQgdGhpcy5ub3RlLA0KICB9KTsNCiAgZmFjdG9yeSBLZWlnb0NhdGVnb3J5LmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IEtlaWdvQ2F0ZWdvcnkoDQogICAgICAgIG5hbWU6IGpbJ25hbWUnXSBhcyBTdHJpbmcsDQogICAgICAgIHJvbGU6IGpbJ3JvbGUnXSBhcyBTdHJpbmcsDQogICAgICAgIGV4YW1wbGVzOiBqWydleGFtcGxlcyddIGFzIFN0cmluZywNCiAgICAgICAgbm90ZTogalsnbm90ZSddIGFzIFN0cmluZywNCiAgICAgICk7DQp9DQoNCmNsYXNzIFZlcmJGb3JtIHsNCiAgZmluYWwgU3RyaW5nIHZlcmIsIHJlc3BlY3QsIGh1bWJsZTEsIGh1bWJsZTIsIHRlaW5laSwgcGxhaW4sIG5vdGU7DQogIFZlcmJGb3JtKHsNCiAgICByZXF1aXJlZCB0aGlzLnZlcmIsDQogICAgcmVxdWlyZWQgdGhpcy5yZXNwZWN0LA0KICAgIHJlcXVpcmVkIHRoaXMuaHVtYmxlMSwNCiAgICByZXF1aXJlZCB0aGlzLmh1bWJsZTIsDQogICAgcmVxdWlyZWQgdGhpcy50ZWluZWksDQogICAgcmVxdWlyZWQgdGhpcy5wbGFpbiwNCiAgICByZXF1aXJlZCB0aGlzLm5vdGUsDQogIH0pOw0KICBmYWN0b3J5IFZlcmJGb3JtLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IFZlcmJGb3JtKA0KICAgICAgICB2ZXJiOiBqWyd2ZXJiJ10gYXMgU3RyaW5nLA0KICAgICAgICByZXNwZWN0OiBqWydyZXNwZWN0J10gYXMgU3RyaW5nLA0KICAgICAgICBodW1ibGUxOiBqWydodW1ibGUxJ10gYXMgU3RyaW5nLA0KICAgICAgICBodW1ibGUyOiBqWydodW1ibGUyJ10gYXMgU3RyaW5nLA0KICAgICAgICB0ZWluZWk6IGpbJ3RlaW5laSddIGFzIFN0cmluZywNCiAgICAgICAgcGxhaW46IGpbJ3BsYWluJ10gYXMgU3RyaW5nLA0KICAgICAgICBub3RlOiBqWydub3RlJ10gYXMgU3RyaW5nLA0KICAgICAgKTsNCn0NCg0KY2xhc3MgRm9ybVJ1bGUgew0KICBmaW5hbCBTdHJpbmcgcGF0dGVybiwgZnVuY3Rpb24sIGV4YW1wbGUsIG5vdGU7DQogIEZvcm1SdWxlKHsNCiAgICByZXF1aXJlZCB0aGlzLnBhdHRlcm4sDQogICAgcmVxdWlyZWQgdGhpcy5mdW5jdGlvbiwNCiAgICByZXF1aXJlZCB0aGlzLmV4YW1wbGUsDQogICAgcmVxdWlyZWQgdGhpcy5ub3RlLA0KICB9KTsNCiAgZmFjdG9yeSBGb3JtUnVsZS5mcm9tSnNvbihNYXA8U3RyaW5nLCBkeW5hbWljPiBqKSA9PiBGb3JtUnVsZSgNCiAgICAgICAgcGF0dGVybjogalsncGF0dGVybiddIGFzIFN0cmluZywNCiAgICAgICAgZnVuY3Rpb246IGpbJ2Z1bmN0aW9uJ10gYXMgU3RyaW5nLA0KICAgICAgICBleGFtcGxlOiBqWydleGFtcGxlJ10gYXMgU3RyaW5nLA0KICAgICAgICBub3RlOiBqWydub3RlJ10gYXMgU3RyaW5nLA0KICAgICAgKTsNCn0NCg0KY2xhc3MgU3R1ZHlQcm9ncmVzcyB7DQogIGludCBib3g7DQogIGludCBjb3JyZWN0Ow0KICBpbnQgd3Jvbmc7DQogIERhdGVUaW1lPyBkdWU7DQogIERhdGVUaW1lPyBsYXN0Ow0KDQogIFN0dWR5UHJvZ3Jlc3Moew0KICAgIHRoaXMuYm94ID0gMCwNCiAgICB0aGlzLmNvcnJlY3QgPSAwLA0KICAgIHRoaXMud3JvbmcgPSAwLA0KICAgIHRoaXMuZHVlLA0KICAgIHRoaXMubGFzdCwNCiAgfSk7DQoNCiAgTWFwPFN0cmluZywgZHluYW1pYz4gdG9Kc29uKCkgPT4gew0KICAgICAgICAnYm94JzogYm94LA0KICAgICAgICAnY29ycmVjdCc6IGNvcnJlY3QsDQogICAgICAgICd3cm9uZyc6IHdyb25nLA0KICAgICAgICAnZHVlJzogZHVlPy50b0lzbzg2MDFTdHJpbmcoKSwNCiAgICAgICAgJ2xhc3QnOiBsYXN0Py50b0lzbzg2MDFTdHJpbmcoKSwNCiAgICAgIH07DQoNCiAgZmFjdG9yeSBTdHVkeVByb2dyZXNzLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IFN0dWR5UHJvZ3Jlc3MoDQogICAgICAgIGJveDogalsnYm94J10gYXMgaW50PyA/PyAwLA0KICAgICAgICBjb3JyZWN0OiBqWydjb3JyZWN0J10gYXMgaW50PyA/PyAwLA0KICAgICAgICB3cm9uZzogalsnd3JvbmcnXSBhcyBpbnQ/ID8/IDAsDQogICAgICAgIGR1ZTogalsnZHVlJ10gPT0gbnVsbCA/IG51bGwgOiBEYXRlVGltZS50cnlQYXJzZShqWydkdWUnXSBhcyBTdHJpbmcpLA0KICAgICAgICBsYXN0OiBqWydsYXN0J10gPT0gbnVsbCA/IG51bGwgOiBEYXRlVGltZS50cnlQYXJzZShqWydsYXN0J10gYXMgU3RyaW5nKSwNCiAgICAgICk7DQoNCiAgYm9vbCBnZXQgc3R1ZGllZCA9PiBjb3JyZWN0ICsgd3JvbmcgPiAwOw0KICBib29sIGlzRHVlKERhdGVUaW1lIG5vdykgPT4NCiAgICAgIHN0dWRpZWQgJiYgKGR1ZSA9PSBudWxsIHx8ICFkdWUhLmlzQWZ0ZXIobm93KSk7DQp9DQoNCmNsYXNzIERpYWxvZ3VlQ2hvaWNlIHsNCiAgZmluYWwgU3RyaW5nIHRleHQsIGNuLCBmZWVkYmFjazsNCiAgZmluYWwgYm9vbCBjb3JyZWN0Ow0KICBEaWFsb2d1ZUNob2ljZSh7DQogICAgcmVxdWlyZWQgdGhpcy50ZXh0LA0KICAgIHJlcXVpcmVkIHRoaXMuY24sDQogICAgcmVxdWlyZWQgdGhpcy5mZWVkYmFjaywNCiAgICByZXF1aXJlZCB0aGlzLmNvcnJlY3QsDQogIH0pOw0KICBmYWN0b3J5IERpYWxvZ3VlQ2hvaWNlLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IERpYWxvZ3VlQ2hvaWNlKA0KICAgICAgICB0ZXh0OiBqWyd0ZXh0J10gYXMgU3RyaW5nLA0KICAgICAgICBjbjogalsnY24nXSBhcyBTdHJpbmcsDQogICAgICAgIGZlZWRiYWNrOiBqWydmZWVkYmFjayddIGFzIFN0cmluZz8gPz8gJycsDQogICAgICAgIGNvcnJlY3Q6IGpbJ2NvcnJlY3QnXSBhcyBib29sPyA/PyBmYWxzZSwNCiAgICAgICk7DQp9DQoNCmNsYXNzIERpYWxvZ3VlVHVybiB7DQogIGZpbmFsIFN0cmluZyBzcGVha2VyLCBqcCwgY247DQogIGZpbmFsIExpc3Q8RGlhbG9ndWVDaG9pY2U+IGNob2ljZXM7DQogIERpYWxvZ3VlVHVybih7DQogICAgcmVxdWlyZWQgdGhpcy5zcGVha2VyLA0KICAgIHJlcXVpcmVkIHRoaXMuanAsDQogICAgcmVxdWlyZWQgdGhpcy5jbiwNCiAgICByZXF1aXJlZCB0aGlzLmNob2ljZXMsDQogIH0pOw0KICBmYWN0b3J5IERpYWxvZ3VlVHVybi5mcm9tSnNvbihNYXA8U3RyaW5nLCBkeW5hbWljPiBqKSA9PiBEaWFsb2d1ZVR1cm4oDQogICAgICAgIHNwZWFrZXI6IGpbJ3NwZWFrZXInXSBhcyBTdHJpbmcsDQogICAgICAgIGpwOiBqWydqcCddIGFzIFN0cmluZywNCiAgICAgICAgY246IGpbJ2NuJ10gYXMgU3RyaW5nLA0KICAgICAgICBjaG9pY2VzOiAoalsnY2hvaWNlcyddIGFzIExpc3QpDQogICAgICAgICAgICAubWFwKChlKSA9PiBEaWFsb2d1ZUNob2ljZS5mcm9tSnNvbihlKSkNCiAgICAgICAgICAgIC50b0xpc3QoKSwNCiAgICAgICk7DQp9DQoNCmNsYXNzIERpYWxvZ3VlIHsNCiAgZmluYWwgU3RyaW5nIGlkLCBkb21haW5JZCwgdGl0bGUsIGxldmVsLCBzdHlsZSwgc2NlbmU7DQogIGZpbmFsIExpc3Q8RGlhbG9ndWVUdXJuPiB0dXJuczsNCiAgRGlhbG9ndWUoew0KICAgIHJlcXVpcmVkIHRoaXMuaWQsDQogICAgcmVxdWlyZWQgdGhpcy5kb21haW5JZCwNCiAgICByZXF1aXJlZCB0aGlzLnRpdGxlLA0KICAgIHJlcXVpcmVkIHRoaXMubGV2ZWwsDQogICAgcmVxdWlyZWQgdGhpcy5zdHlsZSwNCiAgICByZXF1aXJlZCB0aGlzLnNjZW5lLA0KICAgIHJlcXVpcmVkIHRoaXMudHVybnMsDQogIH0pOw0KICBmYWN0b3J5IERpYWxvZ3VlLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IERpYWxvZ3VlKA0KICAgICAgICBpZDogalsnaWQnXSBhcyBTdHJpbmcsDQogICAgICAgIGRvbWFpbklkOiBqWydkb21haW5JZCddIGFzIFN0cmluZywNCiAgICAgICAgdGl0bGU6IGpbJ3RpdGxlJ10gYXMgU3RyaW5nLA0KICAgICAgICBsZXZlbDogalsnbGV2ZWwnXSBhcyBTdHJpbmcsDQogICAgICAgIHN0eWxlOiBqWydzdHlsZSddIGFzIFN0cmluZywNCiAgICAgICAgc2NlbmU6IGpbJ3NjZW5lJ10gYXMgU3RyaW5nLA0KICAgICAgICB0dXJuczogKGpbJ3R1cm5zJ10gYXMgTGlzdCkNCiAgICAgICAgICAgIC5tYXAoKGUpID0+IERpYWxvZ3VlVHVybi5mcm9tSnNvbihlKSkNCiAgICAgICAgICAgIC50b0xpc3QoKSwNCiAgICAgICk7DQp9DQo=
+// 言路 KotobaPath 数据模型与内容仓库
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+
+class ContentRepository {
+  final Map<String, dynamic> raw;
+  final List<Domain> domains;
+  final List<Scene> scenes;
+  final List<WordItem> words;
+  final List<KanaItem> kana;
+  final List<KeigoCategory> keigoCategories;
+  final List<VerbForm> verbs;
+  final List<FormRule> formRules;
+  final List<Dialogue> dialogues;
+  final String reviewStatus;
+  final String contentVersion;
+
+  ContentRepository._({
+    required this.raw,
+    required this.domains,
+    required this.scenes,
+    required this.words,
+    required this.kana,
+    required this.keigoCategories,
+    required this.verbs,
+    required this.formRules,
+    required this.dialogues,
+    required this.reviewStatus,
+    required this.contentVersion,
+  });
+
+  static Future<ContentRepository> load() async {
+    final str = await rootBundle.loadString('assets/content/curriculum.json');
+    final map = json.decode(str) as Map<String, dynamic>;
+    final dlgStr = await rootBundle.loadString('assets/content/dialogues.json');
+    final dlgMap = json.decode(dlgStr) as Map<String, dynamic>;
+    return ContentRepository._(
+      raw: map,
+      domains: (map['domains'] as List).map((e) => Domain.fromJson(e)).toList(),
+      scenes: (map['scenes'] as List).map((e) => Scene.fromJson(e)).toList(),
+      words: (map['words'] as List).map((e) => WordItem.fromJson(e)).toList(),
+      kana: (map['kana'] as List).map((e) => KanaItem.fromJson(e)).toList(),
+      keigoCategories: (map['keigoCategories'] as List)
+          .map((e) => KeigoCategory.fromJson(e))
+          .toList(),
+      verbs: (map['verbs'] as List).map((e) => VerbForm.fromJson(e)).toList(),
+      formRules: (map['formRules'] as List)
+          .map((e) => FormRule.fromJson(e))
+          .toList(),
+      dialogues: (dlgMap['dialogues'] as List)
+          .map((e) => Dialogue.fromJson(e))
+          .toList(),
+      reviewStatus: map['meta']['reviewStatus'] as String? ?? 'draft',
+      contentVersion: map['meta']['version'] as String? ?? '0',
+    );
+  }
+
+  Domain? domainById(String id) {
+    for (final d in domains) {
+      if (d.id == id) return d;
+    }
+    return null;
+  }
+
+  Scene? sceneById(String id) {
+    for (final s in scenes) {
+      if (s.id == id) return s;
+    }
+    return null;
+  }
+
+  WordItem? wordById(String id) {
+    for (final w in words) {
+      if (w.id == id) return w;
+    }
+    return null;
+  }
+
+  KanaItem? kanaById(String id) {
+    for (final k in kana) {
+      if (k.id == id) return k;
+    }
+    return null;
+  }
+
+  Dialogue? dialogueById(String id) {
+    for (final d in dialogues) {
+      if (d.id == id) return d;
+    }
+    return null;
+  }
+
+  List<Scene> scenesOf(String domainId) =>
+      scenes.where((s) => s.domainId == domainId).toList();
+
+  List<WordItem> wordsOf(String domainId) =>
+      words.where((w) => w.domainId == domainId).toList();
+
+  List<String> get groups {
+    final seen = <String>{};
+    final out = <String>[];
+    for (final d in domains) {
+      if (seen.add(d.group)) out.add(d.group);
+    }
+    return out;
+  }
+}
+
+class Domain {
+  final String id, name, group, icon, tip;
+  final int sceneCount;
+  Domain({
+    required this.id,
+    required this.name,
+    required this.group,
+    required this.icon,
+    required this.tip,
+    required this.sceneCount,
+  });
+  factory Domain.fromJson(Map<String, dynamic> j) => Domain(
+        id: j['id'] as String,
+        name: j['name'] as String,
+        group: j['group'] as String,
+        icon: j['icon'] as String,
+        tip: j['tip'] as String,
+        sceneCount: j['sceneCount'] as int? ?? 0,
+      );
+}
+
+class SceneVariant {
+  final String jp, cn, context, style, label;
+  SceneVariant({
+    required this.jp,
+    required this.cn,
+    required this.context,
+    required this.style,
+    required this.label,
+  });
+  factory SceneVariant.fromJson(Map<String, dynamic> j) => SceneVariant(
+        jp: j['jp'] as String,
+        cn: j['cn'] as String,
+        context: j['context'] as String,
+        style: j['style'] as String,
+        label: j['label'] as String,
+      );
+}
+
+class Scene {
+  final String id, domainId, domainName, title, level, note;
+  final SceneVariant formal, casual;
+  Scene({
+    required this.id,
+    required this.domainId,
+    required this.domainName,
+    required this.title,
+    required this.level,
+    required this.note,
+    required this.formal,
+    required this.casual,
+  });
+  factory Scene.fromJson(Map<String, dynamic> j) => Scene(
+        id: j['id'] as String,
+        domainId: j['domainId'] as String,
+        domainName: j['domainName'] as String,
+        title: j['title'] as String,
+        level: j['level'] as String,
+        note: j['note'] as String,
+        formal: SceneVariant.fromJson(j['formal']),
+        casual: SceneVariant.fromJson(j['casual']),
+      );
+  String get politeKey => '$id:p';
+  String get casualKey => '$id:c';
+}
+
+class WordItem {
+  final String id, domainId, kanji, kana, cn;
+  WordItem({
+    required this.id,
+    required this.domainId,
+    required this.kanji,
+    required this.kana,
+    required this.cn,
+  });
+  factory WordItem.fromJson(Map<String, dynamic> j) => WordItem(
+        id: j['id'] as String,
+        domainId: j['domainId'] as String,
+        kanji: j['kanji'] as String,
+        kana: j['kana'] as String,
+        cn: j['cn'] as String,
+      );
+}
+
+class KanaItem {
+  final String id, script, scriptName, row, kana, romaji;
+  final bool basic;
+  KanaItem({
+    required this.id,
+    required this.script,
+    required this.scriptName,
+    required this.row,
+    required this.kana,
+    required this.romaji,
+    required this.basic,
+  });
+  factory KanaItem.fromJson(Map<String, dynamic> j) => KanaItem(
+        id: j['id'] as String,
+        script: j['script'] as String,
+        scriptName: j['scriptName'] as String,
+        row: j['row'] as String,
+        kana: j['kana'] as String,
+        romaji: j['romaji'] as String,
+        basic: j['basic'] as bool,
+      );
+}
+
+class KeigoCategory {
+  final String name, role, examples, note;
+  KeigoCategory({
+    required this.name,
+    required this.role,
+    required this.examples,
+    required this.note,
+  });
+  factory KeigoCategory.fromJson(Map<String, dynamic> j) => KeigoCategory(
+        name: j['name'] as String,
+        role: j['role'] as String,
+        examples: j['examples'] as String,
+        note: j['note'] as String,
+      );
+}
+
+class VerbForm {
+  final String verb, respect, humble1, humble2, teinei, plain, note;
+  VerbForm({
+    required this.verb,
+    required this.respect,
+    required this.humble1,
+    required this.humble2,
+    required this.teinei,
+    required this.plain,
+    required this.note,
+  });
+  factory VerbForm.fromJson(Map<String, dynamic> j) => VerbForm(
+        verb: j['verb'] as String,
+        respect: j['respect'] as String,
+        humble1: j['humble1'] as String,
+        humble2: j['humble2'] as String,
+        teinei: j['teinei'] as String,
+        plain: j['plain'] as String,
+        note: j['note'] as String,
+      );
+}
+
+class FormRule {
+  final String pattern, function, example, note;
+  FormRule({
+    required this.pattern,
+    required this.function,
+    required this.example,
+    required this.note,
+  });
+  factory FormRule.fromJson(Map<String, dynamic> j) => FormRule(
+        pattern: j['pattern'] as String,
+        function: j['function'] as String,
+        example: j['example'] as String,
+        note: j['note'] as String,
+      );
+}
+
+class StudyProgress {
+  int box;
+  int correct;
+  int wrong;
+  DateTime? due;
+  DateTime? last;
+
+  StudyProgress({
+    this.box = 0,
+    this.correct = 0,
+    this.wrong = 0,
+    this.due,
+    this.last,
+  });
+
+  Map<String, dynamic> toJson() => {
+        'box': box,
+        'correct': correct,
+        'wrong': wrong,
+        'due': due?.toIso8601String(),
+        'last': last?.toIso8601String(),
+      };
+
+  factory StudyProgress.fromJson(Map<String, dynamic> j) => StudyProgress(
+        box: j['box'] as int? ?? 0,
+        correct: j['correct'] as int? ?? 0,
+        wrong: j['wrong'] as int? ?? 0,
+        due: j['due'] == null ? null : DateTime.tryParse(j['due'] as String),
+        last: j['last'] == null ? null : DateTime.tryParse(j['last'] as String),
+      );
+
+  bool get studied => correct + wrong > 0;
+  bool isDue(DateTime now) =>
+      studied && (due == null || !due!.isAfter(now));
+}
+
+class DialogueChoice {
+  final String text, cn, feedback;
+  final bool correct;
+  DialogueChoice({
+    required this.text,
+    required this.cn,
+    required this.feedback,
+    required this.correct,
+  });
+  factory DialogueChoice.fromJson(Map<String, dynamic> j) => DialogueChoice(
+        text: j['text'] as String,
+        cn: j['cn'] as String,
+        feedback: j['feedback'] as String? ?? '',
+        correct: j['correct'] as bool? ?? false,
+      );
+}
+
+class DialogueTurn {
+  final String speaker, jp, cn;
+  final List<DialogueChoice> choices;
+  DialogueTurn({
+    required this.speaker,
+    required this.jp,
+    required this.cn,
+    required this.choices,
+  });
+  factory DialogueTurn.fromJson(Map<String, dynamic> j) => DialogueTurn(
+        speaker: j['speaker'] as String,
+        jp: j['jp'] as String,
+        cn: j['cn'] as String,
+        choices: (j['choices'] as List)
+            .map((e) => DialogueChoice.fromJson(e))
+            .toList(),
+      );
+}
+
+class Dialogue {
+  final String id, domainId, title, level, style, scene;
+  final List<DialogueTurn> turns;
+  Dialogue({
+    required this.id,
+    required this.domainId,
+    required this.title,
+    required this.level,
+    required this.style,
+    required this.scene,
+    required this.turns,
+  });
+  factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
+        id: j['id'] as String,
+        domainId: j['domainId'] as String,
+        title: j['title'] as String,
+        level: j['level'] as String,
+        style: j['style'] as String,
+        scene: j['scene'] as String,
+        turns: (j['turns'] as List)
+            .map((e) => DialogueTurn.fromJson(e))
+            .toList(),
+      );
+}

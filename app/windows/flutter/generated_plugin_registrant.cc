@@ -1,1 +1,20 @@
-Ly8KLy8gIEdlbmVyYXRlZCBmaWxlLiBEbyBub3QgZWRpdC4KLy8KCi8vIGNsYW5nLWZvcm1hdCBvZmYKCiNpbmNsdWRlICJnZW5lcmF0ZWRfcGx1Z2luX3JlZ2lzdHJhbnQuaCIKCiNpbmNsdWRlIDxhdWRpb3BsYXllcnNfd2luZG93cy9hdWRpb3BsYXllcnNfd2luZG93c19wbHVnaW4uaD4KI2luY2x1ZGUgPGZsdXR0ZXJfdHRzL2ZsdXR0ZXJfdHRzX3BsdWdpbi5oPgojaW5jbHVkZSA8cmVjb3JkX3dpbmRvd3MvcmVjb3JkX3dpbmRvd3NfcGx1Z2luX2NfYXBpLmg+Cgp2b2lkIFJlZ2lzdGVyUGx1Z2lucyhmbHV0dGVyOjpQbHVnaW5SZWdpc3RyeSogcmVnaXN0cnkpIHsKICBBdWRpb3BsYXllcnNXaW5kb3dzUGx1Z2luUmVnaXN0ZXJXaXRoUmVnaXN0cmFyKAogICAgICByZWdpc3RyeS0+R2V0UmVnaXN0cmFyRm9yUGx1Z2luKCJBdWRpb3BsYXllcnNXaW5kb3dzUGx1Z2luIikpOwogIEZsdXR0ZXJUdHNQbHVnaW5SZWdpc3RlcldpdGhSZWdpc3RyYXIoCiAgICAgIHJlZ2lzdHJ5LT5HZXRSZWdpc3RyYXJGb3JQbHVnaW4oIkZsdXR0ZXJUdHNQbHVnaW4iKSk7CiAgUmVjb3JkV2luZG93c1BsdWdpbkNBcGlSZWdpc3RlcldpdGhSZWdpc3RyYXIoCiAgICAgIHJlZ2lzdHJ5LT5HZXRSZWdpc3RyYXJGb3JQbHVnaW4oIlJlY29yZFdpbmRvd3NQbHVnaW5DQXBpIikpOwp9Cg==
+//
+//  Generated file. Do not edit.
+//
+
+// clang-format off
+
+#include "generated_plugin_registrant.h"
+
+#include <audioplayers_windows/audioplayers_windows_plugin.h>
+#include <flutter_tts/flutter_tts_plugin.h>
+#include <record_windows/record_windows_plugin_c_api.h>
+
+void RegisterPlugins(flutter::PluginRegistry* registry) {
+  AudioplayersWindowsPluginRegisterWithRegistrar(
+      registry->GetRegistrarForPlugin("AudioplayersWindowsPlugin"));
+  FlutterTtsPluginRegisterWithRegistrar(
+      registry->GetRegistrarForPlugin("FlutterTtsPlugin"));
+  RecordWindowsPluginCApiRegisterWithRegistrar(
+      registry->GetRegistrarForPlugin("RecordWindowsPluginCApi"));
+}

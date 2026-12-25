@@ -1,1 +1,288 @@
-I2luY2x1ZGUgIndpbjMyX3dpbmRvdy5oIg0KDQojaW5jbHVkZSA8ZHdtYXBpLmg+DQojaW5jbHVkZSA8Zmx1dHRlcl93aW5kb3dzLmg+DQoNCiNpbmNsdWRlICJyZXNvdXJjZS5oIg0KDQpuYW1lc3BhY2Ugew0KDQovLy8gV2luZG93IGF0dHJpYnV0ZSB0aGF0IGVuYWJsZXMgZGFyayBtb2RlIHdpbmRvdyBkZWNvcmF0aW9ucy4NCi8vLw0KLy8vIFJlZGVmaW5lZCBpbiBjYXNlIHRoZSBkZXZlbG9wZXIncyBtYWNoaW5lIGhhcyBhIFdpbmRvd3MgU0RLIG9sZGVyIHRoYW4NCi8vLyB2ZXJzaW9uIDEwLjAuMjIwMDAuMC4NCi8vLyBTZWU6IGh0dHBzOi8vZG9jcy5taWNyb3NvZnQuY29tL3dpbmRvd3Mvd2luMzIvYXBpL2R3bWFwaS9uZS1kd21hcGktZHdtd2luZG93YXR0cmlidXRlDQojaWZuZGVmIERXTVdBX1VTRV9JTU1FUlNJVkVfREFSS19NT0RFDQojZGVmaW5lIERXTVdBX1VTRV9JTU1FUlNJVkVfREFSS19NT0RFIDIwDQojZW5kaWYNCg0KY29uc3RleHByIGNvbnN0IHdjaGFyX3Qga1dpbmRvd0NsYXNzTmFtZVtdID0gTCJGTFVUVEVSX1JVTk5FUl9XSU4zMl9XSU5ET1ciOw0KDQovLy8gUmVnaXN0cnkga2V5IGZvciBhcHAgdGhlbWUgcHJlZmVyZW5jZS4NCi8vLw0KLy8vIEEgdmFsdWUgb2YgMCBpbmRpY2F0ZXMgYXBwcyBzaG91bGQgdXNlIGRhcmsgbW9kZS4gQSBub24temVybyBvciBtaXNzaW5nDQovLy8gdmFsdWUgaW5kaWNhdGVzIGFwcHMgc2hvdWxkIHVzZSBsaWdodCBtb2RlLg0KY29uc3RleHByIGNvbnN0IHdjaGFyX3Qga0dldFByZWZlcnJlZEJyaWdodG5lc3NSZWdLZXlbXSA9DQogIEwiU29mdHdhcmVcXE1pY3Jvc29mdFxcV2luZG93c1xcQ3VycmVudFZlcnNpb25cXFRoZW1lc1xcUGVyc29uYWxpemUiOw0KY29uc3RleHByIGNvbnN0IHdjaGFyX3Qga0dldFByZWZlcnJlZEJyaWdodG5lc3NSZWdWYWx1ZVtdID0gTCJBcHBzVXNlTGlnaHRUaGVtZSI7DQoNCi8vIFRoZSBudW1iZXIgb2YgV2luMzJXaW5kb3cgb2JqZWN0cyB0aGF0IGN1cnJlbnRseSBleGlzdC4NCnN0YXRpYyBpbnQgZ19hY3RpdmVfd2luZG93X2NvdW50ID0gMDsNCg0KdXNpbmcgRW5hYmxlTm9uQ2xpZW50RHBpU2NhbGluZyA9IEJPT0wgX19zdGRjYWxsKEhXTkQgaHduZCk7DQoNCi8vIFNjYWxlIGhlbHBlciB0byBjb252ZXJ0IGxvZ2ljYWwgc2NhbGVyIHZhbHVlcyB0byBwaHlzaWNhbCB1c2luZyBwYXNzZWQgaW4NCi8vIHNjYWxlIGZhY3Rvcg0KaW50IFNjYWxlKGludCBzb3VyY2UsIGRvdWJsZSBzY2FsZV9mYWN0b3IpIHsNCiAgcmV0dXJuIHN0YXRpY19jYXN0PGludD4oc291cmNlICogc2NhbGVfZmFjdG9yKTsNCn0NCg0KLy8gRHluYW1pY2FsbHkgbG9hZHMgdGhlIHxFbmFibGVOb25DbGllbnREcGlTY2FsaW5nfCBmcm9tIHRoZSBVc2VyMzIgbW9kdWxlLg0KLy8gVGhpcyBBUEkgaXMgb25seSBuZWVkZWQgZm9yIFBlck1vbml0b3IgVjEgYXdhcmVuZXNzIG1vZGUuDQp2b2lkIEVuYWJsZUZ1bGxEcGlTdXBwb3J0SWZBdmFpbGFibGUoSFdORCBod25kKSB7DQogIEhNT0RVTEUgdXNlcjMyX21vZHVsZSA9IExvYWRMaWJyYXJ5QSgiVXNlcjMyLmRsbCIpOw0KICBpZiAoIXVzZXIzMl9tb2R1bGUpIHsNCiAgICByZXR1cm47DQogIH0NCiAgYXV0byBlbmFibGVfbm9uX2NsaWVudF9kcGlfc2NhbGluZyA9DQogICAgICByZWludGVycHJldF9jYXN0PEVuYWJsZU5vbkNsaWVudERwaVNjYWxpbmcqPigNCiAgICAgICAgICBHZXRQcm9jQWRkcmVzcyh1c2VyMzJfbW9kdWxlLCAiRW5hYmxlTm9uQ2xpZW50RHBpU2NhbGluZyIpKTsNCiAgaWYgKGVuYWJsZV9ub25fY2xpZW50X2RwaV9zY2FsaW5nICE9IG51bGxwdHIpIHsNCiAgICBlbmFibGVfbm9uX2NsaWVudF9kcGlfc2NhbGluZyhod25kKTsNCiAgfQ0KICBGcmVlTGlicmFyeSh1c2VyMzJfbW9kdWxlKTsNCn0NCg0KfSAgLy8gbmFtZXNwYWNlDQoNCi8vIE1hbmFnZXMgdGhlIFdpbjMyV2luZG93J3Mgd2luZG93IGNsYXNzIHJlZ2lzdHJhdGlvbi4NCmNsYXNzIFdpbmRvd0NsYXNzUmVnaXN0cmFyIHsNCiBwdWJsaWM6DQogIH5XaW5kb3dDbGFzc1JlZ2lzdHJhcigpID0gZGVmYXVsdDsNCg0KICAvLyBSZXR1cm5zIHRoZSBzaW5nbGV0b24gcmVnaXN0cmFyIGluc3RhbmNlLg0KICBzdGF0aWMgV2luZG93Q2xhc3NSZWdpc3RyYXIqIEdldEluc3RhbmNlKCkgew0KICAgIGlmICghaW5zdGFuY2VfKSB7DQogICAgICBpbnN0YW5jZV8gPSBuZXcgV2luZG93Q2xhc3NSZWdpc3RyYXIoKTsNCiAgICB9DQogICAgcmV0dXJuIGluc3RhbmNlXzsNCiAgfQ0KDQogIC8vIFJldHVybnMgdGhlIG5hbWUgb2YgdGhlIHdpbmRvdyBjbGFzcywgcmVnaXN0ZXJpbmcgdGhlIGNsYXNzIGlmIGl0IGhhc24ndA0KICAvLyBwcmV2aW91c2x5IGJlZW4gcmVnaXN0ZXJlZC4NCiAgY29uc3Qgd2NoYXJfdCogR2V0V2luZG93Q2xhc3MoKTsNCg0KICAvLyBVbnJlZ2lzdGVycyB0aGUgd2luZG93IGNsYXNzLiBTaG91bGQgb25seSBiZSBjYWxsZWQgaWYgdGhlcmUgYXJlIG5vDQogIC8vIGluc3RhbmNlcyBvZiB0aGUgd2luZG93Lg0KICB2b2lkIFVucmVnaXN0ZXJXaW5kb3dDbGFzcygpOw0KDQogcHJpdmF0ZToNCiAgV2luZG93Q2xhc3NSZWdpc3RyYXIoKSA9IGRlZmF1bHQ7DQoNCiAgc3RhdGljIFdpbmRvd0NsYXNzUmVnaXN0cmFyKiBpbnN0YW5jZV87DQoNCiAgYm9vbCBjbGFzc19yZWdpc3RlcmVkXyA9IGZhbHNlOw0KfTsNCg0KV2luZG93Q2xhc3NSZWdpc3RyYXIqIFdpbmRvd0NsYXNzUmVnaXN0cmFyOjppbnN0YW5jZV8gPSBudWxscHRyOw0KDQpjb25zdCB3Y2hhcl90KiBXaW5kb3dDbGFzc1JlZ2lzdHJhcjo6R2V0V2luZG93Q2xhc3MoKSB7DQogIGlmICghY2xhc3NfcmVnaXN0ZXJlZF8pIHsNCiAgICBXTkRDTEFTUyB3aW5kb3dfY2xhc3N7fTsNCiAgICB3aW5kb3dfY2xhc3MuaEN1cnNvciA9IExvYWRDdXJzb3IobnVsbHB0ciwgSURDX0FSUk9XKTsNCiAgICB3aW5kb3dfY2xhc3MubHBzekNsYXNzTmFtZSA9IGtXaW5kb3dDbGFzc05hbWU7DQogICAgd2luZG93X2NsYXNzLnN0eWxlID0gQ1NfSFJFRFJBVyB8IENTX1ZSRURSQVc7DQogICAgd2luZG93X2NsYXNzLmNiQ2xzRXh0cmEgPSAwOw0KICAgIHdpbmRvd19jbGFzcy5jYlduZEV4dHJhID0gMDsNCiAgICB3aW5kb3dfY2xhc3MuaEluc3RhbmNlID0gR2V0TW9kdWxlSGFuZGxlKG51bGxwdHIpOw0KICAgIHdpbmRvd19jbGFzcy5oSWNvbiA9DQogICAgICAgIExvYWRJY29uKHdpbmRvd19jbGFzcy5oSW5zdGFuY2UsIE1BS0VJTlRSRVNPVVJDRShJRElfQVBQX0lDT04pKTsNCiAgICB3aW5kb3dfY2xhc3MuaGJyQmFja2dyb3VuZCA9IDA7DQogICAgd2luZG93X2NsYXNzLmxwc3pNZW51TmFtZSA9IG51bGxwdHI7DQogICAgd2luZG93X2NsYXNzLmxwZm5XbmRQcm9jID0gV2luMzJXaW5kb3c6OlduZFByb2M7DQogICAgUmVnaXN0ZXJDbGFzcygmd2luZG93X2NsYXNzKTsNCiAgICBjbGFzc19yZWdpc3RlcmVkXyA9IHRydWU7DQogIH0NCiAgcmV0dXJuIGtXaW5kb3dDbGFzc05hbWU7DQp9DQoNCnZvaWQgV2luZG93Q2xhc3NSZWdpc3RyYXI6OlVucmVnaXN0ZXJXaW5kb3dDbGFzcygpIHsNCiAgVW5yZWdpc3RlckNsYXNzKGtXaW5kb3dDbGFzc05hbWUsIG51bGxwdHIpOw0KICBjbGFzc19yZWdpc3RlcmVkXyA9IGZhbHNlOw0KfQ0KDQpXaW4zMldpbmRvdzo6V2luMzJXaW5kb3coKSB7DQogICsrZ19hY3RpdmVfd2luZG93X2NvdW50Ow0KfQ0KDQpXaW4zMldpbmRvdzo6fldpbjMyV2luZG93KCkgew0KICAtLWdfYWN0aXZlX3dpbmRvd19jb3VudDsNCiAgRGVzdHJveSgpOw0KfQ0KDQpib29sIFdpbjMyV2luZG93OjpDcmVhdGUoY29uc3Qgc3RkOjp3c3RyaW5nJiB0aXRsZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICBjb25zdCBQb2ludCYgb3JpZ2luLA0KICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemUmIHNpemUpIHsNCiAgRGVzdHJveSgpOw0KDQogIGNvbnN0IHdjaGFyX3QqIHdpbmRvd19jbGFzcyA9DQogICAgICBXaW5kb3dDbGFzc1JlZ2lzdHJhcjo6R2V0SW5zdGFuY2UoKS0+R2V0V2luZG93Q2xhc3MoKTsNCg0KICBjb25zdCBQT0lOVCB0YXJnZXRfcG9pbnQgPSB7c3RhdGljX2Nhc3Q8TE9ORz4ob3JpZ2luLngpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGljX2Nhc3Q8TE9ORz4ob3JpZ2luLnkpfTsNCiAgSE1PTklUT1IgbW9uaXRvciA9IE1vbml0b3JGcm9tUG9pbnQodGFyZ2V0X3BvaW50LCBNT05JVE9SX0RFRkFVTFRUT05FQVJFU1QpOw0KICBVSU5UIGRwaSA9IEZsdXR0ZXJEZXNrdG9wR2V0RHBpRm9yTW9uaXRvcihtb25pdG9yKTsNCiAgZG91YmxlIHNjYWxlX2ZhY3RvciA9IGRwaSAvIDk2LjA7DQoNCiAgSFdORCB3aW5kb3cgPSBDcmVhdGVXaW5kb3coDQogICAgICB3aW5kb3dfY2xhc3MsIHRpdGxlLmNfc3RyKCksIFdTX09WRVJMQVBQRURXSU5ET1csDQogICAgICBTY2FsZShvcmlnaW4ueCwgc2NhbGVfZmFjdG9yKSwgU2NhbGUob3JpZ2luLnksIHNjYWxlX2ZhY3RvciksDQogICAgICBTY2FsZShzaXplLndpZHRoLCBzY2FsZV9mYWN0b3IpLCBTY2FsZShzaXplLmhlaWdodCwgc2NhbGVfZmFjdG9yKSwNCiAgICAgIG51bGxwdHIsIG51bGxwdHIsIEdldE1vZHVsZUhhbmRsZShudWxscHRyKSwgdGhpcyk7DQoNCiAgaWYgKCF3aW5kb3cpIHsNCiAgICByZXR1cm4gZmFsc2U7DQogIH0NCg0KICBVcGRhdGVUaGVtZSh3aW5kb3cpOw0KDQogIHJldHVybiBPbkNyZWF0ZSgpOw0KfQ0KDQpib29sIFdpbjMyV2luZG93OjpTaG93KCkgew0KICByZXR1cm4gU2hvd1dpbmRvdyh3aW5kb3dfaGFuZGxlXywgU1dfU0hPV05PUk1BTCk7DQp9DQoNCi8vIHN0YXRpYw0KTFJFU1VMVCBDQUxMQkFDSyBXaW4zMldpbmRvdzo6V25kUHJvYyhIV05EIGNvbnN0IHdpbmRvdywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVUlOVCBjb25zdCBtZXNzYWdlLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBXUEFSQU0gY29uc3Qgd3BhcmFtLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBMUEFSQU0gY29uc3QgbHBhcmFtKSBub2V4Y2VwdCB7DQogIGlmIChtZXNzYWdlID09IFdNX05DQ1JFQVRFKSB7DQogICAgYXV0byB3aW5kb3dfc3RydWN0ID0gcmVpbnRlcnByZXRfY2FzdDxDUkVBVEVTVFJVQ1QqPihscGFyYW0pOw0KICAgIFNldFdpbmRvd0xvbmdQdHIod2luZG93LCBHV0xQX1VTRVJEQVRBLA0KICAgICAgICAgICAgICAgICAgICAgcmVpbnRlcnByZXRfY2FzdDxMT05HX1BUUj4od2luZG93X3N0cnVjdC0+bHBDcmVhdGVQYXJhbXMpKTsNCg0KICAgIGF1dG8gdGhhdCA9IHN0YXRpY19jYXN0PFdpbjMyV2luZG93Kj4od2luZG93X3N0cnVjdC0+bHBDcmVhdGVQYXJhbXMpOw0KICAgIEVuYWJsZUZ1bGxEcGlTdXBwb3J0SWZBdmFpbGFibGUod2luZG93KTsNCiAgICB0aGF0LT53aW5kb3dfaGFuZGxlXyA9IHdpbmRvdzsNCiAgfSBlbHNlIGlmIChXaW4zMldpbmRvdyogdGhhdCA9IEdldFRoaXNGcm9tSGFuZGxlKHdpbmRvdykpIHsNCiAgICByZXR1cm4gdGhhdC0+TWVzc2FnZUhhbmRsZXIod2luZG93LCBtZXNzYWdlLCB3cGFyYW0sIGxwYXJhbSk7DQogIH0NCg0KICByZXR1cm4gRGVmV2luZG93UHJvYyh3aW5kb3csIG1lc3NhZ2UsIHdwYXJhbSwgbHBhcmFtKTsNCn0NCg0KTFJFU1VMVA0KV2luMzJXaW5kb3c6Ok1lc3NhZ2VIYW5kbGVyKEhXTkQgaHduZCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBVSU5UIGNvbnN0IG1lc3NhZ2UsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgV1BBUkFNIGNvbnN0IHdwYXJhbSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMUEFSQU0gY29uc3QgbHBhcmFtKSBub2V4Y2VwdCB7DQogIHN3aXRjaCAobWVzc2FnZSkgew0KICAgIGNhc2UgV01fREVTVFJPWToNCiAgICAgIHdpbmRvd19oYW5kbGVfID0gbnVsbHB0cjsNCiAgICAgIERlc3Ryb3koKTsNCiAgICAgIGlmIChxdWl0X29uX2Nsb3NlXykgew0KICAgICAgICBQb3N0UXVpdE1lc3NhZ2UoMCk7DQogICAgICB9DQogICAgICByZXR1cm4gMDsNCg0KICAgIGNhc2UgV01fRFBJQ0hBTkdFRDogew0KICAgICAgYXV0byBuZXdSZWN0U2l6ZSA9IHJlaW50ZXJwcmV0X2Nhc3Q8UkVDVCo+KGxwYXJhbSk7DQogICAgICBMT05HIG5ld1dpZHRoID0gbmV3UmVjdFNpemUtPnJpZ2h0IC0gbmV3UmVjdFNpemUtPmxlZnQ7DQogICAgICBMT05HIG5ld0hlaWdodCA9IG5ld1JlY3RTaXplLT5ib3R0b20gLSBuZXdSZWN0U2l6ZS0+dG9wOw0KDQogICAgICBTZXRXaW5kb3dQb3MoaHduZCwgbnVsbHB0ciwgbmV3UmVjdFNpemUtPmxlZnQsIG5ld1JlY3RTaXplLT50b3AsIG5ld1dpZHRoLA0KICAgICAgICAgICAgICAgICAgIG5ld0hlaWdodCwgU1dQX05PWk9SREVSIHwgU1dQX05PQUNUSVZBVEUpOw0KDQogICAgICByZXR1cm4gMDsNCiAgICB9DQogICAgY2FzZSBXTV9TSVpFOiB7DQogICAgICBSRUNUIHJlY3QgPSBHZXRDbGllbnRBcmVhKCk7DQogICAgICBpZiAoY2hpbGRfY29udGVudF8gIT0gbnVsbHB0cikgew0KICAgICAgICAvLyBTaXplIGFuZCBwb3NpdGlvbiB0aGUgY2hpbGQgd2luZG93Lg0KICAgICAgICBNb3ZlV2luZG93KGNoaWxkX2NvbnRlbnRfLCByZWN0LmxlZnQsIHJlY3QudG9wLCByZWN0LnJpZ2h0IC0gcmVjdC5sZWZ0LA0KICAgICAgICAgICAgICAgICAgIHJlY3QuYm90dG9tIC0gcmVjdC50b3AsIFRSVUUpOw0KICAgICAgfQ0KICAgICAgcmV0dXJuIDA7DQogICAgfQ0KDQogICAgY2FzZSBXTV9BQ1RJVkFURToNCiAgICAgIGlmIChjaGlsZF9jb250ZW50XyAhPSBudWxscHRyKSB7DQogICAgICAgIFNldEZvY3VzKGNoaWxkX2NvbnRlbnRfKTsNCiAgICAgIH0NCiAgICAgIHJldHVybiAwOw0KDQogICAgY2FzZSBXTV9EV01DT0xPUklaQVRJT05DT0xPUkNIQU5HRUQ6DQogICAgICBVcGRhdGVUaGVtZShod25kKTsNCiAgICAgIHJldHVybiAwOw0KICB9DQoNCiAgcmV0dXJuIERlZldpbmRvd1Byb2Mod2luZG93X2hhbmRsZV8sIG1lc3NhZ2UsIHdwYXJhbSwgbHBhcmFtKTsNCn0NCg0Kdm9pZCBXaW4zMldpbmRvdzo6RGVzdHJveSgpIHsNCiAgT25EZXN0cm95KCk7DQoNCiAgaWYgKHdpbmRvd19oYW5kbGVfKSB7DQogICAgRGVzdHJveVdpbmRvdyh3aW5kb3dfaGFuZGxlXyk7DQogICAgd2luZG93X2hhbmRsZV8gPSBudWxscHRyOw0KICB9DQogIGlmIChnX2FjdGl2ZV93aW5kb3dfY291bnQgPT0gMCkgew0KICAgIFdpbmRvd0NsYXNzUmVnaXN0cmFyOjpHZXRJbnN0YW5jZSgpLT5VbnJlZ2lzdGVyV2luZG93Q2xhc3MoKTsNCiAgfQ0KfQ0KDQpXaW4zMldpbmRvdyogV2luMzJXaW5kb3c6OkdldFRoaXNGcm9tSGFuZGxlKEhXTkQgY29uc3Qgd2luZG93KSBub2V4Y2VwdCB7DQogIHJldHVybiByZWludGVycHJldF9jYXN0PFdpbjMyV2luZG93Kj4oDQogICAgICBHZXRXaW5kb3dMb25nUHRyKHdpbmRvdywgR1dMUF9VU0VSREFUQSkpOw0KfQ0KDQp2b2lkIFdpbjMyV2luZG93OjpTZXRDaGlsZENvbnRlbnQoSFdORCBjb250ZW50KSB7DQogIGNoaWxkX2NvbnRlbnRfID0gY29udGVudDsNCiAgU2V0UGFyZW50KGNvbnRlbnQsIHdpbmRvd19oYW5kbGVfKTsNCiAgUkVDVCBmcmFtZSA9IEdldENsaWVudEFyZWEoKTsNCg0KICBNb3ZlV2luZG93KGNvbnRlbnQsIGZyYW1lLmxlZnQsIGZyYW1lLnRvcCwgZnJhbWUucmlnaHQgLSBmcmFtZS5sZWZ0LA0KICAgICAgICAgICAgIGZyYW1lLmJvdHRvbSAtIGZyYW1lLnRvcCwgdHJ1ZSk7DQoNCiAgU2V0Rm9jdXMoY2hpbGRfY29udGVudF8pOw0KfQ0KDQpSRUNUIFdpbjMyV2luZG93OjpHZXRDbGllbnRBcmVhKCkgew0KICBSRUNUIGZyYW1lOw0KICBHZXRDbGllbnRSZWN0KHdpbmRvd19oYW5kbGVfLCAmZnJhbWUpOw0KICByZXR1cm4gZnJhbWU7DQp9DQoNCkhXTkQgV2luMzJXaW5kb3c6OkdldEhhbmRsZSgpIHsNCiAgcmV0dXJuIHdpbmRvd19oYW5kbGVfOw0KfQ0KDQp2b2lkIFdpbjMyV2luZG93OjpTZXRRdWl0T25DbG9zZShib29sIHF1aXRfb25fY2xvc2UpIHsNCiAgcXVpdF9vbl9jbG9zZV8gPSBxdWl0X29uX2Nsb3NlOw0KfQ0KDQpib29sIFdpbjMyV2luZG93OjpPbkNyZWF0ZSgpIHsNCiAgLy8gTm8tb3A7IHByb3ZpZGVkIGZvciBzdWJjbGFzc2VzLg0KICByZXR1cm4gdHJ1ZTsNCn0NCg0Kdm9pZCBXaW4zMldpbmRvdzo6T25EZXN0cm95KCkgew0KICAvLyBOby1vcDsgcHJvdmlkZWQgZm9yIHN1YmNsYXNzZXMuDQp9DQoNCnZvaWQgV2luMzJXaW5kb3c6OlVwZGF0ZVRoZW1lKEhXTkQgY29uc3Qgd2luZG93KSB7DQogIERXT1JEIGxpZ2h0X21vZGU7DQogIERXT1JEIGxpZ2h0X21vZGVfc2l6ZSA9IHNpemVvZihsaWdodF9tb2RlKTsNCiAgTFNUQVRVUyByZXN1bHQgPSBSZWdHZXRWYWx1ZShIS0VZX0NVUlJFTlRfVVNFUiwga0dldFByZWZlcnJlZEJyaWdodG5lc3NSZWdLZXksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga0dldFByZWZlcnJlZEJyaWdodG5lc3NSZWdWYWx1ZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBSUkZfUlRfUkVHX0RXT1JELCBudWxscHRyLCAmbGlnaHRfbW9kZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAmbGlnaHRfbW9kZV9zaXplKTsNCg0KICBpZiAocmVzdWx0ID09IEVSUk9SX1NVQ0NFU1MpIHsNCiAgICBCT09MIGVuYWJsZV9kYXJrX21vZGUgPSBsaWdodF9tb2RlID09IDA7DQogICAgRHdtU2V0V2luZG93QXR0cmlidXRlKHdpbmRvdywgRFdNV0FfVVNFX0lNTUVSU0lWRV9EQVJLX01PREUsDQogICAgICAgICAgICAgICAgICAgICAgICAgICZlbmFibGVfZGFya19tb2RlLCBzaXplb2YoZW5hYmxlX2RhcmtfbW9kZSkpOw0KICB9DQp9DQo=
+#include "win32_window.h"
+
+#include <dwmapi.h>
+#include <flutter_windows.h>
+
+#include "resource.h"
+
+namespace {
+
+/// Window attribute that enables dark mode window decorations.
+///
+/// Redefined in case the developer's machine has a Windows SDK older than
+/// version 10.0.22000.0.
+/// See: https://docs.microsoft.com/windows/win32/api/dwmapi/ne-dwmapi-dwmwindowattribute
+#ifndef DWMWA_USE_IMMERSIVE_DARK_MODE
+#define DWMWA_USE_IMMERSIVE_DARK_MODE 20
+#endif
+
+constexpr const wchar_t kWindowClassName[] = L"FLUTTER_RUNNER_WIN32_WINDOW";
+
+/// Registry key for app theme preference.
+///
+/// A value of 0 indicates apps should use dark mode. A non-zero or missing
+/// value indicates apps should use light mode.
+constexpr const wchar_t kGetPreferredBrightnessRegKey[] =
+  L"Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize";
+constexpr const wchar_t kGetPreferredBrightnessRegValue[] = L"AppsUseLightTheme";
+
+// The number of Win32Window objects that currently exist.
+static int g_active_window_count = 0;
+
+using EnableNonClientDpiScaling = BOOL __stdcall(HWND hwnd);
+
+// Scale helper to convert logical scaler values to physical using passed in
+// scale factor
+int Scale(int source, double scale_factor) {
+  return static_cast<int>(source * scale_factor);
+}
+
+// Dynamically loads the |EnableNonClientDpiScaling| from the User32 module.
+// This API is only needed for PerMonitor V1 awareness mode.
+void EnableFullDpiSupportIfAvailable(HWND hwnd) {
+  HMODULE user32_module = LoadLibraryA("User32.dll");
+  if (!user32_module) {
+    return;
+  }
+  auto enable_non_client_dpi_scaling =
+      reinterpret_cast<EnableNonClientDpiScaling*>(
+          GetProcAddress(user32_module, "EnableNonClientDpiScaling"));
+  if (enable_non_client_dpi_scaling != nullptr) {
+    enable_non_client_dpi_scaling(hwnd);
+  }
+  FreeLibrary(user32_module);
+}
+
+}  // namespace
+
+// Manages the Win32Window's window class registration.
+class WindowClassRegistrar {
+ public:
+  ~WindowClassRegistrar() = default;
+
+  // Returns the singleton registrar instance.
+  static WindowClassRegistrar* GetInstance() {
+    if (!instance_) {
+      instance_ = new WindowClassRegistrar();
+    }
+    return instance_;
+  }
+
+  // Returns the name of the window class, registering the class if it hasn't
+  // previously been registered.
+  const wchar_t* GetWindowClass();
+
+  // Unregisters the window class. Should only be called if there are no
+  // instances of the window.
+  void UnregisterWindowClass();
+
+ private:
+  WindowClassRegistrar() = default;
+
+  static WindowClassRegistrar* instance_;
+
+  bool class_registered_ = false;
+};
+
+WindowClassRegistrar* WindowClassRegistrar::instance_ = nullptr;
+
+const wchar_t* WindowClassRegistrar::GetWindowClass() {
+  if (!class_registered_) {
+    WNDCLASS window_class{};
+    window_class.hCursor = LoadCursor(nullptr, IDC_ARROW);
+    window_class.lpszClassName = kWindowClassName;
+    window_class.style = CS_HREDRAW | CS_VREDRAW;
+    window_class.cbClsExtra = 0;
+    window_class.cbWndExtra = 0;
+    window_class.hInstance = GetModuleHandle(nullptr);
+    window_class.hIcon =
+        LoadIcon(window_class.hInstance, MAKEINTRESOURCE(IDI_APP_ICON));
+    window_class.hbrBackground = 0;
+    window_class.lpszMenuName = nullptr;
+    window_class.lpfnWndProc = Win32Window::WndProc;
+    RegisterClass(&window_class);
+    class_registered_ = true;
+  }
+  return kWindowClassName;
+}
+
+void WindowClassRegistrar::UnregisterWindowClass() {
+  UnregisterClass(kWindowClassName, nullptr);
+  class_registered_ = false;
+}
+
+Win32Window::Win32Window() {
+  ++g_active_window_count;
+}
+
+Win32Window::~Win32Window() {
+  --g_active_window_count;
+  Destroy();
+}
+
+bool Win32Window::Create(const std::wstring& title,
+                         const Point& origin,
+                         const Size& size) {
+  Destroy();
+
+  const wchar_t* window_class =
+      WindowClassRegistrar::GetInstance()->GetWindowClass();
+
+  const POINT target_point = {static_cast<LONG>(origin.x),
+                              static_cast<LONG>(origin.y)};
+  HMONITOR monitor = MonitorFromPoint(target_point, MONITOR_DEFAULTTONEAREST);
+  UINT dpi = FlutterDesktopGetDpiForMonitor(monitor);
+  double scale_factor = dpi / 96.0;
+
+  HWND window = CreateWindow(
+      window_class, title.c_str(), WS_OVERLAPPEDWINDOW,
+      Scale(origin.x, scale_factor), Scale(origin.y, scale_factor),
+      Scale(size.width, scale_factor), Scale(size.height, scale_factor),
+      nullptr, nullptr, GetModuleHandle(nullptr), this);
+
+  if (!window) {
+    return false;
+  }
+
+  UpdateTheme(window);
+
+  return OnCreate();
+}
+
+bool Win32Window::Show() {
+  return ShowWindow(window_handle_, SW_SHOWNORMAL);
+}
+
+// static
+LRESULT CALLBACK Win32Window::WndProc(HWND const window,
+                                      UINT const message,
+                                      WPARAM const wparam,
+                                      LPARAM const lparam) noexcept {
+  if (message == WM_NCCREATE) {
+    auto window_struct = reinterpret_cast<CREATESTRUCT*>(lparam);
+    SetWindowLongPtr(window, GWLP_USERDATA,
+                     reinterpret_cast<LONG_PTR>(window_struct->lpCreateParams));
+
+    auto that = static_cast<Win32Window*>(window_struct->lpCreateParams);
+    EnableFullDpiSupportIfAvailable(window);
+    that->window_handle_ = window;
+  } else if (Win32Window* that = GetThisFromHandle(window)) {
+    return that->MessageHandler(window, message, wparam, lparam);
+  }
+
+  return DefWindowProc(window, message, wparam, lparam);
+}
+
+LRESULT
+Win32Window::MessageHandler(HWND hwnd,
+                            UINT const message,
+                            WPARAM const wparam,
+                            LPARAM const lparam) noexcept {
+  switch (message) {
+    case WM_DESTROY:
+      window_handle_ = nullptr;
+      Destroy();
+      if (quit_on_close_) {
+        PostQuitMessage(0);
+      }
+      return 0;
+
+    case WM_DPICHANGED: {
+      auto newRectSize = reinterpret_cast<RECT*>(lparam);
+      LONG newWidth = newRectSize->right - newRectSize->left;
+      LONG newHeight = newRectSize->bottom - newRectSize->top;
+
+      SetWindowPos(hwnd, nullptr, newRectSize->left, newRectSize->top, newWidth,
+                   newHeight, SWP_NOZORDER | SWP_NOACTIVATE);
+
+      return 0;
+    }
+    case WM_SIZE: {
+      RECT rect = GetClientArea();
+      if (child_content_ != nullptr) {
+        // Size and position the child window.
+        MoveWindow(child_content_, rect.left, rect.top, rect.right - rect.left,
+                   rect.bottom - rect.top, TRUE);
+      }
+      return 0;
+    }
+
+    case WM_ACTIVATE:
+      if (child_content_ != nullptr) {
+        SetFocus(child_content_);
+      }
+      return 0;
+
+    case WM_DWMCOLORIZATIONCOLORCHANGED:
+      UpdateTheme(hwnd);
+      return 0;
+  }
+
+  return DefWindowProc(window_handle_, message, wparam, lparam);
+}
+
+void Win32Window::Destroy() {
+  OnDestroy();
+
+  if (window_handle_) {
+    DestroyWindow(window_handle_);
+    window_handle_ = nullptr;
+  }
+  if (g_active_window_count == 0) {
+    WindowClassRegistrar::GetInstance()->UnregisterWindowClass();
+  }
+}
+
+Win32Window* Win32Window::GetThisFromHandle(HWND const window) noexcept {
+  return reinterpret_cast<Win32Window*>(
+      GetWindowLongPtr(window, GWLP_USERDATA));
+}
+
+void Win32Window::SetChildContent(HWND content) {
+  child_content_ = content;
+  SetParent(content, window_handle_);
+  RECT frame = GetClientArea();
+
+  MoveWindow(content, frame.left, frame.top, frame.right - frame.left,
+             frame.bottom - frame.top, true);
+
+  SetFocus(child_content_);
+}
+
+RECT Win32Window::GetClientArea() {
+  RECT frame;
+  GetClientRect(window_handle_, &frame);
+  return frame;
+}
+
+HWND Win32Window::GetHandle() {
+  return window_handle_;
+}
+
+void Win32Window::SetQuitOnClose(bool quit_on_close) {
+  quit_on_close_ = quit_on_close;
+}
+
+bool Win32Window::OnCreate() {
+  // No-op; provided for subclasses.
+  return true;
+}
+
+void Win32Window::OnDestroy() {
+  // No-op; provided for subclasses.
+}
+
+void Win32Window::UpdateTheme(HWND const window) {
+  DWORD light_mode;
+  DWORD light_mode_size = sizeof(light_mode);
+  LSTATUS result = RegGetValue(HKEY_CURRENT_USER, kGetPreferredBrightnessRegKey,
+                               kGetPreferredBrightnessRegValue,
+                               RRF_RT_REG_DWORD, nullptr, &light_mode,
+                               &light_mode_size);
+
+  if (result == ERROR_SUCCESS) {
+    BOOL enable_dark_mode = light_mode == 0;
+    DwmSetWindowAttribute(window, DWMWA_USE_IMMERSIVE_DARK_MODE,
+                          &enable_dark_mode, sizeof(enable_dark_mode));
+  }
+}

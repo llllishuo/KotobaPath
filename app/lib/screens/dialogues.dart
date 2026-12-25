@@ -1,1 +1,431 @@
-Ly8g5aSa6L2u5oOF5pmv5a+56K+d77ya5YiX6KGo5LiO6KeS6Imy5a+56K+d57uD5LmgDQppbXBvcnQgJ3BhY2thZ2U6bWF0ZXJpYWxfdWkvbWF0ZXJpYWxfdWkuZGFydCc7DQoNCmltcG9ydCAnLi4vYXBwX3N0YXRlLmRhcnQnOw0KaW1wb3J0ICcuLi9jb21tb24uZGFydCc7DQppbXBvcnQgJy4uL21vZGVscy5kYXJ0JzsNCmltcG9ydCAnLi4vc3BlZWNoX3NlcnZpY2UuZGFydCc7DQoNCmNsYXNzIERpYWxvZ3VlTGlzdFBhZ2UgZXh0ZW5kcyBTdGF0ZWxlc3NXaWRnZXQgew0KICBmaW5hbCBDb250ZW50UmVwb3NpdG9yeSByZXBvOw0KICBmaW5hbCBBcHBTdGF0ZSBzdGF0ZTsNCiAgY29uc3QgRGlhbG9ndWVMaXN0UGFnZSh7c3VwZXIua2V5LCByZXF1aXJlZCB0aGlzLnJlcG8sIHJlcXVpcmVkIHRoaXMuc3RhdGV9KTsNCg0KICBAb3ZlcnJpZGUNCiAgV2lkZ2V0IGJ1aWxkKEJ1aWxkQ29udGV4dCBjb250ZXh0KSB7DQogICAgZmluYWwgdGhlbWUgPSBUaGVtZS5vZihjb250ZXh0KTsNCiAgICBmaW5hbCBkaWFsb2d1ZXMgPSByZXBvLmRpYWxvZ3VlczsNCiAgICByZXR1cm4gU2NhZmZvbGQoDQogICAgICBhcHBCYXI6IEFwcEJhcih0aXRsZTogY29uc3QgVGV4dCgn5aSa6L2u5oOF5pmv5a+56K+dJykpLA0KICAgICAgYm9keTogQ2VudGVyKA0KICAgICAgICBjaGlsZDogQ29uc3RyYWluZWRCb3goDQogICAgICAgICAgY29uc3RyYWludHM6IGNvbnN0IEJveENvbnN0cmFpbnRzKG1heFdpZHRoOiA5MDApLA0KICAgICAgICAgIGNoaWxkOiBMaXN0VmlldygNCiAgICAgICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuZnJvbUxUUkIoMTgsIDQsIDE4LCAyOCksDQogICAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgICBSb3coDQogICAgICAgICAgICAgICAgY2hpbGRyZW46IFsNCiAgICAgICAgICAgICAgICAgIEV4cGFuZGVkKA0KICAgICAgICAgICAgICAgICAgICBjaGlsZDogQ29sdW1uKA0KICAgICAgICAgICAgICAgICAgICAgIGNyb3NzQXhpc0FsaWdubWVudDogQ3Jvc3NBeGlzQWxpZ25tZW50LnN0YXJ0LA0KICAgICAgICAgICAgICAgICAgICAgIGNoaWxkcmVuOiBbDQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCfkuIDova7kuIDova7lm57lupTvvIzogIzkuI3mmK/og4zkuIDlj6XlsLHotbAnLCBzdHlsZTogdGhlbWUudGV4dFRoZW1lLnRpdGxlTWVkaXVtPy5jb3B5V2l0aChmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc4MDApKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogNCksDQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCflt7Lnu4MgJHtzdGF0ZS5jb21wbGV0ZWREaWFsb2d1ZUNvdW50fS8ke2RpYWxvZ3Vlcy5sZW5ndGh9IOS4quWvueivnScsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGU6IHRoZW1lLnRleHRUaGVtZS5ib2R5U21hbGw/LmNvcHlXaXRoKGNvbG9yOiB0aGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50KSksDQogICAgICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICBQaWxsKCcke2RpYWxvZ3Vlcy5sZW5ndGh9IOS4quaDheaZrycsIGljb246IEljb25zLmZvcnVtX3JvdW5kZWQpLA0KICAgICAgICAgICAgICAgIF0sDQogICAgICAgICAgICAgICksDQogICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogMTIpLA0KICAgICAgICAgICAgICBjb25zdCBOb3RpY2VCYW5uZXIoDQogICAgICAgICAgICAgICAgJ+mAiemUmeaXtuWFiOeci+WPjemmiOWGjemHjeivle+8jOebtOWIsOivtOWHuumAguWQiOW9k+WJjeWvueixoeWSjOWcuuWQiOeahOWbnuW6lOOAguekvOiyjOi3r+e6v+S4juaZrumAmi/pmo/mhI/ot6/nur/liIblvIDnu4PvvJvkuK3mloflj6/ku6Xpmo/ml7bpmpDol4/vvIzlgZrml6DlrZfluZXmjJHmiJjjgIInLA0KICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICBjb25zdCBTZWN0aW9uSGVhZGVyKCfpgInmi6nlr7nor50nKSwNCiAgICAgICAgICAgICAgLi4uZGlhbG9ndWVzLm1hcCgoZCkgew0KICAgICAgICAgICAgICAgIGZpbmFsIGRvbmUgPSBzdGF0ZS5pc0RpYWxvZ3VlRG9uZShkLmlkKTsNCiAgICAgICAgICAgICAgICBmaW5hbCBkb21haW5OYW1lID0gcmVwby5kb21haW5CeUlkKGQuZG9tYWluSWQpPy5uYW1lID8/ICfnu7zlkIgnOw0KICAgICAgICAgICAgICAgIHJldHVybiBQYWRkaW5nKA0KICAgICAgICAgICAgICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5vbmx5KGJvdHRvbTogOSksDQogICAgICAgICAgICAgICAgICBjaGlsZDogSW5rV2VsbCgNCiAgICAgICAgICAgICAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoMTYpLA0KICAgICAgICAgICAgICAgICAgICBvblRhcDogKCkgPT4gTmF2aWdhdG9yLm9mKGNvbnRleHQpLnB1c2goTWF0ZXJpYWxQYWdlUm91dGUoDQogICAgICAgICAgICAgICAgICAgICAgYnVpbGRlcjogKF8pID0+IERpYWxvZ3VlUGxheWVyUGFnZShkaWFsb2d1ZTogZCwgc3RhdGU6IHN0YXRlKSwNCiAgICAgICAgICAgICAgICAgICAgKSksDQogICAgICAgICAgICAgICAgICAgIGNoaWxkOiBDb250YWluZXIoDQogICAgICAgICAgICAgICAgICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5hbGwoMTQpLA0KICAgICAgICAgICAgICAgICAgICAgIGRlY29yYXRpb246IEJveERlY29yYXRpb24oDQogICAgICAgICAgICAgICAgICAgICAgICBjb2xvcjogdGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDE2KSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGJvcmRlcjogQm9yZGVyLmFsbChjb2xvcjogZG9uZSA/IGtUZWFsLndpdGhWYWx1ZXMoYWxwaGE6IDAuNTUpIDogdGhlbWUuY29sb3JTY2hlbWUub3V0bGluZVZhcmlhbnQud2l0aFZhbHVlcyhhbHBoYTogMC43KSksDQogICAgICAgICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICAgICAgICBjaGlsZDogUm93KA0KICAgICAgICAgICAgICAgICAgICAgICAgY3Jvc3NBeGlzQWxpZ25tZW50OiBDcm9zc0F4aXNBbGlnbm1lbnQuc3RhcnQsDQogICAgICAgICAgICAgICAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgICAgICAgICAgICAgICBDb250YWluZXIoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgd2lkdGg6IDQyLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhlaWdodDogNDIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVjb3JhdGlvbjogQm94RGVjb3JhdGlvbihjb2xvcjogKGRvbmUgPyBrVGVhbCA6IGtBbWJlcikud2l0aFZhbHVlcyhhbHBoYTogMC4xMSksIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDEyKSksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hpbGQ6IEljb24oZG9uZSA/IEljb25zLmNoZWNrX3JvdW5kZWQgOiBJY29ucy5jaGF0X2J1YmJsZV9vdXRsaW5lX3JvdW5kZWQsIGNvbG9yOiBkb25lID8ga1RlYWwgOiBrQW1iZXIsIHNpemU6IDIyKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3god2lkdGg6IDEyKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgRXhwYW5kZWQoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hpbGQ6IENvbHVtbigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNyb3NzQXhpc0FsaWdubWVudDogQ3Jvc3NBeGlzQWxpZ25tZW50LnN0YXJ0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hpbGRyZW46IFsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUm93KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoaWxkcmVuOiBbDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQaWxsKGQubGV2ZWwsIGNvbG9yOiBsZXZlbENvbG9yKGQubGV2ZWwpKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KHdpZHRoOiA4KSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEZsZXhpYmxlKGNoaWxkOiBUZXh0KGQudGl0bGUsIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUudGl0bGVTbWFsbD8uY29weVdpdGgoZm9udFdlaWdodDogRm9udFdlaWdodC53ODAwKSkpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIF0sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogNiksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoJyRkb21haW5OYW1lIMK3ICR7ZC5zdHlsZX0gwrcgJHtkLnR1cm5zLmxlbmd0aH0g6L2uJywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUuYm9keVNtYWxsPy5jb3B5V2l0aChjb2xvcjoga1RlYWwpKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAzKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChkLnNjZW5lLCBtYXhMaW5lczogMiwgb3ZlcmZsb3c6IFRleHRPdmVyZmxvdy5lbGxpcHNpcywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUuYm9keVNtYWxsPy5jb3B5V2l0aChjb2xvcjogdGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgICAgICAgICBjb25zdCBTaXplZEJveCh3aWR0aDogNiksDQogICAgICAgICAgICAgICAgICAgICAgICAgIEljb24oZG9uZSA/IEljb25zLnJlZnJlc2hfcm91bmRlZCA6IEljb25zLmNoZXZyb25fcmlnaHRfcm91bmRlZCwgY29sb3I6IGRvbmUgPyBrVGVhbCA6IHRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmUpLA0KICAgICAgICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICApOw0KICAgICAgICAgICAgICB9KSwNCiAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxMCksDQogICAgICAgICAgICAgIGNvbnN0IE5vdGljZUJhbm5lcign5a+56K+d5Li6IEFJIOagt+eov++8jOWwmuacque7j+i/h+aXpeivreavjeivremAkOadoeWuoeagoe+8m+ato+W8j+WPkeW4g+WJjemcgOimgeaVmeW4iC/mr43or63nvJbovpHlpI3moLjmlazor63jgIHor63looPlkozlj6/mjqXlj5flm57nrZTjgIInLCB3YXJuOiB0cnVlKSwNCiAgICAgICAgICAgIF0sDQogICAgICAgICAgKSwNCiAgICAgICAgKSwNCiAgICAgICksDQogICAgKTsNCiAgfQ0KfQ0KDQpjbGFzcyBfQ2hhdE1lc3NhZ2Ugew0KICBmaW5hbCBTdHJpbmcgc3BlYWtlciwganAsIGNuOw0KICBmaW5hbCBib29sIGxlYXJuZXI7DQogIF9DaGF0TWVzc2FnZSh7cmVxdWlyZWQgdGhpcy5zcGVha2VyLCByZXF1aXJlZCB0aGlzLmpwLCByZXF1aXJlZCB0aGlzLmNuLCByZXF1aXJlZCB0aGlzLmxlYXJuZXJ9KTsNCn0NCg0KY2xhc3MgRGlhbG9ndWVQbGF5ZXJQYWdlIGV4dGVuZHMgU3RhdGVmdWxXaWRnZXQgew0KICBmaW5hbCBEaWFsb2d1ZSBkaWFsb2d1ZTsNCiAgZmluYWwgQXBwU3RhdGUgc3RhdGU7DQogIGNvbnN0IERpYWxvZ3VlUGxheWVyUGFnZSh7c3VwZXIua2V5LCByZXF1aXJlZCB0aGlzLmRpYWxvZ3VlLCByZXF1aXJlZCB0aGlzLnN0YXRlfSk7DQoNCiAgQG92ZXJyaWRlDQogIFN0YXRlPERpYWxvZ3VlUGxheWVyUGFnZT4gY3JlYXRlU3RhdGUoKSA9PiBfRGlhbG9ndWVQbGF5ZXJQYWdlU3RhdGUoKTsNCn0NCg0KY2xhc3MgX0RpYWxvZ3VlUGxheWVyUGFnZVN0YXRlIGV4dGVuZHMgU3RhdGU8RGlhbG9ndWVQbGF5ZXJQYWdlPiB7DQogIGludCBpbmRleCA9IDA7DQogIGJvb2wgZmluaXNoZWQgPSBmYWxzZTsNCiAgYm9vbCBoaWRlQ24gPSBmYWxzZTsNCiAgaW50IG1pc3Rha2VzID0gMDsNCiAgU3RyaW5nPyBmZWVkYmFjazsNCiAgaW50PyB3cm9uZ0Nob2ljZTsNCiAgZmluYWwgTGlzdDxfQ2hhdE1lc3NhZ2U+IG1lc3NhZ2VzID0gW107DQogIGZpbmFsIFNjcm9sbENvbnRyb2xsZXIgc2Nyb2xsQ29udHJvbGxlciA9IFNjcm9sbENvbnRyb2xsZXIoKTsNCg0KICBAb3ZlcnJpZGUNCiAgdm9pZCBpbml0U3RhdGUoKSB7DQogICAgc3VwZXIuaW5pdFN0YXRlKCk7DQogICAgX3Jlc2V0KCk7DQogIH0NCg0KICBAb3ZlcnJpZGUNCiAgdm9pZCBkaXNwb3NlKCkgew0KICAgIHNjcm9sbENvbnRyb2xsZXIuZGlzcG9zZSgpOw0KICAgIHN1cGVyLmRpc3Bvc2UoKTsNCiAgfQ0KDQogIERpYWxvZ3VlIGdldCBkID0+IHdpZGdldC5kaWFsb2d1ZTsNCg0KICB2b2lkIF9yZXNldCgpIHsNCiAgICBpbmRleCA9IDA7DQogICAgZmluaXNoZWQgPSBmYWxzZTsNCiAgICBtaXN0YWtlcyA9IDA7DQogICAgZmVlZGJhY2sgPSBudWxsOw0KICAgIHdyb25nQ2hvaWNlID0gbnVsbDsNCiAgICBtZXNzYWdlcy5jbGVhcigpOw0KICAgIGlmIChkLnR1cm5zLmlzTm90RW1wdHkpIHsNCiAgICAgIGZpbmFsIHQgPSBkLnR1cm5zLmZpcnN0Ow0KICAgICAgbWVzc2FnZXMuYWRkKF9DaGF0TWVzc2FnZShzcGVha2VyOiB0LnNwZWFrZXIsIGpwOiB0LmpwLCBjbjogdC5jbiwgbGVhcm5lcjogZmFsc2UpKTsNCiAgICB9DQogICAgaWYgKGQudHVybnMuaXNFbXB0eSkgZmluaXNoZWQgPSB0cnVlOw0KICAgIFdpZGdldHNCaW5kaW5nLmluc3RhbmNlLmFkZFBvc3RGcmFtZUNhbGxiYWNrKChfKSA9PiBfc3BlYWtDdXJyZW50KCkpOw0KICB9DQoNCiAgRnV0dXJlPHZvaWQ+IF9zcGVha0N1cnJlbnQoKSBhc3luYyB7DQogICAgaWYgKGQudHVybnMuaXNFbXB0eSB8fCBmaW5pc2hlZCkgcmV0dXJuOw0KICAgIGlmICghd2lkZ2V0LnN0YXRlLnNldHRpbmdzLnR0c0VuYWJsZWQpIHJldHVybjsNCiAgICBhd2FpdCBTcGVlY2hTZXJ2aWNlLmluc3RhbmNlLnNwZWFrKGQudHVybnNbaW5kZXhdLmpwKTsNCiAgfQ0KDQogIEZ1dHVyZTx2b2lkPiBfc3BlYWsoU3RyaW5nIHRleHQpIGFzeW5jIHsNCiAgICBmaW5hbCBvayA9IGF3YWl0IFNwZWVjaFNlcnZpY2UuaW5zdGFuY2Uuc3BlYWsodGV4dCk7DQogICAgaWYgKCFvayAmJiBtb3VudGVkKSBzaG93U25hY2soY29udGV4dCwgJ+ezu+e7n+aXpeivreivremfs+S4jeWPr+eUqOOAgicpOw0KICB9DQoNCiAgdm9pZCBfY2hvb3NlKERpYWxvZ3VlQ2hvaWNlIGNob2ljZSwgaW50IGkpIHsNCiAgICBpZiAoZmluaXNoZWQpIHJldHVybjsNCiAgICBpZiAoIWNob2ljZS5jb3JyZWN0KSB7DQogICAgICBzZXRTdGF0ZSgoKSB7DQogICAgICAgIG1pc3Rha2VzKys7DQogICAgICAgIGZlZWRiYWNrID0gY2hvaWNlLmZlZWRiYWNrOw0KICAgICAgICB3cm9uZ0Nob2ljZSA9IGk7DQogICAgICB9KTsNCiAgICAgIHJldHVybjsNCiAgICB9DQogICAgc2V0U3RhdGUoKCkgew0KICAgICAgZmVlZGJhY2sgPSBudWxsOw0KICAgICAgd3JvbmdDaG9pY2UgPSBudWxsOw0KICAgICAgbWVzc2FnZXMuYWRkKF9DaGF0TWVzc2FnZShzcGVha2VyOiAn5L2gJywganA6IGNob2ljZS50ZXh0LCBjbjogY2hvaWNlLmNuLCBsZWFybmVyOiB0cnVlKSk7DQogICAgICBpZiAoaW5kZXggKyAxID49IGQudHVybnMubGVuZ3RoKSB7DQogICAgICAgIGZpbmlzaGVkID0gdHJ1ZTsNCiAgICAgIH0gZWxzZSB7DQogICAgICAgIGluZGV4Kys7DQogICAgICAgIGZpbmFsIG5leHQgPSBkLnR1cm5zW2luZGV4XTsNCiAgICAgICAgbWVzc2FnZXMuYWRkKF9DaGF0TWVzc2FnZShzcGVha2VyOiBuZXh0LnNwZWFrZXIsIGpwOiBuZXh0LmpwLCBjbjogbmV4dC5jbiwgbGVhcm5lcjogZmFsc2UpKTsNCiAgICAgIH0NCiAgICB9KTsNCiAgICBpZiAoZmluaXNoZWQpIHsNCiAgICAgIHdpZGdldC5zdGF0ZS5jb21wbGV0ZURpYWxvZ3VlKGQuaWQpOw0KICAgIH0gZWxzZSB7DQogICAgICBfc3BlYWtDdXJyZW50KCk7DQogICAgfQ0KICAgIF9zY3JvbGxUb0JvdHRvbSgpOw0KICB9DQoNCiAgdm9pZCBfc2Nyb2xsVG9Cb3R0b20oKSB7DQogICAgV2lkZ2V0c0JpbmRpbmcuaW5zdGFuY2UuYWRkUG9zdEZyYW1lQ2FsbGJhY2soKF8pIHsNCiAgICAgIGlmICghc2Nyb2xsQ29udHJvbGxlci5oYXNDbGllbnRzKSByZXR1cm47DQogICAgICBzY3JvbGxDb250cm9sbGVyLmFuaW1hdGVUbyhzY3JvbGxDb250cm9sbGVyLnBvc2l0aW9uLm1heFNjcm9sbEV4dGVudCwNCiAgICAgICAgICBkdXJhdGlvbjogY29uc3QgRHVyYXRpb24obWlsbGlzZWNvbmRzOiAyNTApLCBjdXJ2ZTogQ3VydmVzLmVhc2VPdXQpOw0KICAgIH0pOw0KICB9DQoNCiAgQG92ZXJyaWRlDQogIFdpZGdldCBidWlsZChCdWlsZENvbnRleHQgY29udGV4dCkgew0KICAgIGZpbmFsIHRoZW1lID0gVGhlbWUub2YoY29udGV4dCk7DQogICAgZmluYWwgdHVybiA9IGZpbmlzaGVkID8gbnVsbCA6IGQudHVybnNbaW5kZXhdOw0KICAgIHJldHVybiBTY2FmZm9sZCgNCiAgICAgIGFwcEJhcjogQXBwQmFyKA0KICAgICAgICB0aXRsZTogVGV4dChkLnRpdGxlKSwNCiAgICAgICAgYWN0aW9uczogWw0KICAgICAgICAgIEljb25CdXR0b24oDQogICAgICAgICAgICB0b29sdGlwOiBoaWRlQ24gPyAn5pi+56S65Lit5paHJyA6ICfpmpDol4/kuK3mlocnLA0KICAgICAgICAgICAgb25QcmVzc2VkOiAoKSA9PiBzZXRTdGF0ZSgoKSA9PiBoaWRlQ24gPSAhaGlkZUNuKSwNCiAgICAgICAgICAgIGljb246IEljb24oaGlkZUNuID8gSWNvbnMuZ190cmFuc2xhdGVfcm91bmRlZCA6IEljb25zLnRyYW5zbGF0ZV9yb3VuZGVkKSwNCiAgICAgICAgICApLA0KICAgICAgICAgIEljb25CdXR0b24oDQogICAgICAgICAgICB0b29sdGlwOiAn6YeN5paw5byA5aeLJywNCiAgICAgICAgICAgIG9uUHJlc3NlZDogKCkgPT4gc2V0U3RhdGUoX3Jlc2V0KSwNCiAgICAgICAgICAgIGljb246IGNvbnN0IEljb24oSWNvbnMucmVmcmVzaF9yb3VuZGVkKSwNCiAgICAgICAgICApLA0KICAgICAgICBdLA0KICAgICAgKSwNCiAgICAgIGJvZHk6IENlbnRlcigNCiAgICAgICAgY2hpbGQ6IENvbnN0cmFpbmVkQm94KA0KICAgICAgICAgIGNvbnN0cmFpbnRzOiBjb25zdCBCb3hDb25zdHJhaW50cyhtYXhXaWR0aDogODYwKSwNCiAgICAgICAgICBjaGlsZDogQ29sdW1uKA0KICAgICAgICAgICAgY2hpbGRyZW46IFsNCiAgICAgICAgICAgICAgQ29udGFpbmVyKA0KICAgICAgICAgICAgICAgIHdpZHRoOiBkb3VibGUuaW5maW5pdHksDQogICAgICAgICAgICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5mcm9tTFRSQigxOCwgOCwgMTgsIDEwKSwNCiAgICAgICAgICAgICAgICBjaGlsZDogQ29sdW1uKA0KICAgICAgICAgICAgICAgICAgY3Jvc3NBeGlzQWxpZ25tZW50OiBDcm9zc0F4aXNBbGlnbm1lbnQuc3RhcnQsDQogICAgICAgICAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgICAgICAgICBXcmFwKA0KICAgICAgICAgICAgICAgICAgICAgIHNwYWNpbmc6IDgsDQogICAgICAgICAgICAgICAgICAgICAgcnVuU3BhY2luZzogNiwNCiAgICAgICAgICAgICAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgICAgICAgICAgICAgUGlsbChkLnN0eWxlLmNvbnRhaW5zKCfmma7pgJonKSA/ICfmma7pgJov6ZqP5oSP6Lev57q/JyA6ICfnpLzosowv5pWs6K+t6Lev57q/JywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvcjogZC5zdHlsZS5jb250YWlucygn5pmu6YCaJykgPyBrQW1iZXIgOiBrVGVhbCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpY29uOiBkLnN0eWxlLmNvbnRhaW5zKCfmma7pgJonKSA/IEljb25zLmNoYXRfYnViYmxlX291dGxpbmVfcm91bmRlZCA6IEljb25zLndvcmtzcGFjZV9wcmVtaXVtX3JvdW5kZWQpLA0KICAgICAgICAgICAgICAgICAgICAgICAgUGlsbChkLnN0eWxlLCBjb2xvcjogZC5zdHlsZS5jb250YWlucygn5pmu6YCaJykgPyBrVGVhbCA6IGtBbWJlciksDQogICAgICAgICAgICAgICAgICAgICAgICBQaWxsKGZpbmlzaGVkID8gJ+W3suWujOaIkCcgOiAn56ysICR7aW5kZXggKyAxfS8ke2QudHVybnMubGVuZ3RofSDova4nLCBjb2xvcjogdGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCksDQogICAgICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiA4KSwNCiAgICAgICAgICAgICAgICAgICAgVGV4dChkLnNjZW5lLCBzdHlsZTogdGhlbWUudGV4dFRoZW1lLmJvZHlTbWFsbD8uY29weVdpdGgoY29sb3I6IHRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsIGhlaWdodDogMS40NSkpLA0KICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICBFeHBhbmRlZCgNCiAgICAgICAgICAgICAgICBjaGlsZDogTGlzdFZpZXcuYnVpbGRlcigNCiAgICAgICAgICAgICAgICAgIGNvbnRyb2xsZXI6IHNjcm9sbENvbnRyb2xsZXIsDQogICAgICAgICAgICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmZyb21MVFJCKDE2LCA0LCAxNiwgMTYpLA0KICAgICAgICAgICAgICAgICAgaXRlbUNvdW50OiBtZXNzYWdlcy5sZW5ndGgsDQogICAgICAgICAgICAgICAgICBpdGVtQnVpbGRlcjogKGNvbnRleHQsIGkpID0+IF9idWJibGUoY29udGV4dCwgdGhlbWUsIG1lc3NhZ2VzW2ldLCBpID09IG1lc3NhZ2VzLmxlbmd0aCAtIDEpLA0KICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICksDQogICAgICAgICAgICAgIENvbnRhaW5lcigNCiAgICAgICAgICAgICAgICBkZWNvcmF0aW9uOiBCb3hEZWNvcmF0aW9uKA0KICAgICAgICAgICAgICAgICAgY29sb3I6IHRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2UsDQogICAgICAgICAgICAgICAgICBib3JkZXJSYWRpdXM6IGNvbnN0IEJvcmRlclJhZGl1cy52ZXJ0aWNhbCh0b3A6IFJhZGl1cy5jaXJjdWxhcigyMikpLA0KICAgICAgICAgICAgICAgICAgYm94U2hhZG93OiBbQm94U2hhZG93KGNvbG9yOiBDb2xvcnMuYmxhY2sud2l0aFZhbHVlcyhhbHBoYTogMC4wOCksIGJsdXJSYWRpdXM6IDE2LCBvZmZzZXQ6IGNvbnN0IE9mZnNldCgwLCAtNCkpXSwNCiAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgIHBhZGRpbmc6IEVkZ2VJbnNldHMuZnJvbUxUUkIoMTYsIDE0LCAxNiwgMTQgKyBNZWRpYVF1ZXJ5Lm9mKGNvbnRleHQpLnBhZGRpbmcuYm90dG9tKSwNCiAgICAgICAgICAgICAgICBjaGlsZDogZmluaXNoZWQgPyBfY29tcGxldGlvbihjb250ZXh0LCB0aGVtZSkgOiBfY2hvaWNlcyhjb250ZXh0LCB0aGVtZSwgdHVybiEpLA0KICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgXSwNCiAgICAgICAgICApLA0KICAgICAgICApLA0KICAgICAgKSwNCiAgICApOw0KICB9DQoNCiAgV2lkZ2V0IF9idWJibGUoQnVpbGRDb250ZXh0IGNvbnRleHQsIFRoZW1lRGF0YSB0aGVtZSwgX0NoYXRNZXNzYWdlIG0sIGJvb2wgaXNMYXN0KSB7DQogICAgZmluYWwgYmcgPSBtLmxlYXJuZXIgPyBrVGVhbC53aXRoVmFsdWVzKGFscGhhOiAwLjEyKSA6IHRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2U7DQogICAgZmluYWwgYm9yZGVyID0gbS5sZWFybmVyID8ga1RlYWwud2l0aFZhbHVlcyhhbHBoYTogMC4zNSkgOiB0aGVtZS5jb2xvclNjaGVtZS5vdXRsaW5lVmFyaWFudC53aXRoVmFsdWVzKGFscGhhOiAwLjgpOw0KICAgIHJldHVybiBBbGlnbigNCiAgICAgIGFsaWdubWVudDogbS5sZWFybmVyID8gQWxpZ25tZW50LmNlbnRlclJpZ2h0IDogQWxpZ25tZW50LmNlbnRlckxlZnQsDQogICAgICBjaGlsZDogQ29udGFpbmVyKA0KICAgICAgICBjb25zdHJhaW50czogY29uc3QgQm94Q29uc3RyYWludHMobWF4V2lkdGg6IDYyMCksDQogICAgICAgIG1hcmdpbjogY29uc3QgRWRnZUluc2V0cy5vbmx5KGJvdHRvbTogMTApLA0KICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmZyb21MVFJCKDE0LCAxMCwgMTAsIDEwKSwNCiAgICAgICAgZGVjb3JhdGlvbjogQm94RGVjb3JhdGlvbihjb2xvcjogYmcsIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDE2KSwgYm9yZGVyOiBCb3JkZXIuYWxsKGNvbG9yOiBib3JkZXIpKSwNCiAgICAgICAgY2hpbGQ6IENvbHVtbigNCiAgICAgICAgICBjcm9zc0F4aXNBbGlnbm1lbnQ6IENyb3NzQXhpc0FsaWdubWVudC5zdGFydCwNCiAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgUm93KA0KICAgICAgICAgICAgICBtYWluQXhpc1NpemU6IE1haW5BeGlzU2l6ZS5taW4sDQogICAgICAgICAgICAgIGNoaWxkcmVuOiBbDQogICAgICAgICAgICAgICAgVGV4dChtLnNwZWFrZXIsIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUubGFiZWxTbWFsbD8uY29weVdpdGgoY29sb3I6IG0ubGVhcm5lciA/IGtUZWFsIDoga0FtYmVyLCBmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc4MDApKSwNCiAgICAgICAgICAgICAgICBpZiAoIW0ubGVhcm5lcikgLi4uWw0KICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3god2lkdGg6IDMpLA0KICAgICAgICAgICAgICAgICAgSWNvbkJ1dHRvbigNCiAgICAgICAgICAgICAgICAgICAgdG9vbHRpcDogJ+aSreaUvicsDQogICAgICAgICAgICAgICAgICAgIHZpc3VhbERlbnNpdHk6IFZpc3VhbERlbnNpdHkuY29tcGFjdCwNCiAgICAgICAgICAgICAgICAgICAgcGFkZGluZzogRWRnZUluc2V0cy56ZXJvLA0KICAgICAgICAgICAgICAgICAgICBjb25zdHJhaW50czogY29uc3QgQm94Q29uc3RyYWludHMobWluV2lkdGg6IDI4LCBtaW5IZWlnaHQ6IDI4KSwNCiAgICAgICAgICAgICAgICAgICAgb25QcmVzc2VkOiAoKSA9PiBfc3BlYWsobS5qcCksDQogICAgICAgICAgICAgICAgICAgIGljb246IGNvbnN0IEljb24oSWNvbnMudm9sdW1lX3VwX3JvdW5kZWQsIHNpemU6IDE3LCBjb2xvcjoga0FtYmVyKSwNCiAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgXSBlbHNlIGlmICghbS5sZWFybmVyIHx8IGlzTGFzdCkNCiAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KHdpZHRoOiAwKSwNCiAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICksDQogICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDQpLA0KICAgICAgICAgICAgVGV4dChtLmpwLCBzdHlsZTogdGhlbWUudGV4dFRoZW1lLnRpdGxlTWVkaXVtPy5jb3B5V2l0aChmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc3MDAsIGhlaWdodDogMS41KSksDQogICAgICAgICAgICBpZiAoIWhpZGVDbikgLi4uWw0KICAgICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDMpLA0KICAgICAgICAgICAgICBUZXh0KG0uY24sIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUuYm9keVNtYWxsPy5jb3B5V2l0aChjb2xvcjogdGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwgaGVpZ2h0OiAxLjQpKSwNCiAgICAgICAgICAgIF0sDQogICAgICAgICAgXSwNCiAgICAgICAgKSwNCiAgICAgICksDQogICAgKTsNCiAgfQ0KDQogIFdpZGdldCBfY2hvaWNlcyhCdWlsZENvbnRleHQgY29udGV4dCwgVGhlbWVEYXRhIHRoZW1lLCBEaWFsb2d1ZVR1cm4gdHVybikgew0KICAgIHJldHVybiBDb2x1bW4oDQogICAgICBtYWluQXhpc1NpemU6IE1haW5BeGlzU2l6ZS5taW4sDQogICAgICBjcm9zc0F4aXNBbGlnbm1lbnQ6IENyb3NzQXhpc0FsaWdubWVudC5zdGFydCwNCiAgICAgIGNoaWxkcmVuOiBbDQogICAgICAgIFJvdygNCiAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgVGV4dCgn5L2g55qE5Zue5bqUJywgc3R5bGU6IHRoZW1lLnRleHRUaGVtZS50aXRsZVNtYWxsPy5jb3B5V2l0aChmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc4MDApKSwNCiAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KHdpZHRoOiA4KSwNCiAgICAgICAgICAgIFRleHQoJ+mAieacgOespuWQiOW9k+WJjeWFs+ezu+S4juWcuuWQiOeahOS4gOWPpScsIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUuYm9keVNtYWxsPy5jb3B5V2l0aChjb2xvcjogdGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkpLA0KICAgICAgICAgIF0sDQogICAgICAgICksDQogICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogOCksDQogICAgICAgIC4uLkxpc3QuZ2VuZXJhdGUodHVybi5jaG9pY2VzLmxlbmd0aCwgKGkpIHsNCiAgICAgICAgICBmaW5hbCBjID0gdHVybi5jaG9pY2VzW2ldOw0KICAgICAgICAgIGZpbmFsIGlzV3JvbmcgPSB3cm9uZ0Nob2ljZSA9PSBpOw0KICAgICAgICAgIHJldHVybiBQYWRkaW5nKA0KICAgICAgICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5vbmx5KGJvdHRvbTogNyksDQogICAgICAgICAgICBjaGlsZDogSW5rV2VsbCgNCiAgICAgICAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoMTMpLA0KICAgICAgICAgICAgICBvblRhcDogKCkgPT4gX2Nob29zZShjLCBpKSwNCiAgICAgICAgICAgICAgY2hpbGQ6IENvbnRhaW5lcigNCiAgICAgICAgICAgICAgICB3aWR0aDogZG91YmxlLmluZmluaXR5LA0KICAgICAgICAgICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuc3ltbWV0cmljKGhvcml6b250YWw6IDEzLCB2ZXJ0aWNhbDogMTApLA0KICAgICAgICAgICAgICAgIGRlY29yYXRpb246IEJveERlY29yYXRpb24oDQogICAgICAgICAgICAgICAgICBjb2xvcjogaXNXcm9uZyA/IHRoZW1lLmNvbG9yU2NoZW1lLmVycm9yLndpdGhWYWx1ZXMoYWxwaGE6IDAuMDgpIDogdGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZSwNCiAgICAgICAgICAgICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDEzKSwNCiAgICAgICAgICAgICAgICAgIGJvcmRlcjogQm9yZGVyLmFsbChjb2xvcjogaXNXcm9uZyA/IHRoZW1lLmNvbG9yU2NoZW1lLmVycm9yIDogdGhlbWUuY29sb3JTY2hlbWUub3V0bGluZVZhcmlhbnQpLA0KICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgY2hpbGQ6IENvbHVtbigNCiAgICAgICAgICAgICAgICAgIGNyb3NzQXhpc0FsaWdubWVudDogQ3Jvc3NBeGlzQWxpZ25tZW50LnN0YXJ0LA0KICAgICAgICAgICAgICAgICAgY2hpbGRyZW46IFsNCiAgICAgICAgICAgICAgICAgICAgVGV4dChjLnRleHQsIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDE2LCBmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc2MDAsIGhlaWdodDogMS40KSksDQogICAgICAgICAgICAgICAgICAgIGlmICghaGlkZUNuKSAuLi5bDQogICAgICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAyKSwNCiAgICAgICAgICAgICAgICAgICAgICBUZXh0KGMuY24sIHN0eWxlOiB0aGVtZS50ZXh0VGhlbWUuYm9keVNtYWxsPy5jb3B5V2l0aChjb2xvcjogdGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkpLA0KICAgICAgICAgICAgICAgICAgICBdLA0KICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgKSwNCiAgICAgICAgICApOw0KICAgICAgICB9KSwNCiAgICAgICAgaWYgKGZlZWRiYWNrICE9IG51bGwpIC4uLlsNCiAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDIpLA0KICAgICAgICAgIENvbnRhaW5lcigNCiAgICAgICAgICAgIHdpZHRoOiBkb3VibGUuaW5maW5pdHksDQogICAgICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmFsbCgxMSksDQogICAgICAgICAgICBkZWNvcmF0aW9uOiBCb3hEZWNvcmF0aW9uKGNvbG9yOiBrQW1iZXIud2l0aFZhbHVlcyhhbHBoYTogMC4xMiksIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDEyKSksDQogICAgICAgICAgICBjaGlsZDogUm93KA0KICAgICAgICAgICAgICBjcm9zc0F4aXNBbGlnbm1lbnQ6IENyb3NzQXhpc0FsaWdubWVudC5zdGFydCwNCiAgICAgICAgICAgICAgY2hpbGRyZW46IFsNCiAgICAgICAgICAgICAgICBjb25zdCBJY29uKEljb25zLmxpZ2h0YnVsYl9vdXRsaW5lX3JvdW5kZWQsIHNpemU6IDE4LCBjb2xvcjoga0FtYmVyKSwNCiAgICAgICAgICAgICAgICBjb25zdCBTaXplZEJveCh3aWR0aDogNyksDQogICAgICAgICAgICAgICAgRXhwYW5kZWQoY2hpbGQ6IFRleHQoZmVlZGJhY2shLCBzdHlsZTogdGhlbWUudGV4dFRoZW1lLmJvZHlTbWFsbD8uY29weVdpdGgoaGVpZ2h0OiAxLjQ1KSkpLA0KICAgICAgICAgICAgICBdLA0KICAgICAgICAgICAgKSwNCiAgICAgICAgICApLA0KICAgICAgICBdLA0KICAgICAgXSwNCiAgICApOw0KICB9DQoNCiAgV2lkZ2V0IF9jb21wbGV0aW9uKEJ1aWxkQ29udGV4dCBjb250ZXh0LCBUaGVtZURhdGEgdGhlbWUpIHsNCiAgICByZXR1cm4gQ29sdW1uKA0KICAgICAgbWFpbkF4aXNTaXplOiBNYWluQXhpc1NpemUubWluLA0KICAgICAgY2hpbGRyZW46IFsNCiAgICAgICAgUm93KA0KICAgICAgICAgIGNoaWxkcmVuOiBbDQogICAgICAgICAgICBjb25zdCBJY29uKEljb25zLmNlbGVicmF0aW9uX3JvdW5kZWQsIGNvbG9yOiBrVGVhbCwgc2l6ZTogMjYpLA0KICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3god2lkdGg6IDgpLA0KICAgICAgICAgICAgRXhwYW5kZWQoDQogICAgICAgICAgICAgIGNoaWxkOiBUZXh0KCflr7nor53lrozmiJAgwrcgJHtkLnR1cm5zLmxlbmd0aH0g6L2uJywgc3R5bGU6IHRoZW1lLnRleHRUaGVtZS50aXRsZU1lZGl1bT8uY29weVdpdGgoZm9udFdlaWdodDogRm9udFdlaWdodC53ODAwKSksDQogICAgICAgICAgICApLA0KICAgICAgICAgICAgUGlsbChtaXN0YWtlcyA9PSAwID8gJ+S4gOasoeetlOWvuScgOiAn5o+Q56S6ICRtaXN0YWtlcyDmrKEnLCBjb2xvcjogbWlzdGFrZXMgPT0gMCA/IGtUZWFsIDoga0FtYmVyKSwNCiAgICAgICAgICBdLA0KICAgICAgICApLA0KICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDgpLA0KICAgICAgICBjb25zdCBOb3RpY2VCYW5uZXIoJ+mBruS9j+S4reaWh+WGjeWBmuS4gOasoeaXoOWtl+W5leaMkeaImO+8m+S5n+WPr+S7peWbnuWIsOWcuuaZr+W6k++8jOWvueavlOebuOWQjOWKn+iDveeahOekvOiyjC/pmo/mhI/ot6/nur/jgIInKSwNCiAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxMCksDQogICAgICAgIFJvdygNCiAgICAgICAgICBjaGlsZHJlbjogWw0KICAgICAgICAgICAgRXhwYW5kZWQoDQogICAgICAgICAgICAgIGNoaWxkOiBPdXRsaW5lZEJ1dHRvbi5pY29uKA0KICAgICAgICAgICAgICAgIG9uUHJlc3NlZDogKCkgPT4gc2V0U3RhdGUoX3Jlc2V0KSwNCiAgICAgICAgICAgICAgICBpY29uOiBjb25zdCBJY29uKEljb25zLnJlZnJlc2hfcm91bmRlZCwgc2l6ZTogMTgpLA0KICAgICAgICAgICAgICAgIGxhYmVsOiBjb25zdCBUZXh0KCflho3nu4PkuIDmrKEnKSwNCiAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICksDQogICAgICAgICAgICBjb25zdCBTaXplZEJveCh3aWR0aDogOCksDQogICAgICAgICAgICBFeHBhbmRlZCgNCiAgICAgICAgICAgICAgY2hpbGQ6IEZpbGxlZEJ1dHRvbi5pY29uKA0KICAgICAgICAgICAgICAgIG9uUHJlc3NlZDogKCkgPT4gTmF2aWdhdG9yLm9mKGNvbnRleHQpLnBvcCgpLA0KICAgICAgICAgICAgICAgIGljb246IGNvbnN0IEljb24oSWNvbnMuYXJyb3dfYmFja19yb3VuZGVkLCBzaXplOiAxOCksDQogICAgICAgICAgICAgICAgbGFiZWw6IGNvbnN0IFRleHQoJ+i/lOWbnuWIl+ihqCcpLA0KICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgKSwNCiAgICAgICAgICBdLA0KICAgICAgICApLA0KICAgICAgXSwNCiAgICApOw0KICB9DQp9DQo=
+// 多轮情景对话：列表与角色对话练习
+import 'package:material_ui/material_ui.dart';
+
+import '../app_state.dart';
+import '../common.dart';
+import '../models.dart';
+import '../speech_service.dart';
+
+class DialogueListPage extends StatelessWidget {
+  final ContentRepository repo;
+  final AppState state;
+  const DialogueListPage({super.key, required this.repo, required this.state});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final dialogues = repo.dialogues;
+    return Scaffold(
+      appBar: AppBar(title: const Text('多轮情景对话')),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 900),
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(18, 4, 18, 28),
+            children: [
+              Row(
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('一轮一轮回应，而不是背一句就走', style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+                        const SizedBox(height: 4),
+                        Text('已练 ${state.completedDialogueCount}/${dialogues.length} 个对话',
+                            style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+                      ],
+                    ),
+                  ),
+                  Pill('${dialogues.length} 个情景', icon: Icons.forum_rounded),
+                ],
+              ),
+              const SizedBox(height: 12),
+              const NoticeBanner(
+                '选错时先看反馈再重试，直到说出适合当前对象和场合的回应。礼貌路线与普通/随意路线分开练；中文可以随时隐藏，做无字幕挑战。',
+              ),
+              const SectionHeader('选择对话'),
+              ...dialogues.map((d) {
+                final done = state.isDialogueDone(d.id);
+                final domainName = repo.domainById(d.domainId)?.name ?? '综合';
+                return Padding(
+                  padding: const EdgeInsets.only(bottom: 9),
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(16),
+                    onTap: () => Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) => DialoguePlayerPage(dialogue: d, state: state),
+                    )),
+                    child: Container(
+                      padding: const EdgeInsets.all(14),
+                      decoration: BoxDecoration(
+                        color: theme.colorScheme.surface,
+                        borderRadius: BorderRadius.circular(16),
+                        border: Border.all(color: done ? kTeal.withValues(alpha: 0.55) : theme.colorScheme.outlineVariant.withValues(alpha: 0.7)),
+                      ),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Container(
+                            width: 42,
+                            height: 42,
+                            decoration: BoxDecoration(color: (done ? kTeal : kAmber).withValues(alpha: 0.11), borderRadius: BorderRadius.circular(12)),
+                            child: Icon(done ? Icons.check_rounded : Icons.chat_bubble_outline_rounded, color: done ? kTeal : kAmber, size: 22),
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Pill(d.level, color: levelColor(d.level)),
+                                    const SizedBox(width: 8),
+                                    Flexible(child: Text(d.title, style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800))),
+                                  ],
+                                ),
+                                const SizedBox(height: 6),
+                                Text('$domainName · ${d.style} · ${d.turns.length} 轮',
+                                    style: theme.textTheme.bodySmall?.copyWith(color: kTeal)),
+                                const SizedBox(height: 3),
+                                Text(d.scene, maxLines: 2, overflow: TextOverflow.ellipsis,
+                                    style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          Icon(done ? Icons.refresh_rounded : Icons.chevron_right_rounded, color: done ? kTeal : theme.colorScheme.outline),
+                        ],
+                      ),
+                    ),
+                  ),
+                );
+              }),
+              const SizedBox(height: 10),
+              const NoticeBanner('对话为 AI 样稿，尚未经过日语母语逐条审校；正式发布前需要教师/母语编辑复核敬语、语境和可接受回答。', warn: true),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ChatMessage {
+  final String speaker, jp, cn;
+  final bool learner;
+  _ChatMessage({required this.speaker, required this.jp, required this.cn, required this.learner});
+}
+
+class DialoguePlayerPage extends StatefulWidget {
+  final Dialogue dialogue;
+  final AppState state;
+  const DialoguePlayerPage({super.key, required this.dialogue, required this.state});
+
+  @override
+  State<DialoguePlayerPage> createState() => _DialoguePlayerPageState();
+}
+
+class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
+  int index = 0;
+  bool finished = false;
+  bool hideCn = false;
+  int mistakes = 0;
+  String? feedback;
+  int? wrongChoice;
+  final List<_ChatMessage> messages = [];
+  final ScrollController scrollController = ScrollController();
+
+  @override
+  void initState() {
+    super.initState();
+    _reset();
+  }
+
+  @override
+  void dispose() {
+    scrollController.dispose();
+    super.dispose();
+  }
+
+  Dialogue get d => widget.dialogue;
+
+  void _reset() {
+    index = 0;
+    finished = false;
+    mistakes = 0;
+    feedback = null;
+    wrongChoice = null;
+    messages.clear();
+    if (d.turns.isNotEmpty) {
+      final t = d.turns.first;
+      messages.add(_ChatMessage(speaker: t.speaker, jp: t.jp, cn: t.cn, learner: false));
+    }
+    if (d.turns.isEmpty) finished = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) => _speakCurrent());
+  }
+
+  Future<void> _speakCurrent() async {
+    if (d.turns.isEmpty || finished) return;
+    if (!widget.state.settings.ttsEnabled) return;
+    await SpeechService.instance.speak(d.turns[index].jp);
+  }
+
+  Future<void> _speak(String text) async {
+    final ok = await SpeechService.instance.speak(text);
+    if (!ok && mounted) showSnack(context, '系统日语语音不可用。');
+  }
+
+  void _choose(DialogueChoice choice, int i) {
+    if (finished) return;
+    if (!choice.correct) {
+      setState(() {
+        mistakes++;
+        feedback = choice.feedback;
+        wrongChoice = i;
+      });
+      return;
+    }
+    setState(() {
+      feedback = null;
+      wrongChoice = null;
+      messages.add(_ChatMessage(speaker: '你', jp: choice.text, cn: choice.cn, learner: true));
+      if (index + 1 >= d.turns.length) {
+        finished = true;
+      } else {
+        index++;
+        final next = d.turns[index];
+        messages.add(_ChatMessage(speaker: next.speaker, jp: next.jp, cn: next.cn, learner: false));
+      }
+    });
+    if (finished) {
+      widget.state.completeDialogue(d.id);
+    } else {
+      _speakCurrent();
+    }
+    _scrollToBottom();
+  }
+
+  void _scrollToBottom() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!scrollController.hasClients) return;
+      scrollController.animateTo(scrollController.position.maxScrollExtent,
+          duration: const Duration(milliseconds: 250), curve: Curves.easeOut);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final turn = finished ? null : d.turns[index];
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(d.title),
+        actions: [
+          IconButton(
+            tooltip: hideCn ? '显示中文' : '隐藏中文',
+            onPressed: () => setState(() => hideCn = !hideCn),
+            icon: Icon(hideCn ? Icons.g_translate_rounded : Icons.translate_rounded),
+          ),
+          IconButton(
+            tooltip: '重新开始',
+            onPressed: () => setState(_reset),
+            icon: const Icon(Icons.refresh_rounded),
+          ),
+        ],
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 860),
+          child: Column(
+            children: [
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.fromLTRB(18, 8, 18, 10),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 6,
+                      children: [
+                        Pill(d.style.contains('普通') ? '普通/随意路线' : '礼貌/敬语路线',
+                            color: d.style.contains('普通') ? kAmber : kTeal,
+                            icon: d.style.contains('普通') ? Icons.chat_bubble_outline_rounded : Icons.workspace_premium_rounded),
+                        Pill(d.style, color: d.style.contains('普通') ? kTeal : kAmber),
+                        Pill(finished ? '已完成' : '第 ${index + 1}/${d.turns.length} 轮', color: theme.colorScheme.onSurfaceVariant),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    Text(d.scene, style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.45)),
+                  ],
+                ),
+              ),
+              Expanded(
+                child: ListView.builder(
+                  controller: scrollController,
+                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+                  itemCount: messages.length,
+                  itemBuilder: (context, i) => _bubble(context, theme, messages[i], i == messages.length - 1),
+                ),
+              ),
+              Container(
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.surface,
+                  borderRadius: const BorderRadius.vertical(top: Radius.circular(22)),
+                  boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.08), blurRadius: 16, offset: const Offset(0, -4))],
+                ),
+                padding: EdgeInsets.fromLTRB(16, 14, 16, 14 + MediaQuery.of(context).padding.bottom),
+                child: finished ? _completion(context, theme) : _choices(context, theme, turn!),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _bubble(BuildContext context, ThemeData theme, _ChatMessage m, bool isLast) {
+    final bg = m.learner ? kTeal.withValues(alpha: 0.12) : theme.colorScheme.surface;
+    final border = m.learner ? kTeal.withValues(alpha: 0.35) : theme.colorScheme.outlineVariant.withValues(alpha: 0.8);
+    return Align(
+      alignment: m.learner ? Alignment.centerRight : Alignment.centerLeft,
+      child: Container(
+        constraints: const BoxConstraints(maxWidth: 620),
+        margin: const EdgeInsets.only(bottom: 10),
+        padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+        decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(16), border: Border.all(color: border)),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(m.speaker, style: theme.textTheme.labelSmall?.copyWith(color: m.learner ? kTeal : kAmber, fontWeight: FontWeight.w800)),
+                if (!m.learner) ...[
+                  const SizedBox(width: 3),
+                  IconButton(
+                    tooltip: '播放',
+                    visualDensity: VisualDensity.compact,
+                    padding: EdgeInsets.zero,
+                    constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
+                    onPressed: () => _speak(m.jp),
+                    icon: const Icon(Icons.volume_up_rounded, size: 17, color: kAmber),
+                  ),
+                ] else if (!m.learner || isLast)
+                  const SizedBox(width: 0),
+              ],
+            ),
+            const SizedBox(height: 4),
+            Text(m.jp, style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700, height: 1.5)),
+            if (!hideCn) ...[
+              const SizedBox(height: 3),
+              Text(m.cn, style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.4)),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _choices(BuildContext context, ThemeData theme, DialogueTurn turn) {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Text('你的回应', style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+            const SizedBox(width: 8),
+            Text('选最符合当前关系与场合的一句', style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+          ],
+        ),
+        const SizedBox(height: 8),
+        ...List.generate(turn.choices.length, (i) {
+          final c = turn.choices[i];
+          final isWrong = wrongChoice == i;
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 7),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(13),
+              onTap: () => _choose(c, i),
+              child: Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
+                decoration: BoxDecoration(
+                  color: isWrong ? theme.colorScheme.error.withValues(alpha: 0.08) : theme.colorScheme.surface,
+                  borderRadius: BorderRadius.circular(13),
+                  border: Border.all(color: isWrong ? theme.colorScheme.error : theme.colorScheme.outlineVariant),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(c.text, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, height: 1.4)),
+                    if (!hideCn) ...[
+                      const SizedBox(height: 2),
+                      Text(c.cn, style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+                    ],
+                  ],
+                ),
+              ),
+            ),
+          );
+        }),
+        if (feedback != null) ...[
+          const SizedBox(height: 2),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(11),
+            decoration: BoxDecoration(color: kAmber.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(12)),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Icon(Icons.lightbulb_outline_rounded, size: 18, color: kAmber),
+                const SizedBox(width: 7),
+                Expanded(child: Text(feedback!, style: theme.textTheme.bodySmall?.copyWith(height: 1.45))),
+              ],
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+
+  Widget _completion(BuildContext context, ThemeData theme) {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Row(
+          children: [
+            const Icon(Icons.celebration_rounded, color: kTeal, size: 26),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Text('对话完成 · ${d.turns.length} 轮', style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+            ),
+            Pill(mistakes == 0 ? '一次答对' : '提示 $mistakes 次', color: mistakes == 0 ? kTeal : kAmber),
+          ],
+        ),
+        const SizedBox(height: 8),
+        const NoticeBanner('遮住中文再做一次无字幕挑战；也可以回到场景库，对比相同功能的礼貌/随意路线。'),
+        const SizedBox(height: 10),
+        Row(
+          children: [
+            Expanded(
+              child: OutlinedButton.icon(
+                onPressed: () => setState(_reset),
+                icon: const Icon(Icons.refresh_rounded, size: 18),
+                label: const Text('再练一次'),
+              ),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: FilledButton.icon(
+                onPressed: () => Navigator.of(context).pop(),
+                icon: const Icon(Icons.arrow_back_rounded, size: 18),
+                label: const Text('返回列表'),
+              ),
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+}

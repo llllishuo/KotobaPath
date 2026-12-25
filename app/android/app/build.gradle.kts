@@ -1,1 +1,50 @@
-cGx1Z2lucyB7DQogICAgaWQoImNvbS5hbmRyb2lkLmFwcGxpY2F0aW9uIikNCiAgICAvLyBUaGUgRmx1dHRlciBHcmFkbGUgUGx1Z2luIG11c3QgYmUgYXBwbGllZCBhZnRlciB0aGUgQW5kcm9pZCBhbmQgS290bGluIEdyYWRsZSBwbHVnaW5zLg0KICAgIGlkKCJkZXYuZmx1dHRlci5mbHV0dGVyLWdyYWRsZS1wbHVnaW4iKQ0KfQ0KDQphbmRyb2lkIHsNCiAgICBuYW1lc3BhY2UgPSAiY29tLmtvdG9iYXBhdGgua290b2JhcGF0aCINCiAgICBjb21waWxlU2RrID0gZmx1dHRlci5jb21waWxlU2RrVmVyc2lvbg0KICAgIC8vIEZsdXR0ZXIgMy41MCBkZWZhdWx0IE5ESzsgaW5zdGFsbGVkIGxvY2FsbHkgYXMgMjguMi4xMzY3NjM1OC4NCiAgICBuZGtWZXJzaW9uID0gZmx1dHRlci5uZGtWZXJzaW9uDQoNCiAgICBjb21waWxlT3B0aW9ucyB7DQogICAgICAgIHNvdXJjZUNvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3DQogICAgICAgIHRhcmdldENvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3DQogICAgfQ0KDQogICAgZGVmYXVsdENvbmZpZyB7DQogICAgICAgIC8vIFRPRE86IFNwZWNpZnkgeW91ciBvd24gdW5pcXVlIEFwcGxpY2F0aW9uIElEIChodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS9zdHVkaW8vYnVpbGQvYXBwbGljYXRpb24taWQuaHRtbCkuDQogICAgICAgIGFwcGxpY2F0aW9uSWQgPSAiY29tLmtvdG9iYXBhdGgua290b2JhcGF0aCINCiAgICAgICAgLy8gWW91IGNhbiB1cGRhdGUgdGhlIGZvbGxvd2luZyB2YWx1ZXMgdG8gbWF0Y2ggeW91ciBhcHBsaWNhdGlvbiBuZWVkcy4NCiAgICAgICAgLy8gRm9yIG1vcmUgaW5mb3JtYXRpb24sIHNlZTogaHR0cHM6Ly9mbHV0dGVyLmRldi90by9yZXZpZXctZ3JhZGxlLWNvbmZpZy4NCiAgICAgICAgbWluU2RrID0gZmx1dHRlci5taW5TZGtWZXJzaW9uDQogICAgICAgIHRhcmdldFNkayA9IGZsdXR0ZXIudGFyZ2V0U2RrVmVyc2lvbg0KICAgICAgICAvLyBVc2VzIHRoZSB2ZXJzaW9uIGNvZGUgZnJvbSBwdWJzcGVjLnlhbWwuIFdoZW4gdXNpbmcgc3BsaXQgQVBLcywgMTAwMCAqIEFCSV9WRVJTSU9ODQogICAgICAgIC8vIGlzIGFkZGVkIGF1dG9tYXRpY2FsbHkgYnkgRmx1dHRlci4gKGh0dHBzOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL3N0dWRpby9idWlsZC9jb25maWd1cmUtYXBrLXNwbGl0cyNjb25maWd1cmUtQVBLLXZlcnNpb25zKQ0KICAgICAgICAvLyBZb3UgY2FuIGZvcmNlIHVzaW5nIHRoZSB2YWx1ZSBvZiB2ZXJzaW9uQ29kZSBieSBzcGVjaWZ5aW5nIHRoZSBgLVAgZm9yY2UtdmVyc2lvbi1jb2RlLWlnbm9yaW5nLWFiaT10cnVlYA0KICAgICAgICAvLyBmbGFnIGR1cmluZyBidWlsZC4NCiAgICAgICAgdmVyc2lvbkNvZGUgPSBmbHV0dGVyLnZlcnNpb25Db2RlDQogICAgICAgIHZlcnNpb25OYW1lID0gZmx1dHRlci52ZXJzaW9uTmFtZQ0KICAgIH0NCg0KICAgIGJ1aWxkVHlwZXMgew0KICAgICAgICByZWxlYXNlIHsNCiAgICAgICAgICAgIC8vIFRPRE86IEFkZCB5b3VyIG93biBzaWduaW5nIGNvbmZpZyBmb3IgdGhlIHJlbGVhc2UgYnVpbGQuDQogICAgICAgICAgICAvLyBTaWduaW5nIHdpdGggdGhlIGRlYnVnIGtleXMgZm9yIG5vdywgc28gYGZsdXR0ZXIgcnVuIC0tcmVsZWFzZWAgd29ya3MuDQogICAgICAgICAgICBzaWduaW5nQ29uZmlnID0gc2lnbmluZ0NvbmZpZ3MuZ2V0QnlOYW1lKCJkZWJ1ZyIpDQogICAgICAgIH0NCiAgICB9DQp9DQoNCmtvdGxpbiB7DQogICAgY29tcGlsZXJPcHRpb25zIHsNCiAgICAgICAganZtVGFyZ2V0ID0gb3JnLmpldGJyYWlucy5rb3RsaW4uZ3JhZGxlLmRzbC5Kdm1UYXJnZXQuSlZNXzE3DQogICAgfQ0KfQ0KDQpmbHV0dGVyIHsNCiAgICBzb3VyY2UgPSAiLi4vLi4iDQp9DQo=
+plugins {
+    id("com.android.application")
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id("dev.flutter.flutter-gradle-plugin")
+}
+
+android {
+    namespace = "com.kotobapath.kotobapath"
+    compileSdk = flutter.compileSdkVersion
+    // Flutter 3.50 default NDK; installed locally as 28.2.13676358.
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        applicationId = "com.kotobapath.kotobapath"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION
+        // is added automatically by Flutter. (https://developer.android.com/studio/build/configure-apk-splits#configure-APK-versions)
+        // You can force using the value of versionCode by specifying the `-P force-version-code-ignoring-abi=true`
+        // flag during build.
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            // TODO: Add your own signing config for the release build.
+            // Signing with the debug keys for now, so `flutter run --release` works.
+            signingConfig = signingConfigs.getByName("debug")
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+flutter {
+    source = "../.."
+}

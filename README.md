@@ -1,1 +1,215 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiFb6KiA6LevIEtvdG9iYVBhdGhdKGRvY3MvYmFubmVyLnBuZykKCioq6Z2i5ZCR5Lit5paH5q+N6K+t6ICF55qE5pel6K+t5a2m5Lmg5bqU55SoIMK3IFdpbmRvd3MgLyBBbmRyb2lkKioKCuS4jeaYr+WPquaKiuWPpeWtkOiDjOWvue+8jOiAjOaYr+efpemBkyoq5a+56LCB44CB5Zyo5LuA5LmI5Zy65ZCI44CB55So5ZOq56eN6K+t5L2TKiror7Tml6Xor63jgIIKClshW0ZsdXR0ZXJdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRmx1dHRlci0zLjUwLjQtMDI1NjlCP2xvZ289Zmx1dHRlciZsb2dvQ29sb3I9d2hpdGUpXShodHRwczovL2ZsdXR0ZXIuZGV2KQpbIVtEYXJ0XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0RhcnQtMy4xNC0wMTc1QzI/bG9nbz1kYXJ0JmxvZ29Db2xvcj13aGl0ZSldKGh0dHBzOi8vZGFydC5kZXYpClshW1BsYXRmb3JtXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1BsYXRmb3JtLVdpbmRvd3MlMjAlN0MlMjBBbmRyb2lkLTBGNzY2RSldKCPkuIvovb0pClshW1Rlc3RzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL3Rlc3RzLTglMjBwYXNzaW5nLTBGNzY2RSldKCPotKjph4/kuI7pqozor4EpClshW1JlbGVhc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvcmVsZWFzZS12MS4wLjAtLXRlc3QtRjU5RTBCKV0oaHR0cHM6Ly9naXRodWIuY29tL2xsbGxpc2h1by9Lb3RvYmFQYXRoL3JlbGVhc2VzL3RhZy92MS4wLjAtdGVzdCkKWyFbQ29udGVudF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9jb250ZW50LUFJJTIwc2VlZCUyMCVDMiVCNyUyMHBlbmRpbmclMjByZXZpZXctRjU5RTBCKV0oI+WGheWuueeKtuaAgSkKClvkuIvovb1dKCPkuIvovb0pIMK3IFvlip/og71dKCPlip/og73lnLDlm74pIMK3IFvlhoXlrrnkvZPns7tdKCPlhoXlrrnkvZPns7spIMK3IFvmnoTlu7pdKCPmnoTlu7opIMK3IFvlrqHmoKFdKCPlhoXlrrnlrqHmoKEpIMK3IFvot6/nur/lm75dKCPot6/nur/lm74pCgo8L2Rpdj4KCi0tLQoKPiBbIVdBUk5JTkddCj4gKirov5nmmK/lhoXmtYvpooTlj5HluIPniYjjgIIqKiDlupTnlKjlj6/ku6Xov5DooYzvvIzmoLjlv4PlrabkuaDpl63njq/lrozmlbTvvIzkvYblhajpg6jml6Xor63lhoXlrrnkuLogQUkg56eN5a2Q5qC356i/77yM5bCa5pyq57uP6L+H5pel6K+t5pWZ5biI5oiW5q+N6K+t57yW6L6R6YCQ5p2h5a6h5qC444CC5pWs6K+t44CB5pa56KiA44CB5Yy755aX44CB5rOV5b6L44CB54G+5a6z562J5Zy65pmv5LiN6IO95L2c5Li65p2D5aiB57+76K+R5oiW5LiT5Lia5bu66K6u44CCICAKPiBXaW5kb3dzIOWMheacquetvuWQje+8jEFuZHJvaWQg5YyF5L2/55SoIERlYnVnIOivgeS5puetvuWQje+8m+ato+W8j+WPkeW4g+WJjeS7jemcgOecn+acuua1i+ivleOAgeato+W8j+etvuWQjeS4juavjeivreWuoeagoeOAggoKIyMg5LiL6L29CgoqKuW9k+WJjeWPkeihjO+8mioqIFt2MS4wLjAtdGVzdCDCtyDlj4znq6/lhoXmtYvljIVdKGh0dHBzOi8vZ2l0aHViLmNvbS9sbGxsaXNodW8vS290b2JhUGF0aC9yZWxlYXNlcy90YWcvdjEuMC4wLXRlc3Qp77yIR2l0SHViIFByZS1yZWxlYXNl77yJCgp8IOW5s+WPsCB8IOWuieijheWMhSB8IOWkp+WwjyB8IOivtOaYjiB8CnwtLS18LS0tfC0tLTp8LS0tfAp8IFdpbmRvd3MgeDY0IHwgW0tvdG9iYVBhdGgtV2luZG93cy14NjQuemlwXShodHRwczovL2dpdGh1Yi5jb20vbGxsbGlzaHVvL0tvdG9iYVBhdGgvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4wLXRlc3QvS290b2JhUGF0aC1XaW5kb3dzLXg2NC56aXApIHwg57qmIDEyIE1CIHwg6Kej5Y6L5ZCO6L+Q6KGMIGBrb3RvYmFwYXRoLmV4ZWDvvJvmnKrnrb7lkI3vvIxTbWFydFNjcmVlbiDlj6/og73mj5DnpLogfAp8IEFuZHJvaWQgfCBbS290b2JhUGF0aC1BbmRyb2lkLmFwa10oaHR0cHM6Ly9naXRodWIuY29tL2xsbGxpc2h1by9Lb3RvYmFQYXRoL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMC10ZXN0L0tvdG9iYVBhdGgtQW5kcm9pZC5hcGspIHwg57qmIDUxIE1CIHwgQW5kcm9pZCA3LjAr77yIbWluU2RrIDI077yJ77ybRGVidWcg562+5ZCN77yb6ZyA5YWB6K645a6J6KOF5pyq55+l5p2l5rqQ5bqU55SoIHwKfCDmoKHpqowgfCBbU0hBMjU2U1VNUy50eHRdKGh0dHBzOi8vZ2l0aHViLmNvbS9sbGxsaXNodW8vS290b2JhUGF0aC9yZWxlYXNlcy9kb3dubG9hZC92MS4wLjAtdGVzdC9TSEEyNTZTVU1TLnR4dCkgfCDigJQgfCDkuIvovb3lkI7moLjlr7nmlofku7blrozmlbTmgKcgfAoKPiDlronoo4XljIXnlLEgYHRvb2xzL2J1aWxkX3JlbGVhc2UucHMxYCDnlJ/miJDvvJvku5PlupPkuI3mj5DkuqTkuozov5vliLbvvIzlj5HooYzpmYTku7bkuI7mupDnoIHmj5DkuqTkuIDkuIDlr7nlupTjgIIKCiMjIOS4uuS7gOS5iOaYr+iogOi3rwoKLSAqKuWcuuaZr+WFiOihjCoq77ya5LuO54K56aSQ44CB6Zeu6Lev44CB5bCx5Yy744CB56ef5oi/44CB6IGM5Zy66K+35rGC5Yiw6Z2i6K+V44CB6YK76YeM5rKf6YCa77yM5a2m55qE5piv6IO955u05o6l5L2/55So55qE5pW05Y+l5LiO5Zue5bqU44CCCi0gKiror63kvZPlubbooYwqKu+8muWQjOS4gOWcuuaZr+WQjOaXtue7meWHuioq56S86LKMIC8g5pWs6K+t6Lev57q/KirkuI4qKuaZrumAmiAvIOmaj+aEj+i3r+e6vyoq77yM5bm26K+05piO5a+56LGh44CB5Zy65ZCI5LiO6K+t5L2T44CCCi0gKirlrablrozlsLHnu4MqKu+8muivreS9k+WIpOaWreOAgeivreS5ieeQhuino+OAgeS4u+WKqOWbnuW/huOAgeWQrOmfs+OAgeWBh+WQjeOAgeivjeaxh+OAgeWkmui9ruWvueivneWSjOi3n+ivu+WbnuWQrOaehOaIkOmXreeOr+OAggotICoq55WZ5LiL6K6w5b2VKirvvJrmr4/ml6XorqHliJLjgIHpl7TpmpTlpI3kuaDjgIHov57nu63lpKnmlbDjgIHoloTlvLHpobnjgIHlr7nor53lrozmiJDkuI7ot5/or7voh6ror4Tpg73lj6/lm57nnIvjgIIKLSAqKuWPr+iiq+WuoeagoSoq77ya5YaF5a655LiN5piv4oCc5YaZ5a6M5bCx566X4oCd77yM5bqU55So5YaF5o+Q5L6b5a6h5qCh5qih5byP77yMQ1NWIC8gSlNPTiDpg73og73lr7zlh7rjgIHmoKHpqozlkozlm57kvKDjgIIKCiMjIOWKn+iDveWcsOWbvgoKfCDmqKHlnZcgfCDkvaDog73lgZrku4DkuYggfAp8LS0tfC0tLXwKfCAqKuS7iuaXpeWtpuS5oCoqIHwg5qC55o2u55uu5qCH44CB5q+P5pel5pe26ZW/44CB5a2m5Lmg5pel5LiO5YGP5aW955Sf5oiQIDQg6aG55Lu75Yqh77yb5p+l55yL6L+b5bqm44CB6L+e57ut5aSp5pWw5LiO5LiA5ZGo6IqC5aWPIHwKfCAqKuWcuuaZr+W6kyoqIHwg5rWP6KeIIDM4IOS4qumihuWfn+OAgTIwMCDkuKrlnLrmma/ljZXlhYPvvJvmkJzntKLjgIHmlLbol4/jgIHlr7nnhafnpLzosowv6ZqP5oSP6Lev57q/44CB5ZCs57O757uf5pel6K+t5pyX6K+7IHwKfCAqKuivreS9k+S9k+ezuyoqIHwg5LqU57G75pWs6K+t6K+05piO44CBNyDkuKrluLjnlKjliqjor43lr7nnhafjgIEzIOadoeaehOivjeinhOWIme+8m+avj+S4quWcuuaZr+agh+azqOWvueixoeOAgeWcuuWQiOS4juivreS9kyB8CnwgKirln7rnoYDnu4PkuaAqKiB8IOWBh+WQjeihqOOAgeWBh+WQjeKGlOe9l+mprOWtl+OAgeWBh+WQjeWQrOi+qOOAgeivjeaxh+ivjeS5ieS4juWBh+WQjei+k+WFpSB8CnwgKirnu7zlkIjnu4PkuaAqKiB8IOWcuuaZr+ivreS9k+WIpOaWreOAgeivreS5iemAieaLqeOAgeS4u+WKqOWbnuW/hui+k+WFpeOAgeWQrOmfs+i+qOS5ieOAgee7vOWQiOaMkeaImCB8CnwgKirlpJrova7lr7nor50qKiB8IDEzIOS4quaDheaZr+OAgTQxIOi9ruWvueivne+8m+mAkOi9rumAieaLqeWbnuW6lO+8jOmUmeivr+WPjemmiOWQjumHjeivle+8jOWPr+makOiXj+S4reaWh+WBmuaXoOWtl+W5leaMkeaImCB8CnwgKirlj6Por63ot5/or7sqKiB8IOWQrOiMg+S+iyAvIOaFoumAn+OAgeW9lemfs+OAgeWbnuWQrOOAgeS4ieaho+iHquivhO+8m+W9lemfs+S7heS4tOaXtuS/neWtmO+8jOemu+mhteWIoOmZpO+8jOS4jeS4iuS8oCB8CnwgKirpl7TpmpTlpI3kuaAqKiB8IOaMieWcuuaZr+ivreS9k+OAgeWBh+WQjeOAgeWNleivjeWIhuWIq+iusOW9le+8mzEvMy83LzE0LzMwIOWkqemXtOmalO+8m+etlOmUmee6piAxMCDliIbpkp/ph43njrDvvJvoloTlvLHpobkgfAp8ICoq5YaF5a655a6h5qChKiogfCDlupTnlKjlhoXpgJDmnaHmoIforrDlvoXlrqEv6YCa6L+HL+mcgOS/ruaUueOAgeWhq+WGmeaEj+ingeOAgeWvvOWHuiBKU09O77yb5aSW6YOoIENTVi9KU09OIOagoemqjCB8CnwgKirmlbDmja7kuI7lpIfku70qKiB8IOacrOWcsCBKU09OIOaMgeS5heWMlu+8m+Wkh+S7veWvvOWHuuOAgeWJqui0tOadv+WkjeWItuOAgeWvvOWFpeimhueblu+8m+a3seiJsuaooeW8j+S4juiuvue9riB8CgojIyDnlYzpnaLpooTop4gKCnwg5LuK5pel5a2m5LmgIHwg6aaW5qyh6K6+572uIHwKfC0tLXwtLS18CnwgIVtXaW5kb3dzIOS7iuaXpeWtpuS5oOmhtemdol0oZG9jcy9zY3JlZW5zaG90X3RvZGF5LnBuZykgfCAhW1dpbmRvd3Mg6aaW5qyh6K6+572u6aG16Z2iXShkb2NzL3NjcmVlbnNob3QucG5nKSB8Cgo+IOaIquWbvuS4uiBXaW5kb3dzIOWunuacuueql+WPo+OAgummluasoeiuvue9rumhteWxleekuuebruagh+mAieaLqe+8m+S7iuaXpeWtpuS5oOmhteWxleekuuavj+aXpeS7u+WKoeOAgei/nue7reWtpuS5oOS4juW3suWtpuWcuuaZr+OAggoKIyMg5YaF5a655L2T57O7Cgp8IOe7tOW6piB8IOW9k+WJjeinhOaooSB8CnwtLS18LS0tOnwKfCDkuIDnuqfpoobln58gfCAzOCB8Cnwg5Zy65pmv5Y2V5YWD77yI5Y+m5ZCrIDEwIOS4que7vOWQiOWKn+iDveWcuuaZr++8iSB8IDIwMCB8Cnwg5aSa6L2u5oOF5pmv5a+56K+dIHwgMTMg5q61IC8gNDEg6L2uIHwKfCDor43msYcgfCAxOTAgfAp8IOWBh+WQjeadoeebriB8IDE0Mu+8iDQ2KzQ2IOWfuuacrO+8jDI1KzI1IOa1iumfsy/ljYrmtYrpn7PvvIkgfAp8IOaVrOivreivtOaYjiB8IDUg57G7ICsgNyDkuKrliqjor43lr7nnhacgKyAzIOadoeaehOivjeinhOWImSB8Cgrmr4/kuKrlnLrmma/mj5DkvpvkuKTnp43or63kvZPot6/nur/vvJoKCnwg6Lev57q/IHwg6YCC55SoIHwg5L6LIHwKfC0tLXwtLS18LS0tfAp8ICoq56S86LKMIC8g5pWs6K+tKiogfCDliJ3mrKHop4HpnaLjgIHmnI3liqHjgIHogYzlnLrjgIHplb/ovojjgIHmraPlvI/lnLrlkIggfCDjgIzjgYvjgZfjgZPjgb7jgorjgb7jgZfjgZ/jgI3jgIzjgZTnorroqo3jgYTjgZ/jgaDjgZHjgb7jgZnjgYvjgI0gfAp8ICoq5pmu6YCaIC8g6ZqP5oSPKiogfCDmnIvlj4vjgIHlrrbkurrjgIHlkIzovojnp4HkuIvkuqTmtYEgfCDjgIzjgo/jgYvjgaPjgZ/jgI3jgIzopovjgabjgY/jgozjgovvvJ/jgI0gfAoK5Zy65pmv6KaG55uW5pel5bi455Sf5rS744CB5peF6KGM44CB6IGM5Zy65ZWG5Yqh44CB5Yqo5ryr5ri45oiP44CB56S+5Lya5LiO5YWs5YWx5pyN5Yqh44CB6K+t6KiA5a2m5Lmg44CB5pWF6Zqc5LiO5bqU5oCl44CBU05TIOS4jue9kee7nOOAgeaDheaEn+S4juWFs+ezu+OAgei6q+W/g+S4juaXoOmanOeijeOAgea2iOi0ueS4juWlkee6puOAgeWqkuS9k+S4juaWh+iJuuOAgei3qOaWh+WMluOAgeinhOWImeS4juadg+WIqeOAgeaKgOacr+S4juWFtuS7luS4k+S4mumihuWfn++8m+WPpuiuvuOAjOe7vOWQiOWKn+iDveOAjeeUqOS6jui3qOWcuuaZr+WKn+iDveihqOi+vuOAggoKIyMg5a2m5Lmg6Zet546vCgpgYGBtZXJtYWlkCmZsb3djaGFydCBMUgogICAgQVvorr7lrprnm67moIfkuI7ml7bpl7RdIC0tPiBCW+S7iuaXpSA0IOmhueS7u+WKoV0KICAgIEIgLS0+IENb5Zy65pmvIC8g5YGH5ZCNIC8g6K+N5rGHIC8g5a+56K+dIC8g6Lef6K+7XQogICAgQyAtLT4gRFvnu4PkuaDkuI7ljbPml7blj43ppohdCiAgICBEIC0tPiBFW+mXtOmalOWkjeS5oOS4juiWhOW8semhuV0KICAgIEUgLS0+IEIKICAgIEMgLS0+IEZb6K6w5b2V6L+b5bqmIC8g6Ieq6K+EIC8g5a+56K+d5a6M5oiQXQogICAgRiAtLT4gR1vmnKzlnLDlpIfku73kuI7mgaLlpI1dCiAgICBHIC0tPiBIW+WGheWuueWuoeagoeS4juaUuei/m10KYGBgCgojIyDlv6vpgJ/lvIDlp4sKCiMjIyDkvb/nlKjlj5HooYzljIUKCjEuICoqV2luZG93cyoq77ya5LiL6L29IGBLb3RvYmFQYXRoLVdpbmRvd3MteDY0LnppcGDvvIzop6PljovliLDku7vmhI/nm67lvZXvvIzov5DooYwgYGtvdG9iYXBhdGguZXhlYOOAggoyLiAqKkFuZHJvaWQqKu+8muS4i+i9vSBgS290b2JhUGF0aC1BbmRyb2lkLmFwa2DvvIzlnKjmiYvmnLrkuIrlhYHorrjlronoo4XmnKrnn6XmnaXmupDlupTnlKjlkI7lronoo4XjgIIKMy4g6aaW5qyh5ZCv5Yqo6YCJ5oup5a2m5Lmg55uu5qCH44CB5q+P5pel5pe26ZW/44CB5a2m5Lmg5pel5LiO5YGP5aW977yM5Y2z5Y+v5byA5aeL5LuK5pel5a2m5Lmg44CCCgojIyMg5LuO5rqQ56CB5p6E5bu6CgrliY3nva7vvJpGbHV0dGVyIDMuNTAueCAvIERhcnQgMy4xNC5444CBVmlzdWFsIFN0dWRpbyAyMDIyK++8iFdpbmRvd3MgQysrIOahjOmdouW3peS9nOi0n+i9ve+8ieOAgUFuZHJvaWQgU0RLIDM2ICsgUGxhdGZvcm0gMzXjgIFOREsgMjguMuOAgUpESyAxN+OAgU51R2V0IENMSeOAguWujOaVtOeOr+Wig+S4jumVnOWDj+ivtOaYjuingSBbYXBwL1JFQURNRS5tZF0oYXBwL1JFQURNRS5tZCnjgIIKCmBgYHBvd2Vyc2hlbGwKcG93ZXJzaGVsbCAtRXhlY3V0aW9uUG9saWN5IEJ5cGFzcyAtRmlsZSAuXHRvb2xzXGJ1aWxkX3JlbGVhc2UucHMxCmBgYAoK6ISa5pys5L6d5qyh5omn6KGMIGBmbHV0dGVyIHB1YiBnZXRg44CBYGZsdXR0ZXIgYW5hbHl6ZWDjgIFgZmx1dHRlciB0ZXN0YO+8jOaehOW7uiBXaW5kb3dzIOS4jiBBbmRyb2lkIFJlbGVhc2XvvIzlubbnlJ/miJDvvJoKCmBgYHRleHQKcmVsZWFzZS9Lb3RvYmFQYXRoLVdpbmRvd3MteDY0LnppcApyZWxlYXNlL0tvdG9iYVBhdGgtQW5kcm9pZC5hcGsKcmVsZWFzZS9TSEEyNTZTVU1TLnR4dApgYGAKCuaJi+WKqOaehOW7uu+8mgoKYGBgcG93ZXJzaGVsbApjZCBhcHAKZmx1dHRlciBwdWIgZ2V0CmZsdXR0ZXIgYW5hbHl6ZQpmbHV0dGVyIHRlc3QKZmx1dHRlciBidWlsZCB3aW5kb3dzIC0tcmVsZWFzZQpmbHV0dGVyIGJ1aWxkIGFwayAtLXJlbGVhc2UKYGBgCgojIyDlhoXlrrnlrqHmoKEKCuW9k+WJjSBgcmV2aWV3L3Jldmlld19zdGF0dXMuanNvbmAg5Yid5aeL5b+r54Wn5pi+56S677yaKirlnLrmma8gMjAwIOadoeW+heWuoeOAgeWvueivnSAxMyDmnaHlvoXlrqEqKuOAguWuoeagoeS4jeaYr+i1sOi/h+Wcuu+8jOiAjOaYr+WPkeW4g+WJjeeahOehrOmXqOanm+OAggoKKirmlrnlvI/kuIDvvJrlupTnlKjlhoXlrqHmoKEqKgoKYOaIkeeahOWtpuS5oCDihpIg5YaF5a655LiO5a6h5qC4IOKGkiDmnKzlnLDlrqHmoKHmqKHlvI9g77ya6YCQ5p2h6YCJ5oup4oCc5b6F5a6hIC8g6YCa6L+HIC8g6ZyA5L+u5pS54oCd77yM5aGr5YaZ5a6h5qCh5Lq65LiO5oSP6KeB77yM5a+85Ye6IEpTT07jgIIKCioq5pa55byP5LqM77ya5bel5L2c6KGo5a6h5qChKioKCuWuoeagoeihqOS9jeS6jiBbcmV2aWV3L10ocmV2aWV3LynvvJrlnLrmma8gNDAwIOihjOi3r+e6v+OAgeivjeaxhyAxOTAg6KGM44CB5a+56K+dIDQxIOi9ru+8jOmZhCBb5a6h5qCh6K+05piOXShyZXZpZXcv5a6h5qCh6K+05piOLm1kKeOAggoKKirlm57kvKDkuI7moKHpqowqKgoKYGBgcG93ZXJzaGVsbApweXRob24gdG9vbHMvYXBwbHlfcmV2aWV3LnB5IHJldmlldy9yZXZpZXdfcmVzdWx0Lmpzb24KYGBgCgrohJrmnKzmoKHpqozmnaHnm64gSUQg5LiO54q25oCB77yM55Sf5oiQIGByZXZpZXcvcmV2aWV3X3N0YXR1cy5qc29uYCDkuI4gW+Wuoeagoee7k+aenOaRmOimgV0ocmV2aWV3L+Wuoeagoee7k+aenOaRmOimgS5tZCnvvIzmnKrloavlhpnmnaHnm67oh6rliqjkv53mjIEgYHBlbmRpbmdg44CC5a6D5LiN5Lya6Ieq5Yqo5L+u5pS56K++56iL5YaF5a6577yM5pu05LiN5Lya5oqK5pyq5a6h5YaF5a655qCH5Li66YCa6L+H44CCCgrph43ngrnmo4Dmn6XpobnvvJrmlazor63mlrnlkJHjgIHlhbPns7vkuI7lnLrlkIjjgIHoh6rnhLbluqbkuI7nv7vor5HjgIHlj6/mjqXlj5fnrZTmoYjmmK/lkKbllK/kuIDjgIHplJnor6/lj43ppojmmK/lkKbmraPnoa7vvIzku6Xlj4rljLvnlpfjgIHnlKjoja/jgIHms5XlvovjgIHngb7lrrPjgIHor4jpqpfjgIHmtojotLnlkIjlkIznrYnpq5jpo47pmanlhoXlrrnjgIIKCiMjIOi0qOmHj+S4jumqjOivgQoKfCDmo4Dmn6UgfCDnu5PmnpwgfAp8LS0tfC0tLXwKfCBgZmx1dHRlciBhbmFseXplYCB8IE5vIGlzc3VlcyBmb3VuZCB8CnwgYGZsdXR0ZXIgdGVzdGAgfCA4IOmhuemAmui/h++8muWGheWuueWujOaVtOaAp+OAgeetlOahiOW9kuS4gOWMluOAgei+k+WFpeWIpOmimOOAgemmluasoeiuvue9ruS4juS6lOS4quS4u+mhtemdouOAgeWkmui9ruWvueivneaOqOi/m+OAgei3n+ivu+iHquivhOOAgeWuoeagoem7mOiupOW+heWuoS/lr7zlh7rjgIHlrqHmoKHkv53lrZggfAp8IFdpbmRvd3MgUmVsZWFzZSB8IOaehOW7uuaIkOWKn++8jHppcCDop6PljovlkI7nqpflj6Plj6/lkK/liqjlubblk43lupQgfAp8IEFuZHJvaWQgUmVsZWFzZSB8IOaehOW7uuaIkOWKn++8jGBhYXB0YCDmoLjlr7nljIXlkI3jgIFTREvjgIHmnYPpmZDjgIHotYTmupDkuI7kuIkgQUJJIOW8leaTjuW6kyB8Cnwg5a6h5qCh5a+85Ye65qCh6aqMIHwg5YWo5b6F5a6hIEpTT04g6aqM6K+B6YCa6L+H77ya5Zy65pmvIDIwMCAvIOWvueivnSAxMyDlnYfkv53mjIEgcGVuZGluZyB8Cgo+IOS7jemcgOWcqOecn+WunuiuvuWkh+S4iuS6uuW3pemqjOivge+8mkFuZHJvaWQg6Kem5pG444CB6L6T5YWl5rOV44CB6bqm5YWL6aOO5b2V5pS+44CBVFRT44CB5ZCO5Y+w5oGi5aSN77yM5Lul5Y+KIFdpbmRvd3Mg6bqm5YWL6aOO5b2V5pS+44CCCgojIyDpobnnm67nu5PmnoQKCmBgYHRleHQKYXBwLyAgICAgICAgICAgICAgICAgICAgICAgICBGbHV0dGVyIOWPjOerr+W6lOeUqO+8iFdpbmRvd3MgLyBBbmRyb2lk77yJCiAgbGliLwogICAgbW9kZWxzLmRhcnQgICAgICAgICAgICAgIOWGheWuueaooeWei+S4juS7k+W6k+WKoOi9vQogICAgYXBwX3N0YXRlLmRhcnQgICAgICAgICAgIOiuvue9ruOAgeiuoeWIkuOAgVNSU+OAgeWkh+S7veOAgeWuoeagoeiusOW9lQogICAgZXhlcmNpc2VzLmRhcnQgICAgICAgICAgIOe7g+S5oOW3peWOguS4juWIpOmimAogICAgc2NyZWVucy8gICAgICAgICAgICAgICAgIOS7iuaXpeOAgeWcuuaZr+OAgee7g+S5oOOAgeWvueivneOAgei3n+ivu+OAgeWkjeS5oOOAgeaIkeeahOOAgeWuoeagoQogIGFzc2V0cy9jb250ZW50LyAgICAgICAgICAgIGN1cnJpY3VsdW0uanNvbiAvIGRpYWxvZ3Vlcy5qc29uCiAgdGVzdC8gICAgICAgICAgICAgICAgICAgICAg5YaF5a655a6M5pW05oCn44CB5Yik6aKY5LiO55WM6Z2i5rWL6K+VCmRvY3MvICAgICAgICAgICAgICAgICAgICAgICAgUkVBRE1FIOinhuiniee0oOadkOS4jueVjOmdouaIquWbvgpyZXZpZXcvICAgICAgICAgICAgICAgICAgICAgIENTViDlrqHmoKHooajjgIHlrqHmoKHor7TmmI7jgIHnirbmgIHkuI7mkZjopoEKdG9vbHMvICAgICAgICAgICAgICAgICAgICAgICDlhoXlrrnnlJ/miJDjgIHlrqHmoKHmoKHpqozjgIHlj5HluIPmnoTlu7rohJrmnKwK5Lqn5ZOB6K6+6K6h5LiO5byA5Y+R6K6h5YiSLm1kICAgICAgICAg5Lqn5ZOB6K6+6K6h44CB56CU56m25LiO5YiG6Zi25q616K6h5YiSCuWunuaWvei/m+W6pi5tZCAgICAgICAgICAgICAgICAgIOW3suS6pOS7mOOAgemqjOivgee7k+aenOS4juWJqeS9meW3rui3nQpgYGAKCiMjIOi3r+e6v+WbvgoKLSBbeF0g5Y+M56uv5Y+v6L+Q6KGM5qC45b+D5a2m5Lmg6Zet546vCi0gW3hdIDM4IOmihuWfnyAvIDIwMCDlnLrmma8gLyDmlazor63kuI7pnZ7mlazor63ot6/nur8KLSBbeF0g5aSa6L2u5oOF5pmv5a+56K+d44CB5Y+j6K+t6Lef6K+75b2V6Z+z5Zue5ZCsCi0gW3hdIOmXtOmalOWkjeS5oOOAgeavj+aXpeiuoeWIkuOAgeWkh+S7veaBouWkjQotIFt4XSDlupTnlKjlhoXlrqHmoKHkuI4gQ1NWL0pTT04g5a6h5qCh5bel5L2c5rWBCi0gW3hdIFdpbmRvd3MgLyBBbmRyb2lkIFJlbGVhc2Ug5p6E5bu65LiOIEdpdEh1YiDpooTlj5HluIMKLSBbIF0g5pel6K+t5q+N6K+tL+aVmeW4iOmAkOadoeWuoeagoeWFqOmDqOWGheWuueW5tuWujOaIkOS6uuW3peW9lemfswotIFsgXSDor63pn7Por4bliKvjgIHoh6rliqjlj5Hpn7Por4TliIbkuI7lo7DosIMv6Z+z6IqC57qn5Y+N6aaICi0gWyBdIOiHqueUseinkuiJsuS6kuaNouOAgeW8gOaUvuWvueivneS4jiBBSSDpmarnu4MKLSBbIF0g6LSm5Y+344CB5LqR5ZCM5q2l5LiO6Leo56uv5Yay56qB5ZCI5bm2Ci0gWyBdIEFuZHJvaWQg55yf5py655+p6Zi144CB5q2j5byP562+5ZCN44CB5ZWG5bqX5LiK5p6244CB6ZqQ56eB5pS/562W5LiO5aSa6K+t6KiA55WM6Z2iCgojIyDmlofmoaMKCi0gW+iuvuiuoeS4juW8gOWPkeiuoeWIkl0o5Lqn5ZOB6K6+6K6h5LiO5byA5Y+R6K6h5YiSLm1kKQotIFvlrp7mlr3ov5vluqbkuI7lt7Lnn6Xlt67ot51dKOWunuaWvei/m+W6pi5tZCkKLSBb5bqU55So6K+05piO5LiO5omL5Yqo5p6E5bu6XShhcHAvUkVBRE1FLm1kKQotIFvlhoXlrrnlrqHmoKHor7TmmI5dKHJldmlldy/lrqHmoKHor7TmmI4ubWQpCi0gW+WuoeagoeeKtuaAgeW/q+eFp10ocmV2aWV3L3Jldmlld19zdGF0dXMuanNvbikKLSBbUHJlLXJlbGVhc2UgdjEuMC4wLXRlc3Qg5Y+R6KGM6K+05piOXShkb2NzL3JlbGVhc2UtdjEuMC4wLXRlc3QubWQpCgojIyDorrjlj6/kuI7kvb/nlKgKCuS7k+W6k+W9k+WJjeacquWjsOaYjuW8gOa6kOiuuOWPr+ivgeOAguS7o+eggeS4juWGheWuuem7mOiupOS/neeVmeaJgOacieadg+WIqe+8m+WmgumcgOWkjeeUqOOAgeWGjeWIhuWPkeaIluWVhueUqO+8jOivt+WFiOS4juS7k+W6k+aJgOacieiAheiBlOezu+OAguW6lOeUqOS4reeahOaXpeivreWGheWuueS4uiBBSSDmoLfmnKzvvIzmraPlvI/kvb/nlKjliY3or7fku6Xmr43or63lrqHmoKHniYjmnKzkuLrlh4bjgIIK
+<div align="center">
+
+![言路 KotobaPath](docs/banner.png)
+
+**面向中文母语者的日语学习应用 · Windows / Android**
+
+不是只把句子背对，而是知道**对谁、在什么场合、用哪种语体**说日语。
+
+[![Flutter](https://img.shields.io/badge/Flutter-3.50.4-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.14-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Android-0F766E)](#下载)
+[![Tests](https://img.shields.io/badge/tests-8%20passing-0F766E)](#质量与验证)
+[![Release](https://img.shields.io/badge/release-v1.0.0--test-F59E0B)](https://github.com/llllishuo/KotobaPath/releases/tag/v1.0.0-test)
+[![Content](https://img.shields.io/badge/content-AI%20seed%20%C2%B7%20pending%20review-F59E0B)](#内容状态)
+
+[下载](#下载) · [功能](#功能地图) · [内容体系](#内容体系) · [构建](#构建) · [审校](#内容审校) · [路线图](#路线图)
+
+</div>
+
+---
+
+> [!WARNING]
+> **这是内测预发布版。** 应用可以运行，核心学习闭环完整，但全部日语内容为 AI 种子样稿，尚未经过日语教师或母语编辑逐条审核。敬语、方言、医疗、法律、灾害等场景不能作为权威翻译或专业建议。  
+> Windows 包未签名，Android 包使用 Debug 证书签名；正式发布前仍需真机测试、正式签名与母语审校。
+
+## 下载
+
+**当前发行：** [v1.0.0-test · 双端内测包](https://github.com/llllishuo/KotobaPath/releases/tag/v1.0.0-test)（GitHub Pre-release）
+
+| 平台 | 安装包 | 大小 | 说明 |
+|---|---|---:|---|
+| Windows x64 | [KotobaPath-Windows-x64.zip](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/KotobaPath-Windows-x64.zip) | 约 12 MB | 解压后运行 `kotobapath.exe`；未签名，SmartScreen 可能提示 |
+| Android | [KotobaPath-Android.apk](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/KotobaPath-Android.apk) | 约 51 MB | Android 7.0+（minSdk 24）；Debug 签名；需允许安装未知来源应用 |
+| 校验 | [SHA256SUMS.txt](https://github.com/llllishuo/KotobaPath/releases/download/v1.0.0-test/SHA256SUMS.txt) | — | 下载后核对文件完整性 |
+
+> 安装包由 `tools/build_release.ps1` 生成；仓库不提交二进制，发行附件与源码提交一一对应。
+
+## 为什么是言路
+
+- **场景先行**：从点餐、问路、就医、租房、职场请求到面试、邻里沟通，学的是能直接使用的整句与回应。
+- **语体并行**：同一场景同时给出**礼貌 / 敬语路线**与**普通 / 随意路线**，并说明对象、场合与语体。
+- **学完就练**：语体判断、语义理解、主动回忆、听音、假名、词汇、多轮对话和跟读回听构成闭环。
+- **留下记录**：每日计划、间隔复习、连续天数、薄弱项、对话完成与跟读自评都可回看。
+- **可被审校**：内容不是“写完就算”，应用内提供审校模式，CSV / JSON 都能导出、校验和回传。
+
+## 功能地图
+
+| 模块 | 你能做什么 |
+|---|---|
+| **今日学习** | 根据目标、每日时长、学习日与偏好生成 4 项任务；查看进度、连续天数与一周节奏 |
+| **场景库** | 浏览 38 个领域、200 个场景单元；搜索、收藏、对照礼貌/随意路线、听系统日语朗读 |
+| **语体体系** | 五类敬语说明、7 个常用动词对照、3 条构词规则；每个场景标注对象、场合与语体 |
+| **基础练习** | 假名表、假名↔罗马字、假名听辨、词汇词义与假名输入 |
+| **综合练习** | 场景语体判断、语义选择、主动回忆输入、听音辨义、综合挑战 |
+| **多轮对话** | 13 个情景、41 轮对话；逐轮选择回应，错误反馈后重试，可隐藏中文做无字幕挑战 |
+| **口语跟读** | 听范例 / 慢速、录音、回听、三档自评；录音仅临时保存，离页删除，不上传 |
+| **间隔复习** | 按场景语体、假名、单词分别记录；1/3/7/14/30 天间隔；答错约 10 分钟重现；薄弱项 |
+| **内容审校** | 应用内逐条标记待审/通过/需修改、填写意见、导出 JSON；外部 CSV/JSON 校验 |
+| **数据与备份** | 本地 JSON 持久化；备份导出、剪贴板复制、导入覆盖；深色模式与设置 |
+
+## 界面预览
+
+| 今日学习 | 首次设置 |
+|---|---|
+| ![Windows 今日学习页面](docs/screenshot_today.png) | ![Windows 首次设置页面](docs/screenshot.png) |
+
+> 截图为 Windows 实机窗口。首次设置页展示目标选择；今日学习页展示每日任务、连续学习与已学场景。
+
+## 内容体系
+
+| 维度 | 当前规模 |
+|---|---:|
+| 一级领域 | 38 |
+| 场景单元（另含 10 个综合功能场景） | 200 |
+| 多轮情景对话 | 13 段 / 41 轮 |
+| 词汇 | 190 |
+| 假名条目 | 142（46+46 基本，25+25 浊音/半浊音） |
+| 敬语说明 | 5 类 + 7 个动词对照 + 3 条构词规则 |
+
+每个场景提供两种语体路线：
+
+| 路线 | 适用 | 例 |
+|---|---|---|
+| **礼貌 / 敬语** | 初次见面、服务、职场、长辈、正式场合 | 「かしこまりました」「ご確認いただけますか」 |
+| **普通 / 随意** | 朋友、家人、同辈私下交流 | 「わかった」「見てくれる？」 |
+
+场景覆盖日常生活、旅行、职场商务、动漫游戏、社会与公共服务、语言学习、故障与应急、SNS 与网络、情感与关系、身心与无障碍、消费与契约、媒体与文艺、跨文化、规则与权利、技术与其他专业领域；另设「综合功能」用于跨场景功能表达。
+
+## 学习闭环
+
+```mermaid
+flowchart LR
+    A[设定目标与时间] --> B[今日 4 项任务]
+    B --> C[场景 / 假名 / 词汇 / 对话 / 跟读]
+    C --> D[练习与即时反馈]
+    D --> E[间隔复习与薄弱项]
+    E --> B
+    C --> F[记录进度 / 自评 / 对话完成]
+    F --> G[本地备份与恢复]
+    G --> H[内容审校与改进]
+```
+
+## 快速开始
+
+### 使用发行包
+
+1. **Windows**：下载 `KotobaPath-Windows-x64.zip`，解压到任意目录，运行 `kotobapath.exe`。
+2. **Android**：下载 `KotobaPath-Android.apk`，在手机上允许安装未知来源应用后安装。
+3. 首次启动选择学习目标、每日时长、学习日与偏好，即可开始今日学习。
+
+### 从源码构建
+
+前置：Flutter 3.50.x / Dart 3.14.x、Visual Studio 2022+（Windows C++ 桌面工作负载）、Android SDK 36 + Platform 35、NDK 28.2、JDK 17、NuGet CLI。完整环境与镜像说明见 [app/README.md](app/README.md)。
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tools\build_release.ps1
+```
+
+脚本依次执行 `flutter pub get`、`flutter analyze`、`flutter test`，构建 Windows 与 Android Release，并生成：
+
+```text
+release/KotobaPath-Windows-x64.zip
+release/KotobaPath-Android.apk
+release/SHA256SUMS.txt
+```
+
+手动构建：
+
+```powershell
+cd app
+flutter pub get
+flutter analyze
+flutter test
+flutter build windows --release
+flutter build apk --release
+```
+
+## 内容审校
+
+当前 `review/review_status.json` 初始快照显示：**场景 200 条待审、对话 13 条待审**。审校不是走过场，而是发布前的硬门槛。
+
+**方式一：应用内审校**
+
+`我的学习 → 内容与审核 → 本地审校模式`：逐条选择“待审 / 通过 / 需修改”，填写审校人与意见，导出 JSON。
+
+**方式二：工作表审校**
+
+审校表位于 [review/](review/)：场景 400 行路线、词汇 190 行、对话 41 轮，附 [审校说明](review/审校说明.md)。
+
+**回传与校验**
+
+```powershell
+python tools/apply_review.py review/review_result.json
+```
+
+脚本校验条目 ID 与状态，生成 `review/review_status.json` 与 [审校结果摘要](review/审校结果摘要.md)，未填写条目自动保持 `pending`。它不会自动修改课程内容，更不会把未审内容标为通过。
+
+重点检查项：敬语方向、关系与场合、自然度与翻译、可接受答案是否唯一、错误反馈是否正确，以及医疗、用药、法律、灾害、诈骗、消费合同等高风险内容。
+
+## 质量与验证
+
+| 检查 | 结果 |
+|---|---|
+| `flutter analyze` | No issues found |
+| `flutter test` | 8 项通过：内容完整性、答案归一化、输入判题、首次设置与五个主页面、多轮对话推进、跟读自评、审校默认待审/导出、审校保存 |
+| Windows Release | 构建成功，zip 解压后窗口可启动并响应 |
+| Android Release | 构建成功，`aapt` 核对包名、SDK、权限、资源与三 ABI 引擎库 |
+| 审校导出校验 | 全待审 JSON 验证通过：场景 200 / 对话 13 均保持 pending |
+
+> 仍需在真实设备上人工验证：Android 触摸、输入法、麦克风录放、TTS、后台恢复，以及 Windows 麦克风录放。
+
+## 项目结构
+
+```text
+app/                         Flutter 双端应用（Windows / Android）
+  lib/
+    models.dart              内容模型与仓库加载
+    app_state.dart           设置、计划、SRS、备份、审校记录
+    exercises.dart           练习工厂与判题
+    screens/                 今日、场景、练习、对话、跟读、复习、我的、审校
+  assets/content/            curriculum.json / dialogues.json
+  test/                      内容完整性、判题与界面测试
+docs/                        README 视觉素材与界面截图
+review/                      CSV 审校表、审校说明、状态与摘要
+tools/                       内容生成、审校校验、发布构建脚本
+产品设计与开发计划.md         产品设计、研究与分阶段计划
+实施进度.md                  已交付、验证结果与剩余差距
+```
+
+## 路线图
+
+- [x] 双端可运行核心学习闭环
+- [x] 38 领域 / 200 场景 / 敬语与非敬语路线
+- [x] 多轮情景对话、口语跟读录音回听
+- [x] 间隔复习、每日计划、备份恢复
+- [x] 应用内审校与 CSV/JSON 审校工作流
+- [x] Windows / Android Release 构建与 GitHub 预发布
+- [ ] 日语母语/教师逐条审校全部内容并完成人工录音
+- [ ] 语音识别、自动发音评分与声调/音节级反馈
+- [ ] 自由角色互换、开放对话与 AI 陪练
+- [ ] 账号、云同步与跨端冲突合并
+- [ ] Android 真机矩阵、正式签名、商店上架、隐私政策与多语言界面
+
+## 文档
+
+- [设计与开发计划](产品设计与开发计划.md)
+- [实施进度与已知差距](实施进度.md)
+- [应用说明与手动构建](app/README.md)
+- [内容审校说明](review/审校说明.md)
+- [审校状态快照](review/review_status.json)
+- [Pre-release v1.0.0-test 发行说明](docs/release-v1.0.0-test.md)
+
+## 许可与使用
+
+仓库当前未声明开源许可证。代码与内容默认保留所有权利；如需复用、再分发或商用，请先与仓库所有者联系。应用中的日语内容为 AI 样本，正式使用前请以母语审校版本为准。

@@ -1,1 +1,71 @@
-I2luY2x1ZGUgImZsdXR0ZXJfd2luZG93LmgiDQoNCiNpbmNsdWRlIDxvcHRpb25hbD4NCg0KI2luY2x1ZGUgImZsdXR0ZXIvZ2VuZXJhdGVkX3BsdWdpbl9yZWdpc3RyYW50LmgiDQoNCkZsdXR0ZXJXaW5kb3c6OkZsdXR0ZXJXaW5kb3coY29uc3QgZmx1dHRlcjo6RGFydFByb2plY3QmIHByb2plY3QpDQogICAgOiBwcm9qZWN0Xyhwcm9qZWN0KSB7fQ0KDQpGbHV0dGVyV2luZG93Ojp+Rmx1dHRlcldpbmRvdygpIHt9DQoNCmJvb2wgRmx1dHRlcldpbmRvdzo6T25DcmVhdGUoKSB7DQogIGlmICghV2luMzJXaW5kb3c6Ok9uQ3JlYXRlKCkpIHsNCiAgICByZXR1cm4gZmFsc2U7DQogIH0NCg0KICBSRUNUIGZyYW1lID0gR2V0Q2xpZW50QXJlYSgpOw0KDQogIC8vIFRoZSBzaXplIGhlcmUgbXVzdCBtYXRjaCB0aGUgd2luZG93IGRpbWVuc2lvbnMgdG8gYXZvaWQgdW5uZWNlc3Nhcnkgc3VyZmFjZQ0KICAvLyBjcmVhdGlvbiAvIGRlc3RydWN0aW9uIGluIHRoZSBzdGFydHVwIHBhdGguDQogIGZsdXR0ZXJfY29udHJvbGxlcl8gPSBzdGQ6Om1ha2VfdW5pcXVlPGZsdXR0ZXI6OkZsdXR0ZXJWaWV3Q29udHJvbGxlcj4oDQogICAgICBmcmFtZS5yaWdodCAtIGZyYW1lLmxlZnQsIGZyYW1lLmJvdHRvbSAtIGZyYW1lLnRvcCwgcHJvamVjdF8pOw0KICAvLyBFbnN1cmUgdGhhdCBiYXNpYyBzZXR1cCBvZiB0aGUgY29udHJvbGxlciB3YXMgc3VjY2Vzc2Z1bC4NCiAgaWYgKCFmbHV0dGVyX2NvbnRyb2xsZXJfLT5lbmdpbmUoKSB8fCAhZmx1dHRlcl9jb250cm9sbGVyXy0+dmlldygpKSB7DQogICAgcmV0dXJuIGZhbHNlOw0KICB9DQogIFJlZ2lzdGVyUGx1Z2lucyhmbHV0dGVyX2NvbnRyb2xsZXJfLT5lbmdpbmUoKSk7DQogIFNldENoaWxkQ29udGVudChmbHV0dGVyX2NvbnRyb2xsZXJfLT52aWV3KCktPkdldE5hdGl2ZVdpbmRvdygpKTsNCg0KICBmbHV0dGVyX2NvbnRyb2xsZXJfLT5lbmdpbmUoKS0+U2V0TmV4dEZyYW1lQ2FsbGJhY2soWyZdKCkgew0KICAgIHRoaXMtPlNob3coKTsNCiAgfSk7DQoNCiAgLy8gRmx1dHRlciBjYW4gY29tcGxldGUgdGhlIGZpcnN0IGZyYW1lIGJlZm9yZSB0aGUgInNob3cgd2luZG93IiBjYWxsYmFjayBpcw0KICAvLyByZWdpc3RlcmVkLiBUaGUgZm9sbG93aW5nIGNhbGwgZW5zdXJlcyBhIGZyYW1lIGlzIHBlbmRpbmcgdG8gZW5zdXJlIHRoZQ0KICAvLyB3aW5kb3cgaXMgc2hvd24uIEl0IGlzIGEgbm8tb3AgaWYgdGhlIGZpcnN0IGZyYW1lIGhhc24ndCBjb21wbGV0ZWQgeWV0Lg0KICBmbHV0dGVyX2NvbnRyb2xsZXJfLT5Gb3JjZVJlZHJhdygpOw0KDQogIHJldHVybiB0cnVlOw0KfQ0KDQp2b2lkIEZsdXR0ZXJXaW5kb3c6Ok9uRGVzdHJveSgpIHsNCiAgaWYgKGZsdXR0ZXJfY29udHJvbGxlcl8pIHsNCiAgICBmbHV0dGVyX2NvbnRyb2xsZXJfID0gbnVsbHB0cjsNCiAgfQ0KDQogIFdpbjMyV2luZG93OjpPbkRlc3Ryb3koKTsNCn0NCg0KTFJFU1VMVA0KRmx1dHRlcldpbmRvdzo6TWVzc2FnZUhhbmRsZXIoSFdORCBod25kLCBVSU5UIGNvbnN0IG1lc3NhZ2UsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBXUEFSQU0gY29uc3Qgd3BhcmFtLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTFBBUkFNIGNvbnN0IGxwYXJhbSkgbm9leGNlcHQgew0KICAvLyBHaXZlIEZsdXR0ZXIsIGluY2x1ZGluZyBwbHVnaW5zLCBhbiBvcHBvcnR1bml0eSB0byBoYW5kbGUgd2luZG93IG1lc3NhZ2VzLg0KICBpZiAoZmx1dHRlcl9jb250cm9sbGVyXykgew0KICAgIHN0ZDo6b3B0aW9uYWw8TFJFU1VMVD4gcmVzdWx0ID0NCiAgICAgICAgZmx1dHRlcl9jb250cm9sbGVyXy0+SGFuZGxlVG9wTGV2ZWxXaW5kb3dQcm9jKGh3bmQsIG1lc3NhZ2UsIHdwYXJhbSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxwYXJhbSk7DQogICAgaWYgKHJlc3VsdCkgew0KICAgICAgcmV0dXJuICpyZXN1bHQ7DQogICAgfQ0KICB9DQoNCiAgc3dpdGNoIChtZXNzYWdlKSB7DQogICAgY2FzZSBXTV9GT05UQ0hBTkdFOg0KICAgICAgZmx1dHRlcl9jb250cm9sbGVyXy0+ZW5naW5lKCktPlJlbG9hZFN5c3RlbUZvbnRzKCk7DQogICAgICBicmVhazsNCiAgfQ0KDQogIHJldHVybiBXaW4zMldpbmRvdzo6TWVzc2FnZUhhbmRsZXIoaHduZCwgbWVzc2FnZSwgd3BhcmFtLCBscGFyYW0pOw0KfQ0K
+#include "flutter_window.h"
+
+#include <optional>
+
+#include "flutter/generated_plugin_registrant.h"
+
+FlutterWindow::FlutterWindow(const flutter::DartProject& project)
+    : project_(project) {}
+
+FlutterWindow::~FlutterWindow() {}
+
+bool FlutterWindow::OnCreate() {
+  if (!Win32Window::OnCreate()) {
+    return false;
+  }
+
+  RECT frame = GetClientArea();
+
+  // The size here must match the window dimensions to avoid unnecessary surface
+  // creation / destruction in the startup path.
+  flutter_controller_ = std::make_unique<flutter::FlutterViewController>(
+      frame.right - frame.left, frame.bottom - frame.top, project_);
+  // Ensure that basic setup of the controller was successful.
+  if (!flutter_controller_->engine() || !flutter_controller_->view()) {
+    return false;
+  }
+  RegisterPlugins(flutter_controller_->engine());
+  SetChildContent(flutter_controller_->view()->GetNativeWindow());
+
+  flutter_controller_->engine()->SetNextFrameCallback([&]() {
+    this->Show();
+  });
+
+  // Flutter can complete the first frame before the "show window" callback is
+  // registered. The following call ensures a frame is pending to ensure the
+  // window is shown. It is a no-op if the first frame hasn't completed yet.
+  flutter_controller_->ForceRedraw();
+
+  return true;
+}
+
+void FlutterWindow::OnDestroy() {
+  if (flutter_controller_) {
+    flutter_controller_ = nullptr;
+  }
+
+  Win32Window::OnDestroy();
+}
+
+LRESULT
+FlutterWindow::MessageHandler(HWND hwnd, UINT const message,
+                              WPARAM const wparam,
+                              LPARAM const lparam) noexcept {
+  // Give Flutter, including plugins, an opportunity to handle window messages.
+  if (flutter_controller_) {
+    std::optional<LRESULT> result =
+        flutter_controller_->HandleTopLevelWindowProc(hwnd, message, wparam,
+                                                      lparam);
+    if (result) {
+      return *result;
+    }
+  }
+
+  switch (message) {
+    case WM_FONTCHANGE:
+      flutter_controller_->engine()->ReloadSystemFonts();
+      break;
+  }
+
+  return Win32Window::MessageHandler(hwnd, message, wparam, lparam);
+}

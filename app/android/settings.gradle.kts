@@ -1,1 +1,30 @@
-cGx1Z2luTWFuYWdlbWVudCB7DQogICAgdmFsIGZsdXR0ZXJTZGtQYXRoID0NCiAgICAgICAgcnVuIHsNCiAgICAgICAgICAgIHZhbCBwcm9wZXJ0aWVzID0gamF2YS51dGlsLlByb3BlcnRpZXMoKQ0KICAgICAgICAgICAgZmlsZSgibG9jYWwucHJvcGVydGllcyIpLmlucHV0U3RyZWFtKCkudXNlIHsgcHJvcGVydGllcy5sb2FkKGl0KSB9DQogICAgICAgICAgICB2YWwgZmx1dHRlclNka1BhdGggPSBwcm9wZXJ0aWVzLmdldFByb3BlcnR5KCJmbHV0dGVyLnNkayIpDQogICAgICAgICAgICByZXF1aXJlKGZsdXR0ZXJTZGtQYXRoICE9IG51bGwpIHsgImZsdXR0ZXIuc2RrIG5vdCBzZXQgaW4gbG9jYWwucHJvcGVydGllcyIgfQ0KICAgICAgICAgICAgZmx1dHRlclNka1BhdGgNCiAgICAgICAgfQ0KDQogICAgaW5jbHVkZUJ1aWxkKCIkZmx1dHRlclNka1BhdGgvcGFja2FnZXMvZmx1dHRlcl90b29scy9ncmFkbGUiKQ0KDQogICAgcmVwb3NpdG9yaWVzIHsNCiAgICAgICAgbWF2ZW4geyB1cmwgPSB1cmkoImh0dHBzOi8vbWF2ZW4uYWxpeXVuLmNvbS9yZXBvc2l0b3J5L2dyYWRsZS1wbHVnaW4iKSB9DQogICAgICAgIG1hdmVuIHsgdXJsID0gdXJpKCJodHRwczovL21hdmVuLmFsaXl1bi5jb20vcmVwb3NpdG9yeS9jZW50cmFsIikgfQ0KICAgICAgICBtYXZlbiB7IHVybCA9IHVyaSgiaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvZ29vZ2xlIikgfQ0KICAgICAgICBtYXZlbiB7IHVybCA9IHVyaSgiaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvcHVibGljIikgfQ0KICAgICAgICBnb29nbGUoKQ0KICAgICAgICBtYXZlbkNlbnRyYWwoKQ0KICAgICAgICBncmFkbGVQbHVnaW5Qb3J0YWwoKQ0KICAgIH0NCn0NCg0KcGx1Z2lucyB7DQogICAgaWQoImRldi5mbHV0dGVyLmZsdXR0ZXItcGx1Z2luLWxvYWRlciIpIHZlcnNpb24gIjEuMC4wIg0KICAgIGlkKCJjb20uYW5kcm9pZC5hcHBsaWNhdGlvbiIpIHZlcnNpb24gIjkuMy4xIiBhcHBseSBmYWxzZQ0KICAgIGlkKCJvcmcuamV0YnJhaW5zLmtvdGxpbi5hbmRyb2lkIikgdmVyc2lvbiAiMi40LjIwIiBhcHBseSBmYWxzZQ0KfQ0KDQppbmNsdWRlKCI6YXBwIikNCg==
+pluginManagement {
+    val flutterSdkPath =
+        run {
+            val properties = java.util.Properties()
+            file("local.properties").inputStream().use { properties.load(it) }
+            val flutterSdkPath = properties.getProperty("flutter.sdk")
+            require(flutterSdkPath != null) { "flutter.sdk not set in local.properties" }
+            flutterSdkPath
+        }
+
+    includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
+
+    repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/gradle-plugin") }
+        maven { url = uri("https://maven.aliyun.com/repository/central") }
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id("dev.flutter.flutter-plugin-loader") version "1.0.0"
+    id("com.android.application") version "9.3.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.4.20" apply false
+}
+
+include(":app")

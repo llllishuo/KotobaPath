@@ -1,1 +1,39 @@
-77u/ZnJvbSBQSUwgaW1wb3J0IEltYWdlLCBJbWFnZURyYXcsIEltYWdlRm9udApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKcm9vdD1QYXRoKHInRDpcU29mdFxLb3RvYmFQYXRoXGFwcCcpCnNpemU9MTAyNAppbWc9SW1hZ2UubmV3KCdSR0JBJywoc2l6ZSxzaXplKSwoMCwwLDAsMCkpCiMgZ3JhZGllbnQKZ3JhZD1JbWFnZS5uZXcoJ1JHQkEnLChzaXplLHNpemUpKQpwPWdyYWQubG9hZCgpCmZvciB5IGluIHJhbmdlKHNpemUpOgogICAgZm9yIHggaW4gcmFuZ2Uoc2l6ZSk6CiAgICAgICAgdD0oeCt5KS8oMipzaXplKQogICAgICAgIHI9aW50KDIyKyg0OS0yMikqdCk7IGc9aW50KDE0MCsoMTgzLTE0MCkqdCk7IGI9aW50KDEyOCsoMTY3LTEyOCkqdCkKICAgICAgICBwW3gseV09KHIsZyxiLDI1NSkKbWFzaz1JbWFnZS5uZXcoJ0wnLChzaXplLHNpemUpLDApCmQ9SW1hZ2VEcmF3LkRyYXcobWFzaykKZC5yb3VuZGVkX3JlY3RhbmdsZSgoMCwwLHNpemUtMSxzaXplLTEpLCByYWRpdXM9MjQwLCBmaWxsPTI1NSkKaW1nLnBhc3RlKGdyYWQsKDAsMCksbWFzaykKZD1JbWFnZURyYXcuRHJhdyhpbWcpCmZvbnQ9Tm9uZQpmb3IgZnAgaW4gW3InQzpcV2luZG93c1xGb250c1xtc3loYmQudHRjJyxyJ0M6XFdpbmRvd3NcRm9udHNcbXN5aC50dGMnLHInQzpcV2luZG93c1xGb250c1xzaW1oZWkudHRmJyxyJ0M6XFdpbmRvd3NcRm9udHNcWXVHb3RoQi50dGMnXToKICAgIHRyeToKICAgICAgICBmb250PUltYWdlRm9udC50cnVldHlwZShmcCwgNTkwKTsgYnJlYWsKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQoJ2ZvbnQgZmFpbCcsZnAsZSkKaWYgZm9udCBpcyBOb25lOgogICAgZm9udD1JbWFnZUZvbnQubG9hZF9kZWZhdWx0KCkKYmJveD1kLnRleHRiYm94KCgwLDApLCfoqIAnLGZvbnQ9Zm9udCkKdz1iYm94WzJdLWJib3hbMF07IGg9YmJveFszXS1iYm94WzFdCmQudGV4dCgoKHNpemUtdykvMi1iYm94WzBdLChzaXplLWgpLzItYmJveFsxXSksJ+iogCcsZm9udD1mb250LGZpbGw9KDI1NSwyNTUsMjU1LDI1NSkpCiMgc2hhZG93IGxpbmUgYWNjZW50CmltZy5zYXZlKHJvb3QvJ3dpbmRvd3MnLydydW5uZXInLydyZXNvdXJjZXMnLydhcHBfaWNvbi5pY28nLCBzaXplcz1bKDE2LDE2KSwoMjQsMjQpLCgzMiwzMiksKDQ4LDQ4KSwoNjQsNjQpLCgxMjgsMTI4KSwoMjU2LDI1NildKQojIHNhdmUgcHJldmlldwpwcmV2aWV3PXJvb3QvJ2Fzc2V0cycvJ2FwcF9pY29uXzEwMjQucG5nJwppbWcuc2F2ZShwcmV2aWV3KQojIGFuZHJvaWQgbWlwbWFwcwpzaXplcz17J21kcGknOjQ4LCdoZHBpJzo3MiwneGhkcGknOjk2LCd4eGhkcGknOjE0NCwneHh4aGRwaSc6MTkyfQpmb3IgbmFtZSxweCBpbiBzaXplcy5pdGVtcygpOgogICAgb3V0PXJvb3QvJ2FuZHJvaWQnLydhcHAnLydzcmMnLydtYWluJy8ncmVzJy9mJ21pcG1hcC17bmFtZX0nLydpY19sYXVuY2hlci5wbmcnCiAgICBpbWcucmVzaXplKChweCxweCksIEltYWdlLkxBTkNaT1MpLnNhdmUob3V0KQpwcmludCgnaWNvbnMgd3JpdHRlbicsIHByZXZpZXcpDQo=
+﻿from PIL import Image, ImageDraw, ImageFont
+from pathlib import Path
+root=Path(r'D:\Soft\KotobaPath\app')
+size=1024
+img=Image.new('RGBA',(size,size),(0,0,0,0))
+# gradient
+grad=Image.new('RGBA',(size,size))
+p=grad.load()
+for y in range(size):
+    for x in range(size):
+        t=(x+y)/(2*size)
+        r=int(22+(49-22)*t); g=int(140+(183-140)*t); b=int(128+(167-128)*t)
+        p[x,y]=(r,g,b,255)
+mask=Image.new('L',(size,size),0)
+d=ImageDraw.Draw(mask)
+d.rounded_rectangle((0,0,size-1,size-1), radius=240, fill=255)
+img.paste(grad,(0,0),mask)
+d=ImageDraw.Draw(img)
+font=None
+for fp in [r'C:\Windows\Fonts\msyhbd.ttc',r'C:\Windows\Fonts\msyh.ttc',r'C:\Windows\Fonts\simhei.ttf',r'C:\Windows\Fonts\YuGothB.ttc']:
+    try:
+        font=ImageFont.truetype(fp, 590); break
+    except Exception as e: print('font fail',fp,e)
+if font is None:
+    font=ImageFont.load_default()
+bbox=d.textbbox((0,0),'言',font=font)
+w=bbox[2]-bbox[0]; h=bbox[3]-bbox[1]
+d.text(((size-w)/2-bbox[0],(size-h)/2-bbox[1]),'言',font=font,fill=(255,255,255,255))
+# shadow line accent
+img.save(root/'windows'/'runner'/'resources'/'app_icon.ico', sizes=[(16,16),(24,24),(32,32),(48,48),(64,64),(128,128),(256,256)])
+# save preview
+preview=root/'assets'/'app_icon_1024.png'
+img.save(preview)
+# android mipmaps
+sizes={'mdpi':48,'hdpi':72,'xhdpi':96,'xxhdpi':144,'xxxhdpi':192}
+for name,px in sizes.items():
+    out=root/'android'/'app'/'src'/'main'/'res'/f'mipmap-{name}'/'ic_launcher.png'
+    img.resize((px,px), Image.LANCZOS).save(out)
+print('icons written', preview)

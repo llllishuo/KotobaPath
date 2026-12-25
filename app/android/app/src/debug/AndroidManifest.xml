@@ -1,1 +1,7 @@
-PG1hbmlmZXN0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+DQogICAgPCEtLSBUaGUgSU5URVJORVQgcGVybWlzc2lvbiBpcyByZXF1aXJlZCBmb3IgZGV2ZWxvcG1lbnQuIFNwZWNpZmljYWxseSwNCiAgICAgICAgIHRoZSBGbHV0dGVyIHRvb2wgbmVlZHMgaXQgdG8gY29tbXVuaWNhdGUgd2l0aCB0aGUgcnVubmluZyBhcHBsaWNhdGlvbg0KICAgICAgICAgdG8gYWxsb3cgc2V0dGluZyBicmVha3BvaW50cywgdG8gcHJvdmlkZSBob3QgcmVsb2FkLCBldGMuDQogICAgLS0+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5JTlRFUk5FVCIvPg0KPC9tYW5pZmVzdD4NCg==
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development. Specifically,
+         the Flutter tool needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>

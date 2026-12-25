@@ -1,1 +1,119 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiVmFsaWRhdGUgYW4gaW4tYXBwIHJldmlldyBleHBvcnQgYW5kIHdyaXRlIGEgcmV2aWV3IHN1bW1hcnkuCgpVc2FnZToKICAgIHB5dGhvbiB0b29scy9hcHBseV9yZXZpZXcucHkgcmV2aWV3L3Jldmlld19yZXN1bHQuanNvbgoKVGhpcyBzY3JpcHQgbmV2ZXIgbWFya3MgdW4tcmV2aWV3ZWQgaXRlbXMgYXMgYXBwcm92ZWQgYW5kIG5ldmVyIGVkaXRzIHRoZQpjdXJyaWN1bHVtIEpTT04uIEl0IHZhbGlkYXRlcyBkZWNpc2lvbnMgYWdhaW5zdCBrbm93biBzY2VuZS9kaWFsb2d1ZSBJRHMgYW5kCndyaXRlcyByZXZpZXcvcmV2aWV3X3N0YXR1cy5qc29uIHBsdXMgcmV2aWV3L+Wuoeagoee7k+aenOaRmOimgS5tZC4KIiIiCmltcG9ydCBqc29uCmltcG9ydCBzeXMKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpDT05URU5UID0gUk9PVCAvICJhcHAiIC8gImFzc2V0cyIgLyAiY29udGVudCIKUkVWSUVXID0gUk9PVCAvICJyZXZpZXciClZBTElEX1NUQVRVUyA9IHsicGVuZGluZyIsICJhcHByb3ZlZCIsICJuZWVkcy1jaGFuZ2UifQoKY3VycmljdWx1bSA9IGpzb24ubG9hZHMoKENPTlRFTlQgLyAiY3VycmljdWx1bS5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQpkaWFsb2d1ZXMgPSBqc29uLmxvYWRzKChDT05URU5UIC8gImRpYWxvZ3Vlcy5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQpzY2VuZV9pZHMgPSB7c1siaWQiXSBmb3IgcyBpbiBjdXJyaWN1bHVtWyJzY2VuZXMiXX0KZGlhbG9ndWVfaWRzID0ge2RbImlkIl0gZm9yIGQgaW4gZGlhbG9ndWVzWyJkaWFsb2d1ZXMiXX0KYWxsX2lkcyA9IHNjZW5lX2lkcyB8IGRpYWxvZ3VlX2lkcwoKaWYgbGVuKHN5cy5hcmd2KSA8IDI6CiAgICBwcmludCgiVXNhZ2U6IHB5dGhvbiB0b29scy9hcHBseV9yZXZpZXcucHkgPHJldmlld19yZXN1bHQuanNvbj4iKQogICAgc3lzLmV4aXQoMikKCnNvdXJjZSA9IFBhdGgoc3lzLmFyZ3ZbMV0pCmlmIG5vdCBzb3VyY2UuaXNfYWJzb2x1dGUoKToKICAgIHNvdXJjZSA9IFJPT1QgLyBzb3VyY2UKaWYgbm90IHNvdXJjZS5leGlzdHMoKToKICAgIHByaW50KGYiUmV2aWV3IGZpbGUgbm90IGZvdW5kOiB7c291cmNlfSIpCiAgICBzeXMuZXhpdCgxKQoKZGF0YSA9IGpzb24ubG9hZHMoc291cmNlLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgtc2lnIikpCmlmIGRhdGEuZ2V0KCJ2ZXJzaW9uIikgIT0gMSBvciBub3QgaXNpbnN0YW5jZShkYXRhLmdldCgiZGVjaXNpb25zIiksIGRpY3QpOgogICAgcHJpbnQoIkludmFsaWQgcmV2aWV3IGV4cG9ydDogZXhwZWN0ZWQgdmVyc2lvbj0xIGFuZCBkZWNpc2lvbnMgb2JqZWN0LiIpCiAgICBzeXMuZXhpdCgxKQoKZXJyb3JzID0gW10KZGVjaXNpb25zID0gZGF0YVsiZGVjaXNpb25zIl0KZm9yIGtleSwgdmFsdWUgaW4gZGVjaXNpb25zLml0ZW1zKCk6CiAgICBpZiBrZXkgbm90IGluIGFsbF9pZHM6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIlVua25vd24gaXRlbSBpZDoge2tleX0iKQogICAgICAgIGNvbnRpbnVlCiAgICBpZiBub3QgaXNpbnN0YW5jZSh2YWx1ZSwgZGljdCk6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIkRlY2lzaW9uIGZvciB7a2V5fSBpcyBub3QgYW4gb2JqZWN0LiIpCiAgICAgICAgY29udGludWUKICAgIGlmIHZhbHVlLmdldCgic3RhdHVzIikgbm90IGluIFZBTElEX1NUQVRVUzoKICAgICAgICBlcnJvcnMuYXBwZW5kKGYiSW52YWxpZCBzdGF0dXMgZm9yIHtrZXl9OiB7dmFsdWUuZ2V0KCdzdGF0dXMnKSFyfSIpCiAgICBpZiBub3QgaXNpbnN0YW5jZSh2YWx1ZS5nZXQoImNvbW1lbnQiLCAiIiksIHN0cik6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIkNvbW1lbnQgZm9yIHtrZXl9IGlzIG5vdCBhIHN0cmluZy4iKQppZiBlcnJvcnM6CiAgICBwcmludCgiUmV2aWV3IGV4cG9ydCByZWplY3RlZDoiKQogICAgZm9yIGUgaW4gZXJyb3JzOgogICAgICAgIHByaW50KCIgLSIsIGUpCiAgICBzeXMuZXhpdCgxKQoKIyBFdmVyeSBrbm93biBpdGVtIHdpdGhvdXQgYW4gZXhwbGljaXQgZGVjaXNpb24gcmVtYWlucyBwZW5kaW5nLgpub3JtYWxpemVkID0ge30KZm9yIGtleSBpbiBzb3J0ZWQoYWxsX2lkcyk6CiAgICBkID0gZGVjaXNpb25zLmdldChrZXksIHt9KQogICAgbm9ybWFsaXplZFtrZXldID0gewogICAgICAgICJzdGF0dXMiOiBkLmdldCgic3RhdHVzIiwgInBlbmRpbmciKSwKICAgICAgICAiY29tbWVudCI6IChkLmdldCgiY29tbWVudCIpIG9yICIiKS5zdHJpcCgpLAogICAgICAgICJ1cGRhdGVkQXQiOiBkLmdldCgidXBkYXRlZEF0IiwgIiIpLAogICAgfQoKc2NlbmVfY291bnRzID0gQ291bnRlcihub3JtYWxpemVkW2tdWyJzdGF0dXMiXSBmb3IgayBpbiBzY2VuZV9pZHMpCmRpYWxvZ3VlX2NvdW50cyA9IENvdW50ZXIobm9ybWFsaXplZFtrXVsic3RhdHVzIl0gZm9yIGsgaW4gZGlhbG9ndWVfaWRzKQpyZXZpZXdlciA9IGRhdGEuZ2V0KCJyZXZpZXdlciIsICIiKQpleHBvcnRlZF9hdCA9IGRhdGEuZ2V0KCJleHBvcnRlZEF0IiwgIiIpCgpvdXQgPSB7CiAgICAidmVyc2lvbiI6IDEsCiAgICAiY29udGVudFZlcnNpb24iOiBkYXRhLmdldCgiY29udGVudFZlcnNpb24iLCBjdXJyaWN1bHVtLmdldCgibWV0YSIsIHt9KS5nZXQoInZlcnNpb24iLCAiIikpLAogICAgInJldmlld2VyIjogcmV2aWV3ZXIsCiAgICAiZXhwb3J0ZWRBdCI6IGV4cG9ydGVkX2F0LAogICAgInZhbGlkYXRlZEF0IjogIiIsCiAgICAiY291bnRzIjogewogICAgICAgICJzY2VuZXMiOiBkaWN0KHNjZW5lX2NvdW50cyksCiAgICAgICAgImRpYWxvZ3VlcyI6IGRpY3QoZGlhbG9ndWVfY291bnRzKSwKICAgIH0sCiAgICAiZGVjaXNpb25zIjogbm9ybWFsaXplZCwKfQpSRVZJRVcubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKKFJFVklFVyAvICJyZXZpZXdfc3RhdHVzLmpzb24iKS53cml0ZV90ZXh0KGpzb24uZHVtcHMob3V0LCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSwgZW5jb2Rpbmc9InV0Zi04IikKCm5lZWRzID0gWyhrLCB2WyJjb21tZW50Il0pIGZvciBrLCB2IGluIG5vcm1hbGl6ZWQuaXRlbXMoKSBpZiB2WyJzdGF0dXMiXSA9PSAibmVlZHMtY2hhbmdlIl0KbGluZXMgPSBbCiAgICAiIyDoqIDot68gS290b2JhUGF0aCDlrqHmoKHnu5PmnpzmkZjopoEiLAogICAgIiIsCiAgICBmIi0g5a6h5qCh5Lq677yae3Jldmlld2VyIG9yICfvvIjmnKrloavlhpnvvIknfSIsCiAgICBmIi0g5a+85Ye65pe26Ze077yae2V4cG9ydGVkX2F0IG9yICfvvIjmnKrnn6XvvIknfSIsCiAgICBmIi0g5YaF5a6554mI5pys77yae291dFsnY29udGVudFZlcnNpb24nXX0iLAogICAgIiIsCiAgICAiIyMg57uf6K6hIiwKICAgICIiLAogICAgZiItIOWcuuaZr++8muW+heWuoSB7c2NlbmVfY291bnRzLmdldCgncGVuZGluZycsIDApfSAvIOmAmui/hyB7c2NlbmVfY291bnRzLmdldCgnYXBwcm92ZWQnLCAwKX0gLyDpnIDkv67mlLkge3NjZW5lX2NvdW50cy5nZXQoJ25lZWRzLWNoYW5nZScsIDApfSIsCiAgICBmIi0g5a+56K+d77ya5b6F5a6hIHtkaWFsb2d1ZV9jb3VudHMuZ2V0KCdwZW5kaW5nJywgMCl9IC8g6YCa6L+HIHtkaWFsb2d1ZV9jb3VudHMuZ2V0KCdhcHByb3ZlZCcsIDApfSAvIOmcgOS/ruaUuSB7ZGlhbG9ndWVfY291bnRzLmdldCgnbmVlZHMtY2hhbmdlJywgMCl9IiwKICAgICIiLAogICAgIj4g5Y+q5pyJ5piO56Gu5qCH6K6w5Li6IGFwcHJvdmVkIOeahOadoeebruaJjeihqOekuuWuoeagoeS6uuiupOS4uumAmui/h++8m+acquWHuueOsOWcqOWvvOWHuuaWh+S7tuS4reeahOadoeebruS7jeS4uiBwZW5kaW5n44CC5pys5pGY6KaB5LiN5Lya6Ieq5Yqo5L+u5pS56K++56iL5YaF5a6544CCIiwKICAgICIiLApdCmlmIG5lZWRzOgogICAgbGluZXMgKz0gWyIjIyDpnIDkv67mlLnmuIXljZUiLCAiIl0KICAgIGZvciBrZXksIGNvbW1lbnQgaW4gbmVlZHM6CiAgICAgICAgbGluZXMuYXBwZW5kKGYiLSBge2tleX1g77yae2NvbW1lbnQgb3IgJ++8iOacquWhq+WGmeaEj+inge+8iSd9IikKZWxzZToKICAgIGxpbmVzICs9IFsiIyMg6ZyA5L+u5pS55riF5Y2VIiwgIiIsICLvvIjml6DvvIkiXQooUkVWSUVXIC8gIuWuoeagoee7k+aenOaRmOimgS5tZCIpLndyaXRlX3RleHQoIlxuIi5qb2luKGxpbmVzKSArICJcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCgpwcmludCgiV3JvdGUiLCBSRVZJRVcgLyAicmV2aWV3X3N0YXR1cy5qc29uIikKcHJpbnQoIldyb3RlIiwgUkVWSUVXIC8gIuWuoeagoee7k+aenOaRmOimgS5tZCIpCnByaW50KCJTY2VuZSBzdGF0dXM6IiwgZGljdChzY2VuZV9jb3VudHMpKQpwcmludCgiRGlhbG9ndWUgc3RhdHVzOiIsIGRpY3QoZGlhbG9ndWVfY291bnRzKSkK
+# -*- coding: utf-8 -*-
+"""Validate an in-app review export and write a review summary.
+
+Usage:
+    python tools/apply_review.py review/review_result.json
+
+This script never marks un-reviewed items as approved and never edits the
+curriculum JSON. It validates decisions against known scene/dialogue IDs and
+writes review/review_status.json plus review/审校结果摘要.md.
+"""
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT = ROOT / "app" / "assets" / "content"
+REVIEW = ROOT / "review"
+VALID_STATUS = {"pending", "approved", "needs-change"}
+
+curriculum = json.loads((CONTENT / "curriculum.json").read_text(encoding="utf-8"))
+dialogues = json.loads((CONTENT / "dialogues.json").read_text(encoding="utf-8"))
+scene_ids = {s["id"] for s in curriculum["scenes"]}
+dialogue_ids = {d["id"] for d in dialogues["dialogues"]}
+all_ids = scene_ids | dialogue_ids
+
+if len(sys.argv) < 2:
+    print("Usage: python tools/apply_review.py <review_result.json>")
+    sys.exit(2)
+
+source = Path(sys.argv[1])
+if not source.is_absolute():
+    source = ROOT / source
+if not source.exists():
+    print(f"Review file not found: {source}")
+    sys.exit(1)
+
+data = json.loads(source.read_text(encoding="utf-8-sig"))
+if data.get("version") != 1 or not isinstance(data.get("decisions"), dict):
+    print("Invalid review export: expected version=1 and decisions object.")
+    sys.exit(1)
+
+errors = []
+decisions = data["decisions"]
+for key, value in decisions.items():
+    if key not in all_ids:
+        errors.append(f"Unknown item id: {key}")
+        continue
+    if not isinstance(value, dict):
+        errors.append(f"Decision for {key} is not an object.")
+        continue
+    if value.get("status") not in VALID_STATUS:
+        errors.append(f"Invalid status for {key}: {value.get('status')!r}")
+    if not isinstance(value.get("comment", ""), str):
+        errors.append(f"Comment for {key} is not a string.")
+if errors:
+    print("Review export rejected:")
+    for e in errors:
+        print(" -", e)
+    sys.exit(1)
+
+# Every known item without an explicit decision remains pending.
+normalized = {}
+for key in sorted(all_ids):
+    d = decisions.get(key, {})
+    normalized[key] = {
+        "status": d.get("status", "pending"),
+        "comment": (d.get("comment") or "").strip(),
+        "updatedAt": d.get("updatedAt", ""),
+    }
+
+scene_counts = Counter(normalized[k]["status"] for k in scene_ids)
+dialogue_counts = Counter(normalized[k]["status"] for k in dialogue_ids)
+reviewer = data.get("reviewer", "")
+exported_at = data.get("exportedAt", "")
+
+out = {
+    "version": 1,
+    "contentVersion": data.get("contentVersion", curriculum.get("meta", {}).get("version", "")),
+    "reviewer": reviewer,
+    "exportedAt": exported_at,
+    "validatedAt": "",
+    "counts": {
+        "scenes": dict(scene_counts),
+        "dialogues": dict(dialogue_counts),
+    },
+    "decisions": normalized,
+}
+REVIEW.mkdir(exist_ok=True)
+(REVIEW / "review_status.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+
+needs = [(k, v["comment"]) for k, v in normalized.items() if v["status"] == "needs-change"]
+lines = [
+    "# 言路 KotobaPath 审校结果摘要",
+    "",
+    f"- 审校人：{reviewer or '（未填写）'}",
+    f"- 导出时间：{exported_at or '（未知）'}",
+    f"- 内容版本：{out['contentVersion']}",
+    "",
+    "## 统计",
+    "",
+    f"- 场景：待审 {scene_counts.get('pending', 0)} / 通过 {scene_counts.get('approved', 0)} / 需修改 {scene_counts.get('needs-change', 0)}",
+    f"- 对话：待审 {dialogue_counts.get('pending', 0)} / 通过 {dialogue_counts.get('approved', 0)} / 需修改 {dialogue_counts.get('needs-change', 0)}",
+    "",
+    "> 只有明确标记为 approved 的条目才表示审校人认为通过；未出现在导出文件中的条目仍为 pending。本摘要不会自动修改课程内容。",
+    "",
+]
+if needs:
+    lines += ["## 需修改清单", ""]
+    for key, comment in needs:
+        lines.append(f"- `{key}`：{comment or '（未填写意见）'}")
+else:
+    lines += ["## 需修改清单", "", "（无）"]
+(REVIEW / "审校结果摘要.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+print("Wrote", REVIEW / "review_status.json")
+print("Wrote", REVIEW / "审校结果摘要.md")
+print("Scene status:", dict(scene_counts))
+print("Dialogue status:", dict(dialogue_counts))

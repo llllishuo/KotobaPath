@@ -1,1 +1,45 @@
-Ly8g57O757uf6K+t6Z+z5pyX6K+777yIQW5kcm9pZCBUVFMgLyBXaW5kb3dzIFNBUEnvvInvvIzml6Dlj6/nlKjor63pn7Pml7blronpnZnlpLHotKUNCmltcG9ydCAncGFja2FnZTpmbHV0dGVyX3R0cy9mbHV0dGVyX3R0cy5kYXJ0JzsNCg0KY2xhc3MgU3BlZWNoU2VydmljZSB7DQogIFNwZWVjaFNlcnZpY2UuXygpOw0KICBzdGF0aWMgZmluYWwgU3BlZWNoU2VydmljZSBpbnN0YW5jZSA9IFNwZWVjaFNlcnZpY2UuXygpOw0KICBGbHV0dGVyVHRzPyBfdHRzOw0KICBib29sIF9pbml0aWFsaXplZCA9IGZhbHNlOw0KICBib29sIGF2YWlsYWJsZSA9IHRydWU7DQoNCiAgRnV0dXJlPHZvaWQ+IF9lbnN1cmUoKSBhc3luYyB7DQogICAgaWYgKF9pbml0aWFsaXplZCkgcmV0dXJuOw0KICAgIF9pbml0aWFsaXplZCA9IHRydWU7DQogICAgdHJ5IHsNCiAgICAgIGZpbmFsIHR0cyA9IEZsdXR0ZXJUdHMoKTsNCiAgICAgIGF3YWl0IHR0cy5zZXRMYW5ndWFnZSgnamEtSlAnKTsNCiAgICAgIGF3YWl0IHR0cy5zZXRTcGVlY2hSYXRlKDAuNDUpOw0KICAgICAgYXdhaXQgdHRzLnNldFBpdGNoKDEuMCk7DQogICAgICBhd2FpdCB0dHMuc2V0Vm9sdW1lKDEuMCk7DQogICAgICBfdHRzID0gdHRzOw0KICAgIH0gY2F0Y2ggKF8pIHsNCiAgICAgIGF2YWlsYWJsZSA9IGZhbHNlOw0KICAgIH0NCiAgfQ0KDQogIEZ1dHVyZTxib29sPiBzcGVhayhTdHJpbmcgdGV4dCwge2RvdWJsZSByYXRlID0gMC40NX0pIGFzeW5jIHsNCiAgICBhd2FpdCBfZW5zdXJlKCk7DQogICAgaWYgKCFhdmFpbGFibGUgfHwgX3R0cyA9PSBudWxsKSByZXR1cm4gZmFsc2U7DQogICAgdHJ5IHsNCiAgICAgIGF3YWl0IF90dHMhLnN0b3AoKTsNCiAgICAgIGF3YWl0IF90dHMhLnNldFNwZWVjaFJhdGUocmF0ZSk7DQogICAgICBhd2FpdCBfdHRzIS5zcGVhayh0ZXh0KTsNCiAgICAgIHJldHVybiB0cnVlOw0KICAgIH0gY2F0Y2ggKF8pIHsNCiAgICAgIGF2YWlsYWJsZSA9IGZhbHNlOw0KICAgICAgcmV0dXJuIGZhbHNlOw0KICAgIH0NCiAgfQ0KDQogIEZ1dHVyZTx2b2lkPiBzdG9wKCkgYXN5bmMgew0KICAgIHRyeSB7DQogICAgICBhd2FpdCBfdHRzPy5zdG9wKCk7DQogICAgfSBjYXRjaCAoXykge30NCiAgfQ0KfQ0K
+// 系统语音朗读（Android TTS / Windows SAPI），无可用语音时安静失败
+import 'package:flutter_tts/flutter_tts.dart';
+
+class SpeechService {
+  SpeechService._();
+  static final SpeechService instance = SpeechService._();
+  FlutterTts? _tts;
+  bool _initialized = false;
+  bool available = true;
+
+  Future<void> _ensure() async {
+    if (_initialized) return;
+    _initialized = true;
+    try {
+      final tts = FlutterTts();
+      await tts.setLanguage('ja-JP');
+      await tts.setSpeechRate(0.45);
+      await tts.setPitch(1.0);
+      await tts.setVolume(1.0);
+      _tts = tts;
+    } catch (_) {
+      available = false;
+    }
+  }
+
+  Future<bool> speak(String text, {double rate = 0.45}) async {
+    await _ensure();
+    if (!available || _tts == null) return false;
+    try {
+      await _tts!.stop();
+      await _tts!.setSpeechRate(rate);
+      await _tts!.speak(text);
+      return true;
+    } catch (_) {
+      available = false;
+      return false;
+    }
+  }
+
+  Future<void> stop() async {
+    try {
+      await _tts?.stop();
+    } catch (_) {}
+  }
+}

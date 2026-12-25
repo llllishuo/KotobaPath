@@ -1,1 +1,84 @@
-Ly8g6KiA6LevIEtvdG9iYVBhdGgg5bqU55So5YWl5Y+jDQppbXBvcnQgJ2RhcnQ6aW8nOw0KDQppbXBvcnQgJ3BhY2thZ2U6bWF0ZXJpYWxfdWkvbWF0ZXJpYWxfdWkuZGFydCc7DQoNCmltcG9ydCAnYXBwX3N0YXRlLmRhcnQnOw0KaW1wb3J0ICdjb21tb24uZGFydCc7DQppbXBvcnQgJ21vZGVscy5kYXJ0JzsNCmltcG9ydCAnc2NyZWVucy9vbmJvYXJkaW5nLmRhcnQnOw0KaW1wb3J0ICdzY3JlZW5zL3NoZWxsLmRhcnQnOw0KDQpGdXR1cmU8dm9pZD4gbWFpbigpIGFzeW5jIHsNCiAgV2lkZ2V0c0ZsdXR0ZXJCaW5kaW5nLmVuc3VyZUluaXRpYWxpemVkKCk7DQogIGZpbmFsIHJlcG8gPSBhd2FpdCBDb250ZW50UmVwb3NpdG9yeS5sb2FkKCk7DQogIGZpbmFsIHN0YXRlID0gYXdhaXQgQXBwU3RhdGUubG9hZChyZXBvKTsNCiAgcnVuQXBwKEtvdG9iYUFwcChyZXBvOiByZXBvLCBzdGF0ZTogc3RhdGUpKTsNCn0NCg0KVGhlbWVEYXRhIF9idWlsZFRoZW1lKGJvb2wgZGFyaykgew0KICBmaW5hbCBicmlnaHRuZXNzID0gZGFyayA/IEJyaWdodG5lc3MuZGFyayA6IEJyaWdodG5lc3MubGlnaHQ7DQogIGZpbmFsIHNjaGVtZSA9IENvbG9yU2NoZW1lLmZyb21TZWVkKA0KICAgIHNlZWRDb2xvcjoga1RlYWwsDQogICAgYnJpZ2h0bmVzczogYnJpZ2h0bmVzcywNCiAgKTsNCiAgcmV0dXJuIFRoZW1lRGF0YSgNCiAgICB1c2VNYXRlcmlhbDM6IHRydWUsDQogICAgY29sb3JTY2hlbWU6IHNjaGVtZSwNCiAgICBicmlnaHRuZXNzOiBicmlnaHRuZXNzLA0KICAgIHNjYWZmb2xkQmFja2dyb3VuZENvbG9yOiBkYXJrID8gY29uc3QgQ29sb3IoMHhGRjExMUExQSkgOiBrUGFwZXIsDQogICAgZm9udEZhbWlseTogUGxhdGZvcm0uaXNXaW5kb3dzID8gJ1l1IEdvdGhpYyBVSScgOiBudWxsLA0KICAgIGFwcEJhclRoZW1lOiBBcHBCYXJUaGVtZSgNCiAgICAgIGJhY2tncm91bmRDb2xvcjogQ29sb3JzLnRyYW5zcGFyZW50LA0KICAgICAgZWxldmF0aW9uOiAwLA0KICAgICAgc2Nyb2xsZWRVbmRlckVsZXZhdGlvbjogMCwNCiAgICAgIGNlbnRlclRpdGxlOiBmYWxzZSwNCiAgICAgIHRpdGxlVGV4dFN0eWxlOiBUZXh0U3R5bGUoDQogICAgICAgIGNvbG9yOiBzY2hlbWUub25TdXJmYWNlLA0KICAgICAgICBmb250U2l6ZTogMjAsDQogICAgICAgIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQudzgwMCwNCiAgICAgICksDQogICAgKSwNCiAgICBpbnB1dERlY29yYXRpb25UaGVtZTogSW5wdXREZWNvcmF0aW9uVGhlbWUoDQogICAgICBmaWxsZWQ6IHRydWUsDQogICAgICBmaWxsQ29sb3I6IGRhcmsgPyBjb25zdCBDb2xvcigweEZGMUQyQTJBKSA6IENvbG9ycy53aGl0ZSwNCiAgICAgIGJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKA0KICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcigxNCksDQogICAgICAgIGJvcmRlclNpZGU6IEJvcmRlclNpZGUoY29sb3I6IHNjaGVtZS5vdXRsaW5lVmFyaWFudCksDQogICAgICApLA0KICAgICAgZW5hYmxlZEJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKA0KICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcigxNCksDQogICAgICAgIGJvcmRlclNpZGU6IEJvcmRlclNpZGUoY29sb3I6IHNjaGVtZS5vdXRsaW5lVmFyaWFudCksDQogICAgICApLA0KICAgICAgZm9jdXNlZEJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKA0KICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcigxNCksDQogICAgICAgIGJvcmRlclNpZGU6IEJvcmRlclNpZGUoY29sb3I6IHNjaGVtZS5wcmltYXJ5LCB3aWR0aDogMS42KSwNCiAgICAgICksDQogICAgKSwNCiAgKTsNCn0NCg0KY2xhc3MgS290b2JhQXBwIGV4dGVuZHMgU3RhdGVsZXNzV2lkZ2V0IHsNCiAgZmluYWwgQ29udGVudFJlcG9zaXRvcnkgcmVwbzsNCiAgZmluYWwgQXBwU3RhdGUgc3RhdGU7DQogIGNvbnN0IEtvdG9iYUFwcCh7c3VwZXIua2V5LCByZXF1aXJlZCB0aGlzLnJlcG8sIHJlcXVpcmVkIHRoaXMuc3RhdGV9KTsNCg0KICBAb3ZlcnJpZGUNCiAgV2lkZ2V0IGJ1aWxkKEJ1aWxkQ29udGV4dCBjb250ZXh0KSB7DQogICAgcmV0dXJuIEFuaW1hdGVkQnVpbGRlcigNCiAgICAgIGFuaW1hdGlvbjogc3RhdGUsDQogICAgICBidWlsZGVyOiAoY29udGV4dCwgXykgew0KICAgICAgICByZXR1cm4gTWF0ZXJpYWxBcHAoDQogICAgICAgICAgZGVidWdTaG93Q2hlY2tlZE1vZGVCYW5uZXI6IGZhbHNlLA0KICAgICAgICAgIHRpdGxlOiAn6KiA6LevIEtvdG9iYVBhdGgnLA0KICAgICAgICAgIHRoZW1lTW9kZTogc3RhdGUuc2V0dGluZ3MuZGFya01vZGUgPyBUaGVtZU1vZGUuZGFyayA6IFRoZW1lTW9kZS5saWdodCwNCiAgICAgICAgICB0aGVtZTogX2J1aWxkVGhlbWUoZmFsc2UpLA0KICAgICAgICAgIGRhcmtUaGVtZTogX2J1aWxkVGhlbWUodHJ1ZSksDQogICAgICAgICAgaG9tZTogc3RhdGUuc2V0dGluZ3Mub25ib2FyZGluZ0RvbmUNCiAgICAgICAgICAgICAgPyBNYWluU2hlbGwocmVwbzogcmVwbywgc3RhdGU6IHN0YXRlKQ0KICAgICAgICAgICAgICA6IE9uYm9hcmRpbmdQYWdlKHJlcG86IHJlcG8sIHN0YXRlOiBzdGF0ZSksDQogICAgICAgICk7DQogICAgICB9LA0KICAgICk7DQogIH0NCn0NCg==
+// 言路 KotobaPath 应用入口
+import 'dart:io';
+
+import 'package:material_ui/material_ui.dart';
+
+import 'app_state.dart';
+import 'common.dart';
+import 'models.dart';
+import 'screens/onboarding.dart';
+import 'screens/shell.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final repo = await ContentRepository.load();
+  final state = await AppState.load(repo);
+  runApp(KotobaApp(repo: repo, state: state));
+}
+
+ThemeData _buildTheme(bool dark) {
+  final brightness = dark ? Brightness.dark : Brightness.light;
+  final scheme = ColorScheme.fromSeed(
+    seedColor: kTeal,
+    brightness: brightness,
+  );
+  return ThemeData(
+    useMaterial3: true,
+    colorScheme: scheme,
+    brightness: brightness,
+    scaffoldBackgroundColor: dark ? const Color(0xFF111A1A) : kPaper,
+    fontFamily: Platform.isWindows ? 'Yu Gothic UI' : null,
+    appBarTheme: AppBarTheme(
+      backgroundColor: Colors.transparent,
+      elevation: 0,
+      scrolledUnderElevation: 0,
+      centerTitle: false,
+      titleTextStyle: TextStyle(
+        color: scheme.onSurface,
+        fontSize: 20,
+        fontWeight: FontWeight.w800,
+      ),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: dark ? const Color(0xFF1D2A2A) : Colors.white,
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: scheme.outlineVariant),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: scheme.outlineVariant),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: scheme.primary, width: 1.6),
+      ),
+    ),
+  );
+}
+
+class KotobaApp extends StatelessWidget {
+  final ContentRepository repo;
+  final AppState state;
+  const KotobaApp({super.key, required this.repo, required this.state});
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: state,
+      builder: (context, _) {
+        return MaterialApp(
+          debugShowCheckedModeBanner: false,
+          title: '言路 KotobaPath',
+          themeMode: state.settings.darkMode ? ThemeMode.dark : ThemeMode.light,
+          theme: _buildTheme(false),
+          darkTheme: _buildTheme(true),
+          home: state.settings.onboardingDone
+              ? MainShell(repo: repo, state: state)
+              : OnboardingPage(repo: repo, state: state),
+        );
+      },
+    );
+  }
+}

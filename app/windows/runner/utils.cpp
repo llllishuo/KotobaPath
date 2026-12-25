@@ -1,1 +1,69 @@
-I2luY2x1ZGUgInV0aWxzLmgiDQoNCiNpbmNsdWRlIDxmbHV0dGVyX3dpbmRvd3MuaD4NCiNpbmNsdWRlIDxpby5oPg0KI2luY2x1ZGUgPHN0ZGlvLmg+DQojaW5jbHVkZSA8d2luZG93cy5oPg0KDQojaW5jbHVkZSA8aW9zdHJlYW0+DQoNCnZvaWQgQ3JlYXRlQW5kQXR0YWNoQ29uc29sZSgpIHsNCiAgaWYgKDo6QWxsb2NDb25zb2xlKCkpIHsNCiAgICBGSUxFICp1bnVzZWQ7DQogICAgaWYgKGZyZW9wZW5fcygmdW51c2VkLCAiQ09OT1VUJCIsICJ3Iiwgc3Rkb3V0KSkgew0KICAgICAgX2R1cDIoX2ZpbGVubyhzdGRvdXQpLCAxKTsNCiAgICB9DQogICAgaWYgKGZyZW9wZW5fcygmdW51c2VkLCAiQ09OT1VUJCIsICJ3Iiwgc3RkZXJyKSkgew0KICAgICAgX2R1cDIoX2ZpbGVubyhzdGRvdXQpLCAyKTsNCiAgICB9DQogICAgc3RkOjppb3M6OnN5bmNfd2l0aF9zdGRpbygpOw0KICAgIEZsdXR0ZXJEZXNrdG9wUmVzeW5jT3V0cHV0U3RyZWFtcygpOw0KICB9DQp9DQoNCnN0ZDo6dmVjdG9yPHN0ZDo6c3RyaW5nPiBHZXRDb21tYW5kTGluZUFyZ3VtZW50cygpIHsNCiAgLy8gQ29udmVydCB0aGUgVVRGLTE2IGNvbW1hbmQgbGluZSBhcmd1bWVudHMgdG8gVVRGLTggZm9yIHRoZSBFbmdpbmUgdG8gdXNlLg0KICBpbnQgYXJnYzsNCiAgd2NoYXJfdCoqIGFyZ3YgPSA6OkNvbW1hbmRMaW5lVG9Bcmd2Vyg6OkdldENvbW1hbmRMaW5lVygpLCAmYXJnYyk7DQogIGlmIChhcmd2ID09IG51bGxwdHIpIHsNCiAgICByZXR1cm4gc3RkOjp2ZWN0b3I8c3RkOjpzdHJpbmc+KCk7DQogIH0NCg0KICBzdGQ6OnZlY3RvcjxzdGQ6OnN0cmluZz4gY29tbWFuZF9saW5lX2FyZ3VtZW50czsNCg0KICAvLyBTa2lwIHRoZSBmaXJzdCBhcmd1bWVudCBhcyBpdCdzIHRoZSBiaW5hcnkgbmFtZS4NCiAgZm9yIChpbnQgaSA9IDE7IGkgPCBhcmdjOyBpKyspIHsNCiAgICBjb21tYW5kX2xpbmVfYXJndW1lbnRzLnB1c2hfYmFjayhVdGY4RnJvbVV0ZjE2KGFyZ3ZbaV0pKTsNCiAgfQ0KDQogIDo6TG9jYWxGcmVlKGFyZ3YpOw0KDQogIHJldHVybiBjb21tYW5kX2xpbmVfYXJndW1lbnRzOw0KfQ0KDQpzdGQ6OnN0cmluZyBVdGY4RnJvbVV0ZjE2KGNvbnN0IHdjaGFyX3QqIHV0ZjE2X3N0cmluZykgew0KICBpZiAodXRmMTZfc3RyaW5nID09IG51bGxwdHIpIHsNCiAgICByZXR1cm4gc3RkOjpzdHJpbmcoKTsNCiAgfQ0KICAvLyBGaXJzdCwgZmluZCB0aGUgbGVuZ3RoIG9mIHRoZSBzdHJpbmcgd2l0aCBhIHNhZmUgdXBwZXIgYm91bmQgKENXRS0xMjYpLg0KICAvLyBVTklDT0RFX1NUUklOR19NQVhfQ0hBUlMgKDMyNzY3KSBpcyB0aGUgbWF4aW11bSBsZW5ndGggb2YgYSBVTklDT0RFX1NUUklORy4NCiAgaW50IGlucHV0X2xlbmd0aCA9IHN0YXRpY19jYXN0PGludD4od2Nzbmxlbih1dGYxNl9zdHJpbmcsIFVOSUNPREVfU1RSSU5HX01BWF9DSEFSUykpOw0KICAvLyBOb3cgdXNlIHRoYXQgYm91bmRlZCBsZW5ndGggdG8gZGV0ZXJtaW5lIHRoZSByZXF1aXJlZCBidWZmZXIgc2l6ZS4NCiAgLy8gV2hlbiBhbiBleHBsaWNpdCBsZW5ndGggaXMgcGFzc2VkLCBXaWRlQ2hhclRvTXVsdGlCeXRlIGRvZXMgbm90IGluY2x1ZGUNCiAgLy8gdGhlIG51bGwgdGVybWluYXRvciBpbiBpdHMgcmV0dXJuZWQgc2l6ZS4NCiAgaW50IHRhcmdldF9sZW5ndGggPSA6OldpZGVDaGFyVG9NdWx0aUJ5dGUoDQogICAgICBDUF9VVEY4LCBXQ19FUlJfSU5WQUxJRF9DSEFSUywgdXRmMTZfc3RyaW5nLA0KICAgICAgaW5wdXRfbGVuZ3RoLCBudWxscHRyLCAwLCBudWxscHRyLCBudWxscHRyKTsNCiAgc3RkOjpzdHJpbmcgdXRmOF9zdHJpbmc7DQogIGlmICh0YXJnZXRfbGVuZ3RoID09IDAgfHwgc3RhdGljX2Nhc3Q8c2l6ZV90Pih0YXJnZXRfbGVuZ3RoKSA+IHV0Zjhfc3RyaW5nLm1heF9zaXplKCkpIHsNCiAgICByZXR1cm4gdXRmOF9zdHJpbmc7DQogIH0NCiAgdXRmOF9zdHJpbmcucmVzaXplKHRhcmdldF9sZW5ndGgpOw0KICBpbnQgY29udmVydGVkX2xlbmd0aCA9IDo6V2lkZUNoYXJUb011bHRpQnl0ZSgNCiAgICAgIENQX1VURjgsIFdDX0VSUl9JTlZBTElEX0NIQVJTLCB1dGYxNl9zdHJpbmcsDQogICAgICBpbnB1dF9sZW5ndGgsIHV0Zjhfc3RyaW5nLmRhdGEoKSwgdGFyZ2V0X2xlbmd0aCwgbnVsbHB0ciwgbnVsbHB0cik7DQogIGlmIChjb252ZXJ0ZWRfbGVuZ3RoID09IDApIHsNCiAgICByZXR1cm4gc3RkOjpzdHJpbmcoKTsNCiAgfQ0KICByZXR1cm4gdXRmOF9zdHJpbmc7DQp9DQo=
+#include "utils.h"
+
+#include <flutter_windows.h>
+#include <io.h>
+#include <stdio.h>
+#include <windows.h>
+
+#include <iostream>
+
+void CreateAndAttachConsole() {
+  if (::AllocConsole()) {
+    FILE *unused;
+    if (freopen_s(&unused, "CONOUT$", "w", stdout)) {
+      _dup2(_fileno(stdout), 1);
+    }
+    if (freopen_s(&unused, "CONOUT$", "w", stderr)) {
+      _dup2(_fileno(stdout), 2);
+    }
+    std::ios::sync_with_stdio();
+    FlutterDesktopResyncOutputStreams();
+  }
+}
+
+std::vector<std::string> GetCommandLineArguments() {
+  // Convert the UTF-16 command line arguments to UTF-8 for the Engine to use.
+  int argc;
+  wchar_t** argv = ::CommandLineToArgvW(::GetCommandLineW(), &argc);
+  if (argv == nullptr) {
+    return std::vector<std::string>();
+  }
+
+  std::vector<std::string> command_line_arguments;
+
+  // Skip the first argument as it's the binary name.
+  for (int i = 1; i < argc; i++) {
+    command_line_arguments.push_back(Utf8FromUtf16(argv[i]));
+  }
+
+  ::LocalFree(argv);
+
+  return command_line_arguments;
+}
+
+std::string Utf8FromUtf16(const wchar_t* utf16_string) {
+  if (utf16_string == nullptr) {
+    return std::string();
+  }
+  // First, find the length of the string with a safe upper bound (CWE-126).
+  // UNICODE_STRING_MAX_CHARS (32767) is the maximum length of a UNICODE_STRING.
+  int input_length = static_cast<int>(wcsnlen(utf16_string, UNICODE_STRING_MAX_CHARS));
+  // Now use that bounded length to determine the required buffer size.
+  // When an explicit length is passed, WideCharToMultiByte does not include
+  // the null terminator in its returned size.
+  int target_length = ::WideCharToMultiByte(
+      CP_UTF8, WC_ERR_INVALID_CHARS, utf16_string,
+      input_length, nullptr, 0, nullptr, nullptr);
+  std::string utf8_string;
+  if (target_length == 0 || static_cast<size_t>(target_length) > utf8_string.max_size()) {
+    return utf8_string;
+  }
+  utf8_string.resize(target_length);
+  int converted_length = ::WideCharToMultiByte(
+      CP_UTF8, WC_ERR_INVALID_CHARS, utf16_string,
+      input_length, utf8_string.data(), target_length, nullptr, nullptr);
+  if (converted_length == 0) {
+    return std::string();
+  }
+  return utf8_string;
+}

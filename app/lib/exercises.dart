@@ -1,1 +1,396 @@
-Ly8g57uD5Lmg6aKY55Sf5oiQ77ya5Zy65pmv6K+t5L2T44CB5ZCs6L6o44CB5Zue5b+G44CB5YGH5ZCN44CB5Y2V6K+N5LiO5aSN5LmgDQppbXBvcnQgJ2RhcnQ6bWF0aCc7DQoNCmltcG9ydCAnYXBwX3N0YXRlLmRhcnQnOw0KaW1wb3J0ICdtb2RlbHMuZGFydCc7DQoNCmVudW0gRXhlcmNpc2VLaW5kIHsNCiAgcmVnaXN0ZXJDaG9pY2UsDQogIG1lYW5pbmdDaG9pY2UsDQogIHJlY2FsbCwNCiAgbGlzdGVuaW5nLA0KICBrYW5hVG9Sb21hamksDQogIHJvbWFqaVRvS2FuYSwNCiAgd29yZE1lYW5pbmcsDQogIHdvcmRUeXBpbmcsDQogIHJldmlld0Nob2ljZSwNCiAgcmV2aWV3UmVjYWxsLA0KfQ0KDQpjbGFzcyBFeGVyY2lzZSB7DQogIGZpbmFsIFN0cmluZyBpZDsNCiAgZmluYWwgRXhlcmNpc2VLaW5kIGtpbmQ7DQogIGZpbmFsIFN0cmluZyBwcm9tcHQ7DQogIGZpbmFsIFN0cmluZz8gY29udGV4dDsNCiAgZmluYWwgU3RyaW5nPyBqcDsNCiAgZmluYWwgTGlzdDxTdHJpbmc+IG9wdGlvbnM7DQogIGZpbmFsIGludD8gY29ycmVjdEluZGV4Ow0KICBmaW5hbCBTdHJpbmcgYW5zd2VyOw0KICBmaW5hbCBMaXN0PFN0cmluZz4gYWNjZXB0ZWQ7DQogIGZpbmFsIFN0cmluZyBleHBsYW5hdGlvbjsNCiAgZmluYWwgU3RyaW5nIHRyYWNraW5nS2V5Ow0KICBmaW5hbCBTdHJpbmc/IGF1ZGlvVGV4dDsNCiAgZmluYWwgU3RyaW5nPyBoaW50Ow0KICBmaW5hbCBib29sIGlzSW5wdXQ7DQoNCiAgRXhlcmNpc2Uoew0KICAgIHJlcXVpcmVkIHRoaXMuaWQsDQogICAgcmVxdWlyZWQgdGhpcy5raW5kLA0KICAgIHJlcXVpcmVkIHRoaXMucHJvbXB0LA0KICAgIHRoaXMuY29udGV4dCwNCiAgICB0aGlzLmpwLA0KICAgIHRoaXMub3B0aW9ucyA9IGNvbnN0IFtdLA0KICAgIHRoaXMuY29ycmVjdEluZGV4LA0KICAgIHJlcXVpcmVkIHRoaXMuYW5zd2VyLA0KICAgIHRoaXMuYWNjZXB0ZWQgPSBjb25zdCBbXSwNCiAgICByZXF1aXJlZCB0aGlzLmV4cGxhbmF0aW9uLA0KICAgIHJlcXVpcmVkIHRoaXMudHJhY2tpbmdLZXksDQogICAgdGhpcy5hdWRpb1RleHQsDQogICAgdGhpcy5oaW50LA0KICAgIHRoaXMuaXNJbnB1dCA9IGZhbHNlLA0KICB9KTsNCn0NCg0KU3RyaW5nIG5vcm1hbGl6ZUFuc3dlcihTdHJpbmcgaW5wdXQpIHsNCiAgZmluYWwgc2IgPSBTdHJpbmdCdWZmZXIoKTsNCiAgZm9yIChmaW5hbCByIGluIGlucHV0LnJ1bmVzKSB7DQogICAgaWYgKHIgPj0gMHhGRjAxICYmIHIgPD0gMHhGRjVFKSB7DQogICAgICBzYi53cml0ZUNoYXJDb2RlKHIgLSAweEZFRTApOw0KICAgIH0gZWxzZSBpZiAociA9PSAweDMwMDApIHsNCiAgICAgIHNiLndyaXRlKCcgJyk7DQogICAgfSBlbHNlIHsNCiAgICAgIHNiLndyaXRlQ2hhckNvZGUocik7DQogICAgfQ0KICB9DQogIHZhciBzID0gc2IudG9TdHJpbmcoKS50b0xvd2VyQ2FzZSgpOw0KICBzID0gcy5yZXBsYWNlQWxsKFJlZ0V4cChyJ1tcc+OAguOAge+8jCwuIT/vvIHvvJ/jgIzjgI3jgI7jgI/vvIjvvIkoKe+8mjrvvJs744O7XScpLCAnJyk7DQogIHJldHVybiBzOw0KfQ0KDQpib29sIGNoZWNrRXhlcmNpc2UoRXhlcmNpc2UgZSwge2ludD8gc2VsZWN0ZWRJbmRleCwgU3RyaW5nPyB0ZXh0fSkgew0KICBpZiAoZS5pc0lucHV0KSB7DQogICAgZmluYWwgbiA9IG5vcm1hbGl6ZUFuc3dlcih0ZXh0ID8/ICcnKTsNCiAgICBpZiAobi5pc0VtcHR5KSByZXR1cm4gZmFsc2U7DQogICAgaWYgKG5vcm1hbGl6ZUFuc3dlcihlLmFuc3dlcikgPT0gbikgcmV0dXJuIHRydWU7DQogICAgcmV0dXJuIGUuYWNjZXB0ZWQuYW55KChhKSA9PiBub3JtYWxpemVBbnN3ZXIoYSkgPT0gbik7DQogIH0NCiAgcmV0dXJuIHNlbGVjdGVkSW5kZXggIT0gbnVsbCAmJiBzZWxlY3RlZEluZGV4ID09IGUuY29ycmVjdEluZGV4Ow0KfQ0KDQpjbGFzcyBFeGVyY2lzZUZhY3Rvcnkgew0KICBmaW5hbCBDb250ZW50UmVwb3NpdG9yeSByZXBvOw0KICBmaW5hbCBSYW5kb20gX3JuZzsNCiAgRXhlcmNpc2VGYWN0b3J5KHRoaXMucmVwbywge2ludD8gc2VlZH0pIDogX3JuZyA9IFJhbmRvbShzZWVkID8/IERhdGVUaW1lLm5vdygpLm1pbGxpc2Vjb25kc1NpbmNlRXBvY2gpOw0KDQogIExpc3Q8U3RyaW5nPiBfcGlja0Rpc3RyYWN0b3JzKFN0cmluZyBjb3JyZWN0LCBMaXN0PFN0cmluZz4gcG9vbCwgaW50IGNvdW50KSB7DQogICAgZmluYWwgY2FuZGlkYXRlcyA9IHBvb2wud2hlcmUoKHgpID0+IHgudHJpbSgpLmlzTm90RW1wdHkgJiYgeCAhPSBjb3JyZWN0KS50b1NldCgpLnRvTGlzdCgpLi5zaHVmZmxlKF9ybmcpOw0KICAgIGZpbmFsIG91dCA9IDxTdHJpbmc+W107DQogICAgZm9yIChmaW5hbCBjIGluIGNhbmRpZGF0ZXMpIHsNCiAgICAgIGlmICghb3V0LmNvbnRhaW5zKGMpKSBvdXQuYWRkKGMpOw0KICAgICAgaWYgKG91dC5sZW5ndGggPj0gY291bnQpIGJyZWFrOw0KICAgIH0NCiAgICBpZiAob3V0Lmxlbmd0aCA8IGNvdW50KSB7DQogICAgICBvdXQuYWRkQWxsKFsn5Lul5LiK6YO95LiN5pivJywgJ+aXoOazleWIpOaWrScsICfml6DlhbPpgInpobknXS50YWtlKGNvdW50IC0gb3V0Lmxlbmd0aCkpOw0KICAgIH0NCiAgICByZXR1cm4gb3V0Ow0KICB9DQoNCiAgRXhlcmNpc2UgX2Nob2ljZSh7DQogICAgcmVxdWlyZWQgU3RyaW5nIGlkLA0KICAgIHJlcXVpcmVkIEV4ZXJjaXNlS2luZCBraW5kLA0KICAgIHJlcXVpcmVkIFN0cmluZyBwcm9tcHQsDQogICAgcmVxdWlyZWQgU3RyaW5nIGNvcnJlY3QsDQogICAgcmVxdWlyZWQgTGlzdDxTdHJpbmc+IGRpc3RyYWN0b3JzLA0KICAgIHJlcXVpcmVkIFN0cmluZyBleHBsYW5hdGlvbiwNCiAgICByZXF1aXJlZCBTdHJpbmcgdHJhY2tpbmdLZXksDQogICAgU3RyaW5nPyBjb250ZXh0LA0KICAgIFN0cmluZz8ganAsDQogICAgU3RyaW5nPyBhdWRpb1RleHQsDQogICAgU3RyaW5nPyBoaW50LA0KICB9KSB7DQogICAgZmluYWwgb3B0cyA9IFtjb3JyZWN0LCAuLi5kaXN0cmFjdG9yc10uLnNodWZmbGUoX3JuZyk7DQogICAgcmV0dXJuIEV4ZXJjaXNlKA0KICAgICAgaWQ6IGlkLA0KICAgICAga2luZDoga2luZCwNCiAgICAgIHByb21wdDogcHJvbXB0LA0KICAgICAgY29udGV4dDogY29udGV4dCwNCiAgICAgIGpwOiBqcCwNCiAgICAgIG9wdGlvbnM6IG9wdHMsDQogICAgICBjb3JyZWN0SW5kZXg6IG9wdHMuaW5kZXhPZihjb3JyZWN0KSwNCiAgICAgIGFuc3dlcjogY29ycmVjdCwNCiAgICAgIGV4cGxhbmF0aW9uOiBleHBsYW5hdGlvbiwNCiAgICAgIHRyYWNraW5nS2V5OiB0cmFja2luZ0tleSwNCiAgICAgIGF1ZGlvVGV4dDogYXVkaW9UZXh0LA0KICAgICAgaGludDogaGludCwNCiAgICApOw0KICB9DQoNCiAgRXhlcmNpc2UgcmVnaXN0ZXJDaG9pY2UoU2NlbmUgcywge2Jvb2wgcHJlZmVyRm9ybWFsID0gdHJ1ZX0pIHsNCiAgICBmaW5hbCB3YW50Rm9ybWFsID0gX3JuZy5uZXh0Qm9vbCgpOw0KICAgIGZpbmFsIGNvcnJlY3QgPSB3YW50Rm9ybWFsID8gcy5mb3JtYWwgOiBzLmNhc3VhbDsNCiAgICBmaW5hbCBvdGhlciA9IHdhbnRGb3JtYWwgPyBzLmNhc3VhbCA6IHMuZm9ybWFsOw0KICAgIGZpbmFsIGN0eCA9IGNvcnJlY3QuY29udGV4dDsNCiAgICByZXR1cm4gX2Nob2ljZSgNCiAgICAgIGlkOiAnJHtzLmlkfTpyZWc6JHtfcm5nLm5leHRJbnQoMSA8PCAzMCl9JywNCiAgICAgIGtpbmQ6IEV4ZXJjaXNlS2luZC5yZWdpc3RlckNob2ljZSwNCiAgICAgIHByb21wdDogJ+WcqOS7peS4i+S6uueJqeS4juWcuuWQiOS4re+8jOWTquS4gOWPpeabtOWQiOmAgu+8nycsDQogICAgICBjb250ZXh0OiBjdHgsDQogICAgICBjb3JyZWN0OiBjb3JyZWN0LmpwLA0KICAgICAgZGlzdHJhY3RvcnM6IFtvdGhlci5qcF0sDQogICAgICBleHBsYW5hdGlvbjogJ+i/memHjOW6lOS9v+eUqOOAjCR7Y29ycmVjdC5sYWJlbH3jgI3jgIIke3Mubm90ZX0nLA0KICAgICAgdHJhY2tpbmdLZXk6IHdhbnRGb3JtYWwgPyBzLnBvbGl0ZUtleSA6IHMuY2FzdWFsS2V5LA0KICAgICk7DQogIH0NCg0KICBFeGVyY2lzZSBtZWFuaW5nQ2hvaWNlKFNjZW5lIHMsIFNjZW5lVmFyaWFudCB2LCBTdHJpbmcgdHJhY2tpbmdLZXkpIHsNCiAgICBmaW5hbCBwb29sID0gPFN0cmluZz5bXTsNCiAgICBmb3IgKGZpbmFsIG8gaW4gcmVwby5zY2VuZXMpIHsNCiAgICAgIGlmIChvLmlkID09IHMuaWQpIGNvbnRpbnVlOw0KICAgICAgcG9vbC4uYWRkKG8uZm9ybWFsLmNuKS4uYWRkKG8uY2FzdWFsLmNuKTsNCiAgICB9DQogICAgZmluYWwgZHMgPSBfcGlja0Rpc3RyYWN0b3JzKHYuY24sIHBvb2wsIDIpOw0KICAgIHJldHVybiBfY2hvaWNlKA0KICAgICAgaWQ6ICcke3MuaWR9Om1lYW5pbmc6JHRyYWNraW5nS2V5OiR7X3JuZy5uZXh0SW50KDEgPDwgMzApfScsDQogICAgICBraW5kOiBFeGVyY2lzZUtpbmQubWVhbmluZ0Nob2ljZSwNCiAgICAgIHByb21wdDogJ+OAjCR7di5qcH3jgI3mnIDmjqXov5Hlk6rkuKrmhI/mgJ3vvJ8nLA0KICAgICAgY29udGV4dDogdi5jb250ZXh0LA0KICAgICAganA6IHYuanAsDQogICAgICBjb3JyZWN0OiB2LmNuLA0KICAgICAgZGlzdHJhY3RvcnM6IGRzLA0KICAgICAgZXhwbGFuYXRpb246ICcke3YubGFiZWx977yIJHt2LmNvbnRleHR977yJ77yaJHt2LmpwfSA9ICR7di5jbn1cbiR7cy5ub3RlfScsDQogICAgICB0cmFja2luZ0tleTogdHJhY2tpbmdLZXksDQogICAgICBhdWRpb1RleHQ6IHYuanAsDQogICAgKTsNCiAgfQ0KDQogIEV4ZXJjaXNlIHJlY2FsbChTY2VuZSBzLCBTY2VuZVZhcmlhbnQgdiwgU3RyaW5nIHRyYWNraW5nS2V5KSB7DQogICAgcmV0dXJuIEV4ZXJjaXNlKA0KICAgICAgaWQ6ICcke3MuaWR9OnJlY2FsbDokdHJhY2tpbmdLZXk6JHtfcm5nLm5leHRJbnQoMSA8PCAzMCl9JywNCiAgICAgIGtpbmQ6IEV4ZXJjaXNlS2luZC5yZWNhbGwsDQogICAgICBwcm9tcHQ6ICfor7fnlKjml6Xor63ooajovr7vvJoke3YuY259JywNCiAgICAgIGNvbnRleHQ6IHYuY29udGV4dCwNCiAgICAgIGFuc3dlcjogdi5qcCwNCiAgICAgIGFjY2VwdGVkOiBbdi5qcC5yZXBsYWNlQWxsKCfjgIInLCAnJyksIHYuanAucmVwbGFjZUFsbCgn77yfJywgJycpLCB2LmpwLnJlcGxhY2VBbGwoJ++8gScsICcnKV0sDQogICAgICBleHBsYW5hdGlvbjogJ+WPguiAg+ihqOi+vu+8iCR7di5sYWJlbH3vvInvvJoke3YuanB9XG4ke3Mubm90ZX1cbuaPkOekuu+8muWFiOehruiupOWvueixoeOAgeWcuuWQiOWSjOivreS9k++8jOWGjeajgOafpeivjeW9ouOAgicsDQogICAgICB0cmFja2luZ0tleTogdHJhY2tpbmdLZXksDQogICAgICBhdWRpb1RleHQ6IHYuanAsDQogICAgICBoaW50OiAnJHt2LmxhYmVsfSDCtyAke3Yuc3R5bGV9IMK3IOWPpemVvyAke3YuanAuY2hhcmFjdGVyc30g5a2XJywNCiAgICApOw0KICB9DQoNCiAgRXhlcmNpc2UgbGlzdGVuaW5nKFNjZW5lIHMsIFNjZW5lVmFyaWFudCB2LCBTdHJpbmcgdHJhY2tpbmdLZXkpIHsNCiAgICBmaW5hbCBwb29sID0gPFN0cmluZz5bXTsNCiAgICBmb3IgKGZpbmFsIG8gaW4gcmVwby5zY2VuZXMpIHsNCiAgICAgIGlmIChvLmlkID09IHMuaWQpIGNvbnRpbnVlOw0KICAgICAgcG9vbC4uYWRkKG8uZm9ybWFsLmNuKS4uYWRkKG8uY2FzdWFsLmNuKTsNCiAgICB9DQogICAgZmluYWwgZHMgPSBfcGlja0Rpc3RyYWN0b3JzKHYuY24sIHBvb2wsIDIpOw0KICAgIHJldHVybiBfY2hvaWNlKA0KICAgICAgaWQ6ICcke3MuaWR9Omxpc3RlbjokdHJhY2tpbmdLZXk6JHtfcm5nLm5leHRJbnQoMSA8PCAzMCl9JywNCiAgICAgIGtpbmQ6IEV4ZXJjaXNlS2luZC5saXN0ZW5pbmcsDQogICAgICBwcm9tcHQ6ICflkKzml6Xor63vvIzpgInmi6nmnIDmjqXov5HnmoTkuK3mlofmhI/mgJ3jgIInLA0KICAgICAgY29udGV4dDogdi5jb250ZXh0LA0KICAgICAgY29ycmVjdDogdi5jbiwNCiAgICAgIGRpc3RyYWN0b3JzOiBkcywNCiAgICAgIGV4cGxhbmF0aW9uOiAn5Y6f5Y+l77yaJHt2LmpwfVxuJHt2LmNvbnRleHR9IMK3ICR7di5sYWJlbH0nLA0KICAgICAgdHJhY2tpbmdLZXk6IHRyYWNraW5nS2V5LA0KICAgICAgYXVkaW9UZXh0OiB2LmpwLA0KICAgICAgaGludDogJ+WQrOS4jea4heWPr+mHjeWkjeaSreaUvu+8m+aXoOivremfs+aXtuWFiOeci+aPkOekuuS4reeahOivreWig+e6v+e0ouOAgicsDQogICAgKTsNCiAgfQ0KDQogIExpc3Q8RXhlcmNpc2U+IHNjZW5lU2Vzc2lvbihTY2VuZSBzLCB7Ym9vbCBjb21wYWN0ID0gZmFsc2V9KSB7DQogICAgZmluYWwgbGlzdCA9IDxFeGVyY2lzZT5bDQogICAgICByZWdpc3RlckNob2ljZShzKSwNCiAgICAgIG1lYW5pbmdDaG9pY2Uocywgcy5mb3JtYWwsIHMucG9saXRlS2V5KSwNCiAgICAgIGlmICghY29tcGFjdCkgbWVhbmluZ0Nob2ljZShzLCBzLmNhc3VhbCwgcy5jYXN1YWxLZXkpLA0KICAgICAgcmVjYWxsKHMsIHMuZm9ybWFsLCBzLnBvbGl0ZUtleSksDQogICAgICBpZiAoIWNvbXBhY3QpIHJlY2FsbChzLCBzLmNhc3VhbCwgcy5jYXN1YWxLZXkpLA0KICAgICAgaWYgKCFjb21wYWN0KSBsaXN0ZW5pbmcocywgcy5mb3JtYWwsIHMucG9saXRlS2V5KSwNCiAgICBdOw0KICAgIGxpc3Quc2h1ZmZsZShfcm5nKTsNCiAgICByZXR1cm4gbGlzdDsNCiAgfQ0KDQogIEV4ZXJjaXNlIGthbmFFeGVyY2lzZShLYW5hSXRlbSBrLCBMaXN0PEthbmFJdGVtPiBwb29sKSB7DQogICAgZmluYWwgdG9Sb21hamkgPSBfcm5nLm5leHRCb29sKCk7DQogICAgaWYgKHRvUm9tYWppKSB7DQogICAgICBmaW5hbCBjb3JyZWN0ID0gay5yb21hamk7DQogICAgICBmaW5hbCBkcyA9IF9waWNrRGlzdHJhY3RvcnMoY29ycmVjdCwgcG9vbC53aGVyZSgoeCkgPT4geC5zY3JpcHQgPT0gay5zY3JpcHQpLm1hcCgoeCkgPT4geC5yb21hamkpLnRvTGlzdCgpLCAzKTsNCiAgICAgIHJldHVybiBfY2hvaWNlKA0KICAgICAgICBpZDogJyR7ay5pZH06a2FuYToke19ybmcubmV4dEludCgxIDw8IDMwKX0nLA0KICAgICAgICBraW5kOiBFeGVyY2lzZUtpbmQua2FuYVRvUm9tYWppLA0KICAgICAgICBwcm9tcHQ6ICfov5nkuKrlgYflkI3mgI7kuYjor7vvvJ8nLA0KICAgICAgICBqcDogay5rYW5hLA0KICAgICAgICBjb3JyZWN0OiBjb3JyZWN0LA0KICAgICAgICBkaXN0cmFjdG9yczogZHMsDQogICAgICAgIGV4cGxhbmF0aW9uOiAnJHtrLmthbmF977yIJHtrLnNjcmlwdE5hbWV9IMK3ICR7ay5yb3d977yJ6K+75L2cICR7ay5yb21haml9JywNCiAgICAgICAgdHJhY2tpbmdLZXk6IGsuaWQsDQogICAgICAgIGF1ZGlvVGV4dDogay5rYW5hLA0KICAgICAgKTsNCiAgICB9IGVsc2Ugew0KICAgICAgZmluYWwgY29ycmVjdCA9IGsua2FuYTsNCiAgICAgIGZpbmFsIGRzID0gX3BpY2tEaXN0cmFjdG9ycyhjb3JyZWN0LCBwb29sLndoZXJlKCh4KSA9PiB4LnNjcmlwdCA9PSBrLnNjcmlwdCkubWFwKCh4KSA9PiB4LmthbmEpLnRvTGlzdCgpLCAzKTsNCiAgICAgIHJldHVybiBfY2hvaWNlKA0KICAgICAgICBpZDogJyR7ay5pZH06a2FuYVI6JHtfcm5nLm5leHRJbnQoMSA8PCAzMCl9JywNCiAgICAgICAga2luZDogRXhlcmNpc2VLaW5kLnJvbWFqaVRvS2FuYSwNCiAgICAgICAgcHJvbXB0OiAn44CMJHtrLnJvbWFqaX3jgI3lr7nlupTlk6rkuKrlgYflkI3vvJ8nLA0KICAgICAgICBjb3JyZWN0OiBjb3JyZWN0LA0KICAgICAgICBkaXN0cmFjdG9yczogZHMsDQogICAgICAgIGV4cGxhbmF0aW9uOiAnJHtrLnJvbWFqaX0g4oaSICR7ay5rYW5hfe+8iCR7ay5zY3JpcHROYW1lfSDCtyAke2sucm93fe+8iScsDQogICAgICAgIHRyYWNraW5nS2V5OiBrLmlkLA0KICAgICAgICBhdWRpb1RleHQ6IGsua2FuYSwNCiAgICAgICk7DQogICAgfQ0KICB9DQoNCiAgTGlzdDxFeGVyY2lzZT4ga2FuYVNlc3Npb24oTGlzdDxLYW5hSXRlbT4gaXRlbXMpIHsNCiAgICBmaW5hbCBwb29sID0gcmVwby5rYW5hLnRvTGlzdCgpOw0KICAgIHJldHVybiBpdGVtcy5tYXAoKGspID0+IGthbmFFeGVyY2lzZShrLCBwb29sKSkudG9MaXN0KCkuLnNodWZmbGUoX3JuZyk7DQogIH0NCg0KICBFeGVyY2lzZSB3b3JkRXhlcmNpc2UoV29yZEl0ZW0gdywgTGlzdDxXb3JkSXRlbT4gcG9vbCkgew0KICAgIGZpbmFsIHR5cGluZyA9IF9ybmcubmV4dEJvb2woKTsNCiAgICBpZiAodHlwaW5nKSB7DQogICAgICByZXR1cm4gRXhlcmNpc2UoDQogICAgICAgIGlkOiAnJHt3LmlkfTp0eXBpbmc6JHtfcm5nLm5leHRJbnQoMSA8PCAzMCl9JywNCiAgICAgICAga2luZDogRXhlcmNpc2VLaW5kLndvcmRUeXBpbmcsDQogICAgICAgIHByb21wdDogJ+WGmeWHuuOAjCR7dy5jbn3jgI3nmoTlgYflkI3or7vpn7MnLA0KICAgICAgICBoaW50OiAn5rGJ5a2X77yaJHt3LmthbmppfScsDQogICAgICAgIGFuc3dlcjogdy5rYW5hLA0KICAgICAgICBhY2NlcHRlZDogW3cua2FuYSwgdy5rYW5qaV0sDQogICAgICAgIGV4cGxhbmF0aW9uOiAnJHt3Lmthbmppfe+8iCR7dy5rYW5hfe+8ie+8nSAke3cuY259JywNCiAgICAgICAgdHJhY2tpbmdLZXk6IHcuaWQsDQogICAgICAgIGF1ZGlvVGV4dDogdy5rYW5hLA0KICAgICAgICBpc0lucHV0OiB0cnVlLA0KICAgICAgKTsNCiAgICB9DQogICAgZmluYWwgZHMgPSBfcGlja0Rpc3RyYWN0b3JzKHcuY24sIHBvb2wubWFwKCh4KSA9PiB4LmNuKS50b0xpc3QoKSwgMik7DQogICAgcmV0dXJuIF9jaG9pY2UoDQogICAgICBpZDogJyR7dy5pZH06bWVhbmluZzoke19ybmcubmV4dEludCgxIDw8IDMwKX0nLA0KICAgICAga2luZDogRXhlcmNpc2VLaW5kLndvcmRNZWFuaW5nLA0KICAgICAgcHJvbXB0OiAn44CMJHt3LmthbmppfeOAjeeahOaEj+aAneaYr++8nycsDQogICAgICBqcDogdy5rYW5qaSwNCiAgICAgIGNvcnJlY3Q6IHcuY24sDQogICAgICBkaXN0cmFjdG9yczogZHMsDQogICAgICBleHBsYW5hdGlvbjogJyR7dy5rYW5qaX3vvIgke3cua2FuYX3vvInvvJ0gJHt3LmNufScsDQogICAgICB0cmFja2luZ0tleTogdy5pZCwNCiAgICAgIGF1ZGlvVGV4dDogdy5rYW5qaSwNCiAgICApOw0KICB9DQoNCiAgTGlzdDxFeGVyY2lzZT4gd29yZFNlc3Npb24oTGlzdDxXb3JkSXRlbT4gaXRlbXMpIHsNCiAgICBmaW5hbCBwb29sID0gcmVwby53b3Jkcy50b0xpc3QoKTsNCiAgICByZXR1cm4gaXRlbXMubWFwKCh3KSA9PiB3b3JkRXhlcmNpc2UodywgcG9vbCkpLnRvTGlzdCgpLi5zaHVmZmxlKF9ybmcpOw0KICB9DQoNCiAgTGlzdDxFeGVyY2lzZT4gcmV2aWV3U2Vzc2lvbihBcHBTdGF0ZSBzdGF0ZSwge2ludCBsaW1pdCA9IDEyLCBib29sIG9ubHlEdWUgPSBmYWxzZX0pIHsNCiAgICBmaW5hbCBrZXlzID0gPFN0cmluZz5bXTsNCiAgICBmb3IgKGZpbmFsIGsgaW4gc3RhdGUuZHVlSXRlbXMpIHsNCiAgICAgIGlmIChrZXlzLmxlbmd0aCA+PSBsaW1pdCkgYnJlYWs7DQogICAgICBrZXlzLmFkZChrKTsNCiAgICB9DQogICAgaWYgKCFvbmx5RHVlKSB7DQogICAgICBmb3IgKGZpbmFsIGsgaW4gc3RhdGUud2Vha2VzdEl0ZW1zKGxpbWl0ICogMikpIHsNCiAgICAgICAgaWYgKGtleXMubGVuZ3RoID49IGxpbWl0KSBicmVhazsNCiAgICAgICAgaWYgKCFrZXlzLmNvbnRhaW5zKGspKSBrZXlzLmFkZChrKTsNCiAgICAgIH0NCiAgICB9DQogICAgZmluYWwgb3V0ID0gPEV4ZXJjaXNlPltdOw0KICAgIGZvciAoZmluYWwga2V5IGluIGtleXMpIHsNCiAgICAgIGZpbmFsIGUgPSBleGVyY2lzZUZvcktleShrZXkpOw0KICAgICAgaWYgKGUgIT0gbnVsbCkgb3V0LmFkZChlKTsNCiAgICB9DQogICAgcmV0dXJuIG91dDsNCiAgfQ0KDQogIEV4ZXJjaXNlPyBleGVyY2lzZUZvcktleShTdHJpbmcga2V5KSB7DQogICAgaWYgKGtleS5zdGFydHNXaXRoKCdzY2VuZTonKSkgew0KICAgICAgZmluYWwgcGFydHMgPSBrZXkuc3BsaXQoJzonKTsNCiAgICAgIGlmIChwYXJ0cy5sZW5ndGggPCA0KSByZXR1cm4gbnVsbDsNCiAgICAgIGZpbmFsIHNpZCA9IHBhcnRzLnN1Ymxpc3QoMCwgMykuam9pbignOicpOw0KICAgICAgZmluYWwgcyA9IHJlcG8uc2NlbmVCeUlkKHNpZCk7DQogICAgICBpZiAocyA9PSBudWxsKSByZXR1cm4gbnVsbDsNCiAgICAgIGZpbmFsIGZvcm1hbCA9IHBhcnRzLmxhc3QgPT0gJ3AnOw0KICAgICAgZmluYWwgdiA9IGZvcm1hbCA/IHMuZm9ybWFsIDogcy5jYXN1YWw7DQogICAgICBmaW5hbCB0cmFja2VkID0gZm9ybWFsID8gcy5wb2xpdGVLZXkgOiBzLmNhc3VhbEtleTsNCiAgICAgIHJldHVybiBfcm5nLm5leHRCb29sKCkgPyBtZWFuaW5nQ2hvaWNlKHMsIHYsIHRyYWNrZWQpIDogcmVjYWxsKHMsIHYsIHRyYWNrZWQpOw0KICAgIH0NCiAgICBpZiAoa2V5LnN0YXJ0c1dpdGgoJ2thbmE6JykpIHsNCiAgICAgIGZpbmFsIGsgPSByZXBvLmthbmFCeUlkKGtleSk7DQogICAgICBpZiAoayA9PSBudWxsKSByZXR1cm4gbnVsbDsNCiAgICAgIHJldHVybiBrYW5hRXhlcmNpc2UoaywgcmVwby5rYW5hKTsNCiAgICB9DQogICAgaWYgKGtleS5zdGFydHNXaXRoKCd3b3JkOicpKSB7DQogICAgICBmaW5hbCB3ID0gcmVwby53b3JkQnlJZChrZXkpOw0KICAgICAgaWYgKHcgPT0gbnVsbCkgcmV0dXJuIG51bGw7DQogICAgICByZXR1cm4gd29yZEV4ZXJjaXNlKHcsIHJlcG8ud29yZHMpOw0KICAgIH0NCiAgICByZXR1cm4gbnVsbDsNCiAgfQ0KDQogIExpc3Q8RXhlcmNpc2U+IHNlc3Npb25Gb3JUYXNrKERhaWx5VGFzayB0YXNrLCBBcHBTdGF0ZSBzdGF0ZSkgew0KICAgIHN3aXRjaCAodGFzay5raW5kKSB7DQogICAgICBjYXNlICdyZXZpZXcnOg0KICAgICAgICByZXR1cm4gcmV2aWV3U2Vzc2lvbihzdGF0ZSwgbGltaXQ6IHRhc2suY291bnQpOw0KICAgICAgY2FzZSAnc2NlbmVzJzoNCiAgICAgICAgZmluYWwgc2NlbmVzID0gc3RhdGUubmV4dE5ld1NjZW5lcyh0YXNrLmNvdW50KTsNCiAgICAgICAgZmluYWwgb3V0ID0gPEV4ZXJjaXNlPltdOw0KICAgICAgICBmb3IgKGZpbmFsIHMgaW4gc2NlbmVzKSB7DQogICAgICAgICAgb3V0LmFkZEFsbChzY2VuZVNlc3Npb24ocywgY29tcGFjdDogdHJ1ZSkpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBvdXQ7DQogICAgICBjYXNlICdrYW5hJzoNCiAgICAgICAgcmV0dXJuIGthbmFTZXNzaW9uKHN0YXRlLnBpY2tLYW5hKHRhc2suY291bnQpKTsNCiAgICAgIGNhc2UgJ3dvcmRzJzoNCiAgICAgICAgcmV0dXJuIHdvcmRTZXNzaW9uKHN0YXRlLnBpY2tXb3Jkcyh0YXNrLmNvdW50KSk7DQogICAgICBjYXNlICdtaXhlZCc6DQogICAgICAgIHJldHVybiBtaXhlZFNlc3Npb24oc3RhdGUsIHRhc2suY291bnQpOw0KICAgICAgZGVmYXVsdDoNCiAgICAgICAgcmV0dXJuIFtdOw0KICAgIH0NCiAgfQ0KDQogIExpc3Q8RXhlcmNpc2U+IGxpc3RlbmluZ1Nlc3Npb24oaW50IGNvdW50KSB7DQogICAgZmluYWwgcG9vbCA9IHJlcG8uc2NlbmVzLnRvTGlzdCgpLi5zaHVmZmxlKF9ybmcpOw0KICAgIHJldHVybiBwb29sLnRha2UoY291bnQpLm1hcCgocykgew0KICAgICAgZmluYWwgZm9ybWFsID0gX3JuZy5uZXh0Qm9vbCgpOw0KICAgICAgZmluYWwgdiA9IGZvcm1hbCA/IHMuZm9ybWFsIDogcy5jYXN1YWw7DQogICAgICByZXR1cm4gbGlzdGVuaW5nKHMsIHYsIGZvcm1hbCA/IHMucG9saXRlS2V5IDogcy5jYXN1YWxLZXkpOw0KICAgIH0pLnRvTGlzdCgpOw0KICB9DQoNCiAgTGlzdDxFeGVyY2lzZT4gcmVnaXN0ZXJTZXNzaW9uKGludCBjb3VudCkgew0KICAgIGZpbmFsIHBvb2wgPSByZXBvLnNjZW5lcy50b0xpc3QoKS4uc2h1ZmZsZShfcm5nKTsNCiAgICByZXR1cm4gcG9vbC50YWtlKGNvdW50KS5tYXAoKHMpID0+IHJlZ2lzdGVyQ2hvaWNlKHMpKS50b0xpc3QoKTsNCiAgfQ0KDQogIExpc3Q8RXhlcmNpc2U+IG1peGVkU2Vzc2lvbihBcHBTdGF0ZSBzdGF0ZSwgaW50IGNvdW50KSB7DQogICAgZmluYWwgb3V0ID0gPEV4ZXJjaXNlPltdOw0KICAgIGZpbmFsIHBvb2wgPSByZXBvLnNjZW5lcy50b0xpc3QoKS4uc2h1ZmZsZShfcm5nKTsNCiAgICB2YXIgaSA9IDA7DQogICAgd2hpbGUgKG91dC5sZW5ndGggPCBjb3VudCAmJiBpIDwgcG9vbC5sZW5ndGgpIHsNCiAgICAgIGZpbmFsIHMgPSBwb29sW2krK107DQogICAgICBmaW5hbCByID0gX3JuZy5uZXh0SW50KDEwMCk7DQogICAgICBpZiAociA8IDM1KSB7DQogICAgICAgIG91dC5hZGQocmVnaXN0ZXJDaG9pY2UocykpOw0KICAgICAgfSBlbHNlIGlmIChyIDwgNjUpIHsNCiAgICAgICAgZmluYWwgZm9ybWFsID0gX3JuZy5uZXh0Qm9vbCgpOw0KICAgICAgICBmaW5hbCB2ID0gZm9ybWFsID8gcy5mb3JtYWwgOiBzLmNhc3VhbDsNCiAgICAgICAgb3V0LmFkZChtZWFuaW5nQ2hvaWNlKHMsIHYsIGZvcm1hbCA/IHMucG9saXRlS2V5IDogcy5jYXN1YWxLZXkpKTsNCiAgICAgIH0gZWxzZSBpZiAociA8IDg1KSB7DQogICAgICAgIGZpbmFsIGZvcm1hbCA9IF9ybmcubmV4dEJvb2woKTsNCiAgICAgICAgZmluYWwgdiA9IGZvcm1hbCA/IHMuZm9ybWFsIDogcy5jYXN1YWw7DQogICAgICAgIG91dC5hZGQocmVjYWxsKHMsIHYsIGZvcm1hbCA/IHMucG9saXRlS2V5IDogcy5jYXN1YWxLZXkpKTsNCiAgICAgIH0gZWxzZSB7DQogICAgICAgIG91dC5hZGQoa2FuYUV4ZXJjaXNlKHJlcG8ua2FuYVtfcm5nLm5leHRJbnQocmVwby5rYW5hLmxlbmd0aCldLCByZXBvLmthbmEpKTsNCiAgICAgIH0NCiAgICB9DQogICAgb3V0LnNodWZmbGUoX3JuZyk7DQogICAgcmV0dXJuIG91dDsNCiAgfQ0KfQ0KDQpleHRlbnNpb24gb24gU3RyaW5nIHsNCiAgaW50IGdldCBjaGFyYWN0ZXJzID0+IHJ1bmVzLmxlbmd0aDsNCn0NCg==
+// 练习题生成：场景语体、听辨、回忆、假名、单词与复习
+import 'dart:math';
+
+import 'app_state.dart';
+import 'models.dart';
+
+enum ExerciseKind {
+  registerChoice,
+  meaningChoice,
+  recall,
+  listening,
+  kanaToRomaji,
+  romajiToKana,
+  wordMeaning,
+  wordTyping,
+  reviewChoice,
+  reviewRecall,
+}
+
+class Exercise {
+  final String id;
+  final ExerciseKind kind;
+  final String prompt;
+  final String? context;
+  final String? jp;
+  final List<String> options;
+  final int? correctIndex;
+  final String answer;
+  final List<String> accepted;
+  final String explanation;
+  final String trackingKey;
+  final String? audioText;
+  final String? hint;
+  final bool isInput;
+
+  Exercise({
+    required this.id,
+    required this.kind,
+    required this.prompt,
+    this.context,
+    this.jp,
+    this.options = const [],
+    this.correctIndex,
+    required this.answer,
+    this.accepted = const [],
+    required this.explanation,
+    required this.trackingKey,
+    this.audioText,
+    this.hint,
+    this.isInput = false,
+  });
+}
+
+String normalizeAnswer(String input) {
+  final sb = StringBuffer();
+  for (final r in input.runes) {
+    if (r >= 0xFF01 && r <= 0xFF5E) {
+      sb.writeCharCode(r - 0xFEE0);
+    } else if (r == 0x3000) {
+      sb.write(' ');
+    } else {
+      sb.writeCharCode(r);
+    }
+  }
+  var s = sb.toString().toLowerCase();
+  s = s.replaceAll(RegExp(r'[\s。、，,.!?！？「」『』（）()：:；;・]'), '');
+  return s;
+}
+
+bool checkExercise(Exercise e, {int? selectedIndex, String? text}) {
+  if (e.isInput) {
+    final n = normalizeAnswer(text ?? '');
+    if (n.isEmpty) return false;
+    if (normalizeAnswer(e.answer) == n) return true;
+    return e.accepted.any((a) => normalizeAnswer(a) == n);
+  }
+  return selectedIndex != null && selectedIndex == e.correctIndex;
+}
+
+class ExerciseFactory {
+  final ContentRepository repo;
+  final Random _rng;
+  ExerciseFactory(this.repo, {int? seed}) : _rng = Random(seed ?? DateTime.now().millisecondsSinceEpoch);
+
+  List<String> _pickDistractors(String correct, List<String> pool, int count) {
+    final candidates = pool.where((x) => x.trim().isNotEmpty && x != correct).toSet().toList()..shuffle(_rng);
+    final out = <String>[];
+    for (final c in candidates) {
+      if (!out.contains(c)) out.add(c);
+      if (out.length >= count) break;
+    }
+    if (out.length < count) {
+      out.addAll(['以上都不是', '无法判断', '无关选项'].take(count - out.length));
+    }
+    return out;
+  }
+
+  Exercise _choice({
+    required String id,
+    required ExerciseKind kind,
+    required String prompt,
+    required String correct,
+    required List<String> distractors,
+    required String explanation,
+    required String trackingKey,
+    String? context,
+    String? jp,
+    String? audioText,
+    String? hint,
+  }) {
+    final opts = [correct, ...distractors]..shuffle(_rng);
+    return Exercise(
+      id: id,
+      kind: kind,
+      prompt: prompt,
+      context: context,
+      jp: jp,
+      options: opts,
+      correctIndex: opts.indexOf(correct),
+      answer: correct,
+      explanation: explanation,
+      trackingKey: trackingKey,
+      audioText: audioText,
+      hint: hint,
+    );
+  }
+
+  Exercise registerChoice(Scene s, {bool preferFormal = true}) {
+    final wantFormal = _rng.nextBool();
+    final correct = wantFormal ? s.formal : s.casual;
+    final other = wantFormal ? s.casual : s.formal;
+    final ctx = correct.context;
+    return _choice(
+      id: '${s.id}:reg:${_rng.nextInt(1 << 30)}',
+      kind: ExerciseKind.registerChoice,
+      prompt: '在以下人物与场合中，哪一句更合适？',
+      context: ctx,
+      correct: correct.jp,
+      distractors: [other.jp],
+      explanation: '这里应使用「${correct.label}」。${s.note}',
+      trackingKey: wantFormal ? s.politeKey : s.casualKey,
+    );
+  }
+
+  Exercise meaningChoice(Scene s, SceneVariant v, String trackingKey) {
+    final pool = <String>[];
+    for (final o in repo.scenes) {
+      if (o.id == s.id) continue;
+      pool..add(o.formal.cn)..add(o.casual.cn);
+    }
+    final ds = _pickDistractors(v.cn, pool, 2);
+    return _choice(
+      id: '${s.id}:meaning:$trackingKey:${_rng.nextInt(1 << 30)}',
+      kind: ExerciseKind.meaningChoice,
+      prompt: '「${v.jp}」最接近哪个意思？',
+      context: v.context,
+      jp: v.jp,
+      correct: v.cn,
+      distractors: ds,
+      explanation: '${v.label}（${v.context}）：${v.jp} = ${v.cn}\n${s.note}',
+      trackingKey: trackingKey,
+      audioText: v.jp,
+    );
+  }
+
+  Exercise recall(Scene s, SceneVariant v, String trackingKey) {
+    return Exercise(
+      id: '${s.id}:recall:$trackingKey:${_rng.nextInt(1 << 30)}',
+      kind: ExerciseKind.recall,
+      prompt: '请用日语表达：${v.cn}',
+      context: v.context,
+      answer: v.jp,
+      accepted: [v.jp.replaceAll('。', ''), v.jp.replaceAll('？', ''), v.jp.replaceAll('！', '')],
+      explanation: '参考表达（${v.label}）：${v.jp}\n${s.note}\n提示：先确认对象、场合和语体，再检查词形。',
+      trackingKey: trackingKey,
+      audioText: v.jp,
+      hint: '${v.label} · ${v.style} · 句长 ${v.jp.characters} 字',
+    );
+  }
+
+  Exercise listening(Scene s, SceneVariant v, String trackingKey) {
+    final pool = <String>[];
+    for (final o in repo.scenes) {
+      if (o.id == s.id) continue;
+      pool..add(o.formal.cn)..add(o.casual.cn);
+    }
+    final ds = _pickDistractors(v.cn, pool, 2);
+    return _choice(
+      id: '${s.id}:listen:$trackingKey:${_rng.nextInt(1 << 30)}',
+      kind: ExerciseKind.listening,
+      prompt: '听日语，选择最接近的中文意思。',
+      context: v.context,
+      correct: v.cn,
+      distractors: ds,
+      explanation: '原句：${v.jp}\n${v.context} · ${v.label}',
+      trackingKey: trackingKey,
+      audioText: v.jp,
+      hint: '听不清可重复播放；无语音时先看提示中的语境线索。',
+    );
+  }
+
+  List<Exercise> sceneSession(Scene s, {bool compact = false}) {
+    final list = <Exercise>[
+      registerChoice(s),
+      meaningChoice(s, s.formal, s.politeKey),
+      if (!compact) meaningChoice(s, s.casual, s.casualKey),
+      recall(s, s.formal, s.politeKey),
+      if (!compact) recall(s, s.casual, s.casualKey),
+      if (!compact) listening(s, s.formal, s.politeKey),
+    ];
+    list.shuffle(_rng);
+    return list;
+  }
+
+  Exercise kanaExercise(KanaItem k, List<KanaItem> pool) {
+    final toRomaji = _rng.nextBool();
+    if (toRomaji) {
+      final correct = k.romaji;
+      final ds = _pickDistractors(correct, pool.where((x) => x.script == k.script).map((x) => x.romaji).toList(), 3);
+      return _choice(
+        id: '${k.id}:kana:${_rng.nextInt(1 << 30)}',
+        kind: ExerciseKind.kanaToRomaji,
+        prompt: '这个假名怎么读？',
+        jp: k.kana,
+        correct: correct,
+        distractors: ds,
+        explanation: '${k.kana}（${k.scriptName} · ${k.row}）读作 ${k.romaji}',
+        trackingKey: k.id,
+        audioText: k.kana,
+      );
+    } else {
+      final correct = k.kana;
+      final ds = _pickDistractors(correct, pool.where((x) => x.script == k.script).map((x) => x.kana).toList(), 3);
+      return _choice(
+        id: '${k.id}:kanaR:${_rng.nextInt(1 << 30)}',
+        kind: ExerciseKind.romajiToKana,
+        prompt: '「${k.romaji}」对应哪个假名？',
+        correct: correct,
+        distractors: ds,
+        explanation: '${k.romaji} → ${k.kana}（${k.scriptName} · ${k.row}）',
+        trackingKey: k.id,
+        audioText: k.kana,
+      );
+    }
+  }
+
+  List<Exercise> kanaSession(List<KanaItem> items) {
+    final pool = repo.kana.toList();
+    return items.map((k) => kanaExercise(k, pool)).toList()..shuffle(_rng);
+  }
+
+  Exercise wordExercise(WordItem w, List<WordItem> pool) {
+    final typing = _rng.nextBool();
+    if (typing) {
+      return Exercise(
+        id: '${w.id}:typing:${_rng.nextInt(1 << 30)}',
+        kind: ExerciseKind.wordTyping,
+        prompt: '写出「${w.cn}」的假名读音',
+        hint: '汉字：${w.kanji}',
+        answer: w.kana,
+        accepted: [w.kana, w.kanji],
+        explanation: '${w.kanji}（${w.kana}）＝ ${w.cn}',
+        trackingKey: w.id,
+        audioText: w.kana,
+        isInput: true,
+      );
+    }
+    final ds = _pickDistractors(w.cn, pool.map((x) => x.cn).toList(), 2);
+    return _choice(
+      id: '${w.id}:meaning:${_rng.nextInt(1 << 30)}',
+      kind: ExerciseKind.wordMeaning,
+      prompt: '「${w.kanji}」的意思是？',
+      jp: w.kanji,
+      correct: w.cn,
+      distractors: ds,
+      explanation: '${w.kanji}（${w.kana}）＝ ${w.cn}',
+      trackingKey: w.id,
+      audioText: w.kanji,
+    );
+  }
+
+  List<Exercise> wordSession(List<WordItem> items) {
+    final pool = repo.words.toList();
+    return items.map((w) => wordExercise(w, pool)).toList()..shuffle(_rng);
+  }
+
+  List<Exercise> reviewSession(AppState state, {int limit = 12, bool onlyDue = false}) {
+    final keys = <String>[];
+    for (final k in state.dueItems) {
+      if (keys.length >= limit) break;
+      keys.add(k);
+    }
+    if (!onlyDue) {
+      for (final k in state.weakestItems(limit * 2)) {
+        if (keys.length >= limit) break;
+        if (!keys.contains(k)) keys.add(k);
+      }
+    }
+    final out = <Exercise>[];
+    for (final key in keys) {
+      final e = exerciseForKey(key);
+      if (e != null) out.add(e);
+    }
+    return out;
+  }
+
+  Exercise? exerciseForKey(String key) {
+    if (key.startsWith('scene:')) {
+      final parts = key.split(':');
+      if (parts.length < 4) return null;
+      final sid = parts.sublist(0, 3).join(':');
+      final s = repo.sceneById(sid);
+      if (s == null) return null;
+      final formal = parts.last == 'p';
+      final v = formal ? s.formal : s.casual;
+      final tracked = formal ? s.politeKey : s.casualKey;
+      return _rng.nextBool() ? meaningChoice(s, v, tracked) : recall(s, v, tracked);
+    }
+    if (key.startsWith('kana:')) {
+      final k = repo.kanaById(key);
+      if (k == null) return null;
+      return kanaExercise(k, repo.kana);
+    }
+    if (key.startsWith('word:')) {
+      final w = repo.wordById(key);
+      if (w == null) return null;
+      return wordExercise(w, repo.words);
+    }
+    return null;
+  }
+
+  List<Exercise> sessionForTask(DailyTask task, AppState state) {
+    switch (task.kind) {
+      case 'review':
+        return reviewSession(state, limit: task.count);
+      case 'scenes':
+        final scenes = state.nextNewScenes(task.count);
+        final out = <Exercise>[];
+        for (final s in scenes) {
+          out.addAll(sceneSession(s, compact: true));
+        }
+        return out;
+      case 'kana':
+        return kanaSession(state.pickKana(task.count));
+      case 'words':
+        return wordSession(state.pickWords(task.count));
+      case 'mixed':
+        return mixedSession(state, task.count);
+      default:
+        return [];
+    }
+  }
+
+  List<Exercise> listeningSession(int count) {
+    final pool = repo.scenes.toList()..shuffle(_rng);
+    return pool.take(count).map((s) {
+      final formal = _rng.nextBool();
+      final v = formal ? s.formal : s.casual;
+      return listening(s, v, formal ? s.politeKey : s.casualKey);
+    }).toList();
+  }
+
+  List<Exercise> registerSession(int count) {
+    final pool = repo.scenes.toList()..shuffle(_rng);
+    return pool.take(count).map((s) => registerChoice(s)).toList();
+  }
+
+  List<Exercise> mixedSession(AppState state, int count) {
+    final out = <Exercise>[];
+    final pool = repo.scenes.toList()..shuffle(_rng);
+    var i = 0;
+    while (out.length < count && i < pool.length) {
+      final s = pool[i++];
+      final r = _rng.nextInt(100);
+      if (r < 35) {
+        out.add(registerChoice(s));
+      } else if (r < 65) {
+        final formal = _rng.nextBool();
+        final v = formal ? s.formal : s.casual;
+        out.add(meaningChoice(s, v, formal ? s.politeKey : s.casualKey));
+      } else if (r < 85) {
+        final formal = _rng.nextBool();
+        final v = formal ? s.formal : s.casual;
+        out.add(recall(s, v, formal ? s.politeKey : s.casualKey));
+      } else {
+        out.add(kanaExercise(repo.kana[_rng.nextInt(repo.kana.length)], repo.kana));
+      }
+    }
+    out.shuffle(_rng);
+    return out;
+  }
+}
+
+extension on String {
+  int get characters => runes.length;
+}

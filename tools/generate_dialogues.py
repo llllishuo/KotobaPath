@@ -1,1 +1,292 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiR2VuZXJhdGUgbXVsdGktdHVybiBzY2VuYXJpbyBkaWFsb2d1ZXMgZm9yIEtvdG9iYVBhdGguIiIiCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCk9VVCA9IFJPT1QgLyAiYXBwIiAvICJhc3NldHMiIC8gImNvbnRlbnQiIC8gImRpYWxvZ3Vlcy5qc29uIgoKCmRlZiB0dXJuKHNwZWFrZXIsIGpwLCBjbiwgY2hvaWNlcyk6CiAgICByZXR1cm4gewogICAgICAgICJzcGVha2VyIjogc3BlYWtlciwgImpwIjoganAsICJjbiI6IGNuLAogICAgICAgICJjaG9pY2VzIjogWwogICAgICAgICAgICB7InRleHQiOiB0LCAiY24iOiBjLCAiY29ycmVjdCI6IG9rLCAiZmVlZGJhY2siOiBmYn0KICAgICAgICAgICAgZm9yICh0LCBjLCBvaywgZmIpIGluIGNob2ljZXMKICAgICAgICBdLAogICAgfQoKCkRJQUxPR1VFUyA9IFsKICAgIHsKICAgICAgICAiaWQiOiAiZGxnX2NhZmUiLCAiZG9tYWluSWQiOiAiZDAxIiwgInRpdGxlIjogIuWSluWVoeW6l+eCueWNleS4juWkluW4piIsICJsZXZlbCI6ICJBMCIsCiAgICAgICAgInN0eWxlIjogIuekvOiyjCDCtyDkuIHlr6fkvZMiLAogICAgICAgICJzY2VuZSI6ICLkvaDotbDov5vkuIDlrrblkpbllaHlupfvvIzmg7Pmiorppa7mlpnmiZPljIXluKbotbDjgILlupflkZjmraPlnKjmjqXlvoXkvaDjgIIiLAogICAgICAgICJ0dXJucyI6IFsKICAgICAgICAgICAgdHVybigi5bqX5ZGYIiwgIuOBhOOCieOBo+OBl+OCg+OBhOOBvuOBm+OAguW6l+WGheOBp+OBiuWPrOOBl+S4iuOBjOOCiuOBp+OBmeOBi+OAgiIsICLmrKLov47lhYnkuLTjgILmgqjlnKjlupfph4znlKjppJDlkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOBhOOBhOOBiOOAgeaMgeOBoeW4sOOCiuOBp+OBiumhmOOBhOOBl+OBvuOBmeOAgiIsICLkuI3vvIzor7fmiZPljIXluKbotbDjgIIiLCBUcnVlLCAi44CM5oyB44Gh5biw44KK44CN5piv5aSW5bim77yM6YWN5ZCI44CM44GK6aGY44GE44GX44G+44GZ44CN56S86LKM6Ieq54S244CCIiksCiAgICAgICAgICAgICAgICAoIuOBhOOBhOOBiOOAgeW6l+WGheOBp+OBiumhmOOBhOOBl+OBvuOBmeOAgiIsICLkuI3vvIzor7flnKjlupfph4zjgIIiLCBGYWxzZSwgIuOAjOW6l+WGheOAjeaYr+WcqOW6l+mHjOWQg++8m+S9oOaDs+WkluW4pu+8jOW6lOivtOOAjOaMgeOBoeW4sOOCiuOAjeOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgdHVybigi5bqX5ZGYIiwgIuOBi+OBl+OBk+OBvuOCiuOBvuOBl+OBn+OAguOBlOazqOaWh+OBr+OBiuaxuuOBvuOCiuOBp+OBmeOBi+OAgiIsICLlpb3nmoTjgILlhrPlrprlpb3ngrnku4DkuYjkuoblkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOCouOCpOOCueOCs+ODvOODkuODvOOCkuS4gOOBpOOBiumhmOOBhOOBl+OBvuOBmeOAgiIsICLor7fnu5nmiJHkuIDmna/lhrDlkpbllaHjgIIiLCBUcnVlLCAi44CM44Cc44KS5LiA44Gk44GK6aGY44GE44GX44G+44GZ44CN5piv54K55Y2V5bi455So56S86LKM5Y+l5byP44CCIiksCiAgICAgICAgICAgICAgICAoIuOCouOCpOOCueOCs+ODvOODkuODvOOBr+OBiuOBhOOBl+OBhOOBp+OBmeOAgiIsICLlhrDlkpbllaHlvojlpb3llp3jgIIiLCBGYWxzZSwgIui/meaYr+WcqOivhOS7t+mlruWTge+8jOS4jeaYr+WcqOeCueWNleOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgdHVybigi5bqX5ZGYIiwgIuOCteOCpOOCuuOBr03jgafjgojjgo3jgZfjgYTjgafjgZnjgYvjgIIiLCAiTSDlj7flj6/ku6XlkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOBr+OBhOOAgU3jgafjgYrpoZjjgYTjgZfjgb7jgZnjgIIiLCAi5aW955qE77yM6K+357uZ5oiRIE0g5Y+344CCIiwgVHJ1ZSwgIuehruiupOinhOagvOeUqOOAjOOAnOOBp+OBiumhmOOBhOOBl+OBvuOBmeOAjeiHqueEtueugOa0geOAgiIpLAogICAgICAgICAgICAgICAgKCLjga/jgYTjgIFN44Gv44Gp44GT44Gn44GZ44GL44CCIiwgIuWlveeahO+8jE0g5Zyo5ZOq6YeM77yfIiwgRmFsc2UsICLov5nmmK/lnKjpl67lnLDngrnvvIzkuI3mmK/lnKjnoa7orqTlsLrlr7jjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuW6l+WRmCIsICLjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgILjgYrkvJroqIjjga80NTDlhobjgafjgZnjgIIiLCAi6LCi6LCi44CC5LiA5YWxIDQ1MCDml6XlhYPjgIIiLCBbCiAgICAgICAgICAgICAgICAoIuOCq+ODvOODieOBp+OBiumhmOOBhOOBl+OBvuOBmeOAgiIsICLor7fliLfljaHjgIIiLCBUcnVlLCAi6K+05piO5pSv5LuY5pa55byP55So44CM44Cc44Gn44GK6aGY44GE44GX44G+44GZ44CN44CCIiksCiAgICAgICAgICAgICAgICAoIuOCq+ODvOODieOBjOWlveOBjeOBp+OBmeOAgiIsICLmiJHllpzmrKLljaHjgIIiLCBGYWxzZSwgIui/meaYr+ihqOi+vuWWnOWlve+8jOS4jeaYr+mAieaLqeaUr+S7mOaWueW8j+OAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICBdLAogICAgfSwKICAgIHsKICAgICAgICAiaWQiOiAiZGxnX2FsbGVyZ3kiLCAiZG9tYWluSWQiOiAiZDAxIiwgInRpdGxlIjogIumkkOWOheivtOaYjumjn+eJqei/h+aVjyIsICJsZXZlbCI6ICJBMSIsCiAgICAgICAgInN0eWxlIjogIuekvOiyjCDCtyDmlazor60v6KyZ6K2y6KqeIiwKICAgICAgICAic2NlbmUiOiAi5L2g5Zyo6aSQ5Y6F54K56aSQ77yM6ZyA6KaB5ZGK6K+J5bqX5ZGY6Ieq5bex5a+56bih6JuL6L+H5pWP77yM5bm26K+35a+55pa55o6o6I2Q6I+c5ZOB44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIuW6l+WRmCIsICLjgZTms6jmlofjga/jgYrmsbrjgb7jgorjgafjgZnjgYvjgIIiLCAi5oKo5Yaz5a6a5aW954K55LuA5LmI5LqG5ZCX77yfIiwgWwogICAgICAgICAgICAgICAgKCLjgZnjgb/jgb7jgZvjgpPjgIHljbXjga7jgqLjg6zjg6vjgq7jg7zjgYzjgYLjgorjgb7jgZnjgIIiLCAi5LiN5aW95oSP5oCd77yM5oiR5a+56bih6JuL6L+H5pWP44CCIiwgVHJ1ZSwgIuWFiOivtOi/h+aVj+S/oeaBr++8jOavlOebtOaOpeeCueiPnOabtOmHjeimgeOAgiIpLAogICAgICAgICAgICAgICAgKCLljbXjga/jgYrjgYTjgZfjgYTjgafjgZnjga3jgIIiLCAi6bih6JuL5b6I5aW95ZCD5ZGi44CCIiwgRmFsc2UsICLov5nmmK/pl7LogYrvvJvov4fmlY/kv6Hmga/msqHmnInkvKDovr7lh7rljrvjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuW6l+WRmCIsICLmib/nn6XjgZfjgb7jgZfjgZ/jgILljbXjgpLkvb/jgo/jgarjgYTmlpnnkIbjgpLjgZTmoYjlhoXjgafjgY3jgb7jgZnjgIIiLCAi5piO55m95LqG44CC5oiR5Li65oKo5LuL57uN5LiN5L2/55So6bih6JuL55qE6I+c44CCIiwgWwogICAgICAgICAgICAgICAgKCLjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgILjgYrjgZnjgZnjgoHjga/jgYLjgorjgb7jgZnjgYvjgIIiLCAi6LCi6LCi44CC5pyJ5o6o6I2Q55qE5ZCX77yfIiwgVHJ1ZSwgIuWFiOaEn+iwou+8jOWGjeivt+axguaOqOiNkO+8jOekvOiyjOiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLlpKfkuIjlpKvjgafjgZnjgIHljbXjgpLjgY/jgaDjgZXjgYTjgIIiLCAi5rKh5YWz57O777yM6K+357uZ5oiR6bih6JuL44CCIiwgRmFsc2UsICLlkozliJrmiY3nmoTov4fmlY/or7TmmI7nn5vnm77vvIzlupflkZjkvJrlm7Dmg5HjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuW6l+WRmCIsICLjgZPjgaHjgonjga7jgrXjg6njg4Djga/jgYTjgYvjgYzjgafjgZnjgYvjgIIiLCAi6L+Z6L6555qE5rKZ5ouJ5oCO5LmI5qC377yfIiwgWwogICAgICAgICAgICAgICAgKCLjgafjga/jgIHjgZ3jgozjgpLkuIDjgaTjgYrpoZjjgYTjgZfjgb7jgZnjgIIiLCAi6YKj5LmI77yM6K+357uZ5oiR5LiA5Lu96YKj5Liq44CCIiwgVHJ1ZSwgIuaOpeWPl+aOqOiNkOW5tuS4i+WNle+8muOAjOOBneOCjOOCkuS4gOOBpOOBiumhmOOBhOOBl+OBvuOBmeOAjeOAgiIpLAogICAgICAgICAgICAgICAgKCLjgZ3jgozjga/lq4zjgYTjgafjgZnjgIIiLCAi5oiR6K6o5Y6M6YKj5Liq44CCIiwgRmFsc2UsICLljbPkvb/kuI3mg7PlkIPvvIzkuZ/lj6/ku6Xor7TjgIzliKXjga7jgoLjga7jgpLjgYrpoZjjgYTjgZfjgb7jgZnjgI3vvJvnm7TmjqXor7TorqjljozlpKrnlJ/noazjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgXSwKICAgIH0sCiAgICB7CiAgICAgICAgImlkIjogImRsZ19waGFybWFjeSIsICJkb21haW5JZCI6ICJkMDUiLCAidGl0bGUiOiAi6I2v5bqX6K+05piO55eH54q25LiO55So6I2vIiwgImxldmVsIjogIkExIiwKICAgICAgICAic3R5bGUiOiAi56S86LKMIMK3IOS4geWvp+S9kyIsCiAgICAgICAgInNjZW5lIjogIuS9oOaEn+WGkuS6hu+8jOadpeWIsOiNr+W6l+WQkeiNr+WJguW4iOivtOaYjueXh+eKtuW5tuehruiupOeUqOiNr+aWueazleOAgiIsCiAgICAgICAgInR1cm5zIjogWwogICAgICAgICAgICB0dXJuKCLoja/liYLluIgiLCAi44Gp44Gu44KI44GG44Gq55eH54q244Gn44GZ44GL44CCIiwgIuaYr+S7gOS5iOagt+eahOeXh+eKtuWRou+8nyIsIFsKICAgICAgICAgICAgICAgICgi54ax44Go5ZKz44GM44GC44KK44G+44GZ44CCIiwgIuaIkeWPkeeDp+OAgeWSs+WXveOAgiIsIFRydWUsICLnlKjjgIzjgIfjgIfjgYzjgYLjgorjgb7jgZnjgI3pmYjov7Dnl4fnirbnroDmtIHmuIXmpZrjgIIiKSwKICAgICAgICAgICAgICAgICgi6Jas44GM5aW944GN44Gn44GZ44CCIiwgIuaIkeWWnOasouiNr+OAgiIsIEZhbHNlLCAi6I2v5YmC5biI6Zeu55eH54q277yM5LiN5piv6Zeu5Zac5aW944CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgICAgICB0dXJuKCLoja/liYLluIgiLCAi44GT44Gu6Jas44Gv6aOf5b6M44Gr6aOy44KT44Gn44GP44Gg44GV44GE44CCIiwgIui/meS4quiNr+ivt+WcqOmlreWQjuacjeeUqOOAgiIsIFsKICAgICAgICAgICAgICAgICgi6aOf5b6M44Gr6aOy44KB44Gw44GE44GE44Gn44GZ44GL44CCIiwgIumlreWQjuacjeeUqOWwseWPr+S7peWQl++8nyIsIFRydWUsICLnoa7orqTljLvlmLHnlKjjgIzjgJzjgbDjgYTjgYTjgafjgZnjgYvjgI3jgIIiKSwKICAgICAgICAgICAgICAgICgi6aOf5YmN44Gr6aOy44G/44G+44GZ44CCIiwgIuaIkeWcqOmlreWJjeWWneOAgiIsIEZhbHNlLCAi6I2v5YmC5biI6K+055qE5piv44CM6aOf5b6M44CN77yM5pOF6Ieq5pS55oiQ6aWt5YmN5LiN5YeG56Gu44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgICAgICB0dXJuKCLoja/liYLluIgiLCAi44Gv44GE44CB6aOf5b6MMzDliIbku6XlhoXjgavjgYrpoZjjgYTjgZfjgb7jgZnjgILolqzjga7jgqLjg6zjg6vjgq7jg7zjga/jgYLjgorjgb7jgZnjgYvjgIIiLCAi5piv55qE77yM6K+35Zyo6aWt5ZCOIDMwIOWIhumSn+WGheacjeeUqOOAguacieiNr+eJqei/h+aVj+WQl++8nyIsIFsKICAgICAgICAgICAgICAgICgi6Jas44Gu44Ki44Os44Or44Ku44O844Gv44GC44KK44G+44Gb44KT44CCIiwgIuayoeacieiNr+eJqei/h+aVj+OAgiIsIFRydWUsICLljLvnlpflnLrmma/opoHmmI7noa7lm57nrZTov4fmlY/lj7LjgIIiKSwKICAgICAgICAgICAgICAgICgi44Ki44Os44Or44Ku44O844GM5aSn5aW944GN44Gn44GZ44CCIiwgIuaIkeW+iOWWnOasoui/h+aVj+OAgiIsIEZhbHNlLCAi562U6Z2e5omA6Zeu77yM5Lmf5a655piT6K6p6I2v5YmC5biI6K+v6Kej44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgIF0sCiAgICB9LAogICAgewogICAgICAgICJpZCI6ICJkbGdfaG90ZWwiLCAiZG9tYWluSWQiOiAiZDA0IiwgInRpdGxlIjogIumFkuW6l+WFpeS9j+S4juihjOadjuWvhOWtmCIsICJsZXZlbCI6ICJBMSIsCiAgICAgICAgInN0eWxlIjogIuekvOiyjCDCtyDmlazor60v6KyZ6K2y6KqeIiwKICAgICAgICAic2NlbmUiOiAi5L2g5Yiw6L6+6YWS5bqX5YmN5Y+w77yM5Yqe55CG5YWl5L2P5bm26K+i6Zeu6IO95ZCm5YWI5a+E5a2Y6KGM5p2O44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIuWJjeWPsCIsICLjgYTjgonjgaPjgZfjgoPjgYTjgb7jgZvjgILjg4Hjgqfjg4Pjgq/jgqTjg7PjgafjgZnjgYvjgIIiLCAi5qyi6L+O5YWJ5Li044CC5piv5Yqe55CG5YWl5L2P5ZCX77yfIiwgWwogICAgICAgICAgICAgICAgKCLjga/jgYTjgIHjg4Hjgqfjg4Pjgq/jgqTjg7PjgpLjgYrpoZjjgYTjgZfjgb7jgZnjgIIiLCAi5piv55qE77yM6K+35Yqe55CG5YWl5L2P44CCIiwgVHJ1ZSwgIuWvueWJjeWPsOeUqOOAjOOBiumhmOOBhOOBl+OBvuOBmeOAjeekvOiyjOiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLjgYTjgYTjgYjjgIHjg4Hjgqfjg4Pjgq/jgqLjgqbjg4jjgafjgZnjgIIiLCAi5LiN77yM5piv6YCA5oi/44CCIiwgRmFsc2UsICLkvaDliJrliLDovr7lubbluKbnnYDooYzmnY7vvIzlupTor6XmmK/lhaXkvY/jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWJjeWPsCIsICLjgYrlkI3liY3jgajjg5Hjgrnjg53jg7zjg4jjgpLjgYrpoZjjgYTjgZfjgb7jgZnjgIIiLCAi6K+35ZGK55+l5aeT5ZCN5bm25Ye656S65oqk54Wn44CCIiwgWwogICAgICAgICAgICAgICAgKCLjga/jgYTjgIHjgZPjgaHjgonjgafjgZnjgIIiLCAi5aW955qE77yM5Zyo6L+Z6YeM44CCIiwgVHJ1ZSwgIumAkuS6pOivgeS7tuaXtuivtOOAjOOBk+OBoeOCieOBp+OBmeOAjeeugOa0geekvOiyjOOAgiIpLAogICAgICAgICAgICAgICAgKCLlkI3liY3jga/jgYLjgorjgb7jgZvjgpPjgIIiLCAi5oiR5rKh5pyJ5ZCN5a2X44CCIiwgRmFsc2UsICLnrZTpnZ7miYDpl67vvJvmiqTnhafkuIrkuZ/mnInlp5PlkI3jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWJjeWPsCIsICLjgYrojbfnianjgpLlhYjjgavpoJDjgYvjgorjgb7jgZfjgofjgYbjgYvjgIIiLCAi6KaB5oiR5YWI5biu5oKo5a+E5a2Y6KGM5p2O5ZCX77yfIiwgWwogICAgICAgICAgICAgICAgKCLjga/jgYTjgIHjgYrpoZjjgYTjgZfjgb7jgZnjgIIiLCAi5aW955qE77yM6bq754Om5oKo5LqG44CCIiwgVHJ1ZSwgIuaOpeWPl+acjeWKoeeUqOOAjOOBiumhmOOBhOOBl+OBvuOBmeOAjeOAgiIpLAogICAgICAgICAgICAgICAgKCLjgYTjgYTjgYjjgIHojbfnianjga/jgYTjgorjgb7jgZvjgpPjgIIiLCAi5LiN77yM5LiN6ZyA6KaB6KGM5p2O44CCIiwgRmFsc2UsICLooYzmnY7lt7Lnu4/lnKjouqvovrnvvJvmi5Lnu53lr4TlrZjlupTor7TjgIzjgYTjgYTjgYjjgIHlpKfkuIjlpKvjgafjgZnjgI3jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWJjeWPsCIsICLjgYvjgZfjgZPjgb7jgorjgb7jgZfjgZ/jgILjgYrpg6jlsYvjga8z6ZqO44GuMzA15Y+35a6k44Gn44GZ44CCIiwgIuWlveeahOOAguaCqOeahOaIv+mXtOaYryAzIOalvCAzMDUg5Y+344CCIiwgWwogICAgICAgICAgICAgICAgKCLjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgIIiLCAi6LCi6LCi44CCIiwgVHJ1ZSwgIuaOpeWPl+S/oeaBr+W5tuiHtOiwouWNs+WPr+OAgiIpLAogICAgICAgICAgICAgICAgKCLpg6jlsYvjgpLjgY/jgaDjgZXjgYTjgIIiLCAi6K+357uZ5oiR5LiA5Liq5oi/6Ze044CCIiwgRmFsc2UsICLlt7Lnu4/kuLrmgqjlronmjpLlpb3miL/pl7TvvIzov5nmoLfor7TkvJrorqnlr7nmlrnlm7Dmg5HjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgXSwKICAgIH0sCiAgICB7CiAgICAgICAgImlkIjogImRsZ19zdGF0aW9uIiwgImRvbWFpbklkIjogImQwMyIsICJ0aXRsZSI6ICLovabnq5npl67ot6/kuI7mjaLkuZgiLCAibGV2ZWwiOiAiQTEiLAogICAgICAgICJzdHlsZSI6ICLnpLzosowgwrcg5LiB5a+n5L2TIiwKICAgICAgICAic2NlbmUiOiAi5L2g5Zyo6L2m56uZ5oOz55+l6YGT6L+Z6Laf6L2m5piv5ZCm5Yiw5paw5a6/77yM5Lul5Y+K5piv5ZCm6ZyA6KaB5o2i5LmY44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIuermeWRmCIsICLmlrDlrr/pp4XjgafjgZnjgYvjgILjgZPjga7pm7vou4rjga/mlrDlrr/jgavooYzjgY3jgb7jgZnjgojjgIIiLCAi5paw5a6/56uZ5ZCX77yf6L+Z6Laf55S16L2m5Y675paw5a6/5ZOm44CCIiwgWwogICAgICAgICAgICAgICAgKCLjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgILkuZfjgormj5vjgYjjga/lv4XopoHjgafjgZnjgYvjgIIiLCAi6LCi6LCi44CC6ZyA6KaB5o2i5LmY5ZCX77yfIiwgVHJ1ZSwgIuWFiOiHtOiwou+8jOWGjemXruaNouS5mO+8jOekvOiyjOiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLjgYTjgYTjgYjjgIHntZDmp4vjgafjgZnjgIIiLCAi5LiN77yM5LiN55So5LqG44CCIiwgRmFsc2UsICLlr7nmlrnmj5Dkvpvkuobkv6Hmga/vvIznm7TmjqXor7TigJzkuI3nlKjkuobigJ3kvJrmmL7lvpfmi5Lnu53luK7liqnjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuermeWRmCIsICLjgYTjgYTjgYjjgIHjgZPjga7pm7vou4rjga7jgb7jgb7jgaflpKfkuIjlpKvjgafjgZnjgILmrKHjga/mlrDlrr/jgafjgZnjgIIiLCAi5LiN55So77yM5Z2Q6L+Z6Laf6L2m5bCx6KGM44CC5LiL5LiA56uZ5bCx5piv5paw5a6/44CCIiwgWwogICAgICAgICAgICAgICAgKCLkvZXliIbjgY/jgonjgYTjgYvjgYvjgorjgb7jgZnjgYvjgIIiLCAi5aSn5qaC6KaB5aSa5bCR5YiG6ZKf77yfIiwgVHJ1ZSwgIuivoumXruaJgOmcgOaXtumXtOeUqOOAjOS9leWIhuOBj+OCieOBhOOBi+OBi+OCiuOBvuOBmeOBi+OAjeOAgiIpLAogICAgICAgICAgICAgICAgKCLmlrDlrr/jgavjga/ooYzjgY3jgZ/jgY/jgarjgYTjgafjgZnjgIIiLCAi5oiR5LiN5oOz5Y675paw5a6/44CCIiwgRmFsc2UsICLlkozkvaDnmoTnm67nmoTlnLDnn5vnm77jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuermeWRmCIsICLjgaDjgYTjgZ/jgYQxMOWIhuOBp+OBmeOAgiIsICLlpKfnuqYgMTAg5YiG6ZKf44CCIiwgWwogICAgICAgICAgICAgICAgKCLjgo/jgYvjgorjgb7jgZfjgZ/jgILjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgIIiLCAi5piO55m95LqG44CC6LCi6LCi44CCIiwgVHJ1ZSwgIuehruiupOeQhuino+W5tuiHtOiwouOAgiIpLAogICAgICAgICAgICAgICAgKCIxMOWIhuOBj+OBoOOBleOBhOOAgiIsICLor7fnu5nmiJEgMTAg5YiG6ZKf44CCIiwgRmFsc2UsICLov5nmmK/lnKjntKLopoHml7bpl7TvvIzkuI3mmK/noa7orqTmiYDpnIDml7bpl7TjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgXSwKICAgIH0sCiAgICB7CiAgICAgICAgImlkIjogImRsZ193b3JrX3JlcXVlc3QiLCAiZG9tYWluSWQiOiAiZDIxIiwgInRpdGxlIjogIuivt+mDqOmVv+ehruiupOi1hOaWmSIsICJsZXZlbCI6ICJBMiIsCiAgICAgICAgInN0eWxlIjogIuaVrOivrSDCtyDlsIrmlazoqp4v6KyZ6K2y6Kqe4oWgIiwKICAgICAgICAic2NlbmUiOiAi5Lya6K6u5YmN77yM6YOo6ZW/6K+i6Zeu6LWE5paZ5piv5ZCm5YeG5aSH5aW944CC5L2g6ZyA6KaB6K+05piO6LWE5paZ5bey5pW055CG77yM5bm256S86LKM6K+35rGC56Gu6K6k44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIumDqOmVvyIsICLlsbHnlLDjgZXjgpPjgIHos4fmlpnjga/mupblgpnjgafjgY3jgb7jgZfjgZ/jgYvjgIIiLCAi5bGx55Sw77yM6LWE5paZ5YeG5aSH5aW95LqG5ZCX77yfIiwgWwogICAgICAgICAgICAgICAgKCLjga/jgYTjgIHjgZPjgaHjgonjgavjgb7jgajjgoHjgb7jgZfjgZ/jgILjgZTnorroqo3jgYTjgZ/jgaDjgZHjgb7jgZnjgYvjgIIiLCAi5piv55qE77yM5pW055CG5Zyo6L+Z6YeM5LqG44CC6IO96K+35oKo56Gu6K6k5ZCX77yfIiwgVHJ1ZSwgIuOAjOOBlOeiuuiqjeOBhOOBn+OBoOOBkeOBvuOBmeOBi+OAjeaYr+W4uOingeeahOismeitsuiqnuKFoOivt+axguOAgiIpLAogICAgICAgICAgICAgICAgKCLjga/jgYTjgIHos4fmlpnjga/jgafjgY3jgZ/jgILopovjgabjgY/jgozjgovvvJ8iLCAi5piv55qE77yM5YGa5aW95LqG44CC5biu5oiR55yL55yL77yfIiwgRmFsc2UsICLlr7npg6jplb/nlKjmma7pgJrkvZPlkozjgIzopovjgabjgY/jgozjgovvvJ/jgI3ov4fkuo7pmo/mhI/jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIumDqOmVvyIsICLjgYLjgorjgYzjgajjgYbjgILkvJrorbDjga7liY3jgavnm67jgpLpgJrjgZfjgabjgYrjgY/jgojjgIIiLCAi6LCi6LCi44CC5Lya6K6u5YmN5oiR5Lya6L+H55uu44CCIiwgWwogICAgICAgICAgICAgICAgKCLmgZDjgozlhaXjgorjgb7jgZnjgILjgYrlv5njgZfjgYTjgajjgZPjgo3jgZnjgb/jgb7jgZvjgpPjgIIiLCAi5LiN5aW95oSP5oCd44CC5oKo5b+Z6L+Y5omT5omw5oKo44CCIiwgVHJ1ZSwgIueUqOOAjOaBkOOCjOWFpeOCiuOBvuOBmeOAjeOAjOOBiuW/meOBl+OBhOOBqOOBk+OCjeOAjeihqOi+vuWvuei0n+aLheeahOiAg+iZkeOAgiIpLAogICAgICAgICAgICAgICAgKCLlvZPnhLbjgafjgZnjgILml6njgY/opovjgabjgY/jgaDjgZXjgYTjgIIiLCAi5b2T54S244CC6K+35b+r54K555yL44CCIiwgRmFsc2UsICLov5nmmK/lnKjlgqzkv4PkuIrnuqfvvIzor63msJTkuI3miJDkvZPnu5/jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIumDqOmVvyIsICLjgZPjga7pg6jliIbjga/lsJHjgZfoqqzmmI7jgYzlv4XopoHjgaDjga3jgIIxNeWIhuW+jOOBq+mDqOWxi+OBq+adpeOCieOCjOOBvuOBmeOBi+OAgiIsICLov5npg6jliIbpnIDopoHnqI3lvq7or7TmmI7kuIDkuIvjgIIxNSDliIbpkp/lkI7og73mnaXmiJHmiL/pl7TlkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOBr+OBhOOAgTE15YiG5b6M44Gr5Ly644GE44G+44GZ44CCIiwgIuWlveeahO+8jDE1IOWIhumSn+WQjuaIkeWOu+aLnOiuv+OAgiIsIFRydWUsICLljrvkuIrnuqfpgqPph4znlKjorJnorbLoqp7ihaDjgIzkvLrjgYTjgb7jgZnjgI3jgIIiKSwKICAgICAgICAgICAgICAgICgi44Gv44GE44CBMTXliIblvozjgavooYzjgaPjgabjgY/jgaDjgZXjgYTjgIIiLCAi5aW955qE77yM6K+3IDE1IOWIhumSn+WQjuWOu+OAgiIsIEZhbHNlLCAi44CM6KGM44Gj44Gm44GP44Gg44GV44GE44CN5piv5Zyo5ZG95Luk5a+55pa55Y6777yM5pa55ZCR5a6M5YWo5Y+N5LqG44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgIF0sCiAgICB9LAogICAgewogICAgICAgICJpZCI6ICJkbGdfd29ya19yZWZ1c2UiLCAiZG9tYWluSWQiOiAiZDIxIiwgInRpdGxlIjogIuaLkue7neS4tOaXtuWnlOaJmOW5tuWVhumHj+aXtumXtCIsICJsZXZlbCI6ICJBMiIsCiAgICAgICAgInN0eWxlIjogIuekvOiyjCDCtyDmlazor60v57ep5ZKM6KGo54++IiwKICAgICAgICAic2NlbmUiOiAi5ZCM5YOa5Li05pe26K+35L2g5biu5b+Z5YGa6LWE5paZ77yM5L2G5L2g5LuK5aSp5bey5pyJ5oiq5q2i5Lu75Yqh44CC5L2g6ZyA6KaB5ouS57ud77yM5bm25ZKM5a+55pa55ZWG6YeP5pu/5Luj5pe26Ze044CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIuWQjOS6iyIsICLmgqrjgYTjgpPjgaDjgZHjganjgIHku4rml6Xjga7kvJrorbDos4fmlpnjgpLkvZzjgaPjgabjgoLjgonjgYjjgovvvJ8iLCAi5LiN5aW95oSP5oCd77yM5LuK5aSp55qE5Lya6K6u6LWE5paZ6IO95biu5oiR5YGa5ZCX77yfIiwgWwogICAgICAgICAgICAgICAgKCLnlLPjgZfoqLPjgYLjgorjgb7jgZvjgpPjgYzjgIHku4rml6Xjga/liKXjga7nt6DjgoHliIfjgorjgYzjgYLjgorjgb7jgZfjgabjgIIiLCAi5b6I5oqx5q2J77yM5LuK5aSp6L+Y5pyJ5Yir55qE5oiq5q2i5Lu75Yqh44CCIiwgVHJ1ZSwgIuWFiOmBk+atie+8jOWGjeivtOaYjuWOn+WboO+8jOaLkue7neabtOiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLnhKHnkIbjgIIiLCAi5LiN6KGM44CCIiwgRmFsc2UsICLmnIvlj4vpl7TkuZ/lq4znlJ/noazvvJvlr7nlkIzkuovmm7TkuI3lkIjpgILjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWQjOS6iyIsICLjgZ3jgYbjgYvjgILjgZjjgoPjgYLjgIHmmI7ml6Xjga7mnJ3jgb7jgafjgafjgoLlpKfkuIjlpKvvvJ8iLCAi6L+Z5qC35ZWK44CC6YKj5piO5aSp5pep5LiK5LmL5YmN5Lmf5Y+v5Lul77yfIiwgWwogICAgICAgICAgICAgICAgKCLmmI7ml6Xjga7mnJ3jgarjgonlr77lv5zjgafjgY3jgb7jgZnjgIIiLCAi5aaC5p6c5piv5piO5aSp5pep5LiK77yM5oiR5Y+v5Lul5aSE55CG44CCIiwgVHJ1ZSwgIue7meWHuuWPr+ihjOadoeS7tu+8jOino+WGs+mXrumimOOAgiIpLAogICAgICAgICAgICAgICAgKCLmmI7ml6XjgoLntbblr77nhKHnkIbjgafjgZnjgIIiLCAi5piO5aSp5Lmf57ud5a+55LiN6KGM44CCIiwgRmFsc2UsICLmi5Lnu53lj6/ku6XvvIzkvYblr7nmlrnlt7Lmj5Dlh7rmm7/ku6PmlrnmoYjvvIznm7TmjqXor7Tnu53lr7nkuI3ooYzkvJrmmL7lvpfkuI3lkIjkvZzjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWQjOS6iyIsICLjgYLjgorjgYzjgajjgYbjgIHliqnjgYvjgovjgojjgIIiLCAi6LCi6LCi77yM5biu5aSn5b+Z5LqG44CCIiwgWwogICAgICAgICAgICAgICAgKCLjgYTjgYjjgYTjgYjjgIHjgZPjgaHjgonjgZPjgZ3jgIIiLCAi5ZOq6YeM5ZOq6YeM77yM5b285q2k5b285q2k44CCIiwgVHJ1ZSwgIuWQjOS6i+mXtOekvOiyjOWbnuW6lOOAgiIpLAogICAgICAgICAgICAgICAgKCLjgZ3jgYbjgafjgZnjgYvjgILkvr/liKnjgafjgZnjga3jgIIiLCAi5piv5ZCX44CC55yf5pa55L6/5ZGi44CCIiwgRmFsc2UsICLnrZTpnZ7miYDpl67vvIzkuZ/kuI3lg4/lnKjlm57lupTmhJ/osKLjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgXSwKICAgIH0sCiAgICB7CiAgICAgICAgImlkIjogImRsZ19yZXBhaXIiLCAiZG9tYWluSWQiOiAiZDA2IiwgInRpdGxlIjogIuenn+aIv+aKpeS/ru+8muWOqOaIv+awtOeuoSIsICJsZXZlbCI6ICJBMSIsCiAgICAgICAgInN0eWxlIjogIuekvOiyjCDCtyDkuIHlr6fkvZMiLAogICAgICAgICJzY2VuZSI6ICLkvaDlj5HnjrDljqjmiL/msLTnrqHlhbPkuI3kuIrvvIzmiZPnlLXor53nu5nnrqHnkIblhazlj7jor7TmmI7mlYXpmpzlubbnuqblrprnu7Tkv67ml7bpl7TjgIIiLAogICAgICAgICJ0dXJucyI6IFsKICAgICAgICAgICAgdHVybigi566h55CG5YWs5Y+4IiwgIuOCguOBl+OCguOBl+OAgeeuoeeQhuS8muekvuOBruS9kOiXpOOBp+OBmeOAgiIsICLlloLvvIzmiJHmmK/nrqHnkIblhazlj7jnmoTkvZDol6TjgIIiLCBbCiAgICAgICAgICAgICAgICAoIuOBiuS4luipseOBq+OBquOBo+OBpuOBiuOCiuOBvuOBmeOAguWPsOaJgOOBruawtOmBk+OBjOatouOBvuOCieOBquOBhOOBruOBp+OBmeOBjOOAgiIsICLmib/okpnlhbPnhafjgILljqjmiL/nmoTmsLTnrqHlhbPkuI3kuIrjgIIiLCBUcnVlLCAi5oql5L+u5YWI6K+05pWF6Zqc5L2N572u5ZKM546w6LGh77yM55So44CM44Cc44Gu44Gn44GZ44GM44CN5byV5Ye66K+35rGC44CCIiksCiAgICAgICAgICAgICAgICAoIuOCguOBl+OCguOBl+OAgeawtOmBk+WjiuOCjOOBpuOCi+OCiOOAguS7iuOBmeOBkOebtOOBl+OBpuOAgiIsICLlloLvvIzmsLTnrqHlnY/kuobjgILnjrDlnKjpqazkuIrmnaXkv67jgIIiLCBGYWxzZSwgIuWvueeuoeeQhuWFrOWPuOeUqOWRveS7pOW9oumdnuW4uOWkseekvOOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgdHVybigi566h55CG5YWs5Y+4IiwgIuawtOa8j+OCjOOBr+OBguOCiuOBvuOBmeOBi+OAgiIsICLmnInmvI/msLTlkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOBhOOBhOOBiOOAgeawtOOBr+WHuuOCi+OBruOBp+OBmeOBjOOAgeWFqOeEtuatouOBvuOCiuOBvuOBm+OCk+OAgiIsICLmsqHmnInmvI/msLTvvIzkvYbmsLTkuIDnm7TlhbPkuI3kuIrjgIIiLCBUcnVlLCAi5YeG56Gu6K+05piO4oCc5rKh5pyJ5ryP5rC044CB5Y+q5piv5YWz5LiN5LiK4oCd44CCIiksCiAgICAgICAgICAgICAgICAoIuOBhOOBhOOBiOOAgeawtOOBr+OBguOCiuOBvuOBm+OCk+OAgiIsICLkuI3vvIzmsqHmnInmsLTjgIIiLCBGYWxzZSwgIui/meWSjOKAnOawtOWFs+S4jeS4iuKAneefm+ebvuOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgdHVybigi566h55CG5YWs5Y+4IiwgIuOBp+OBr+OAgeaYjuaXpeOBruWNiOWJjeS4reOBq+S8uuOBo+OBpuOCguWkp+S4iOWkq+OBp+OBmeOBi+OAgiIsICLpgqPkuYjvvIzmmI7lpKnkuIrljYjov4fljrvlj6/ku6XlkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOBr+OBhOOAgeWkp+S4iOWkq+OBp+OBmeOAguOBiuW+heOBoeOBl+OBpuOBiuOCiuOBvuOBmeOAgiIsICLlpb3nmoTvvIzmsqHpl67popjjgILmiJHnrYnmgqjjgIIiLCBUcnVlLCAi5o6l5Y+X5a6J5o6S5bm256S86LKM5Zue5bqU44CCIiksCiAgICAgICAgICAgICAgICAoIuOBhOOBhOOBiOOAgeawtOOBr+WHuuOBvuOBmeOAgiIsICLkuI3vvIzmsLTkvJrlh7rmnaXjgIIiLCBGYWxzZSwgIuetlOmdnuaJgOmXru+8m+WvueaWueaYr+WcqOe6puaXtumXtOOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICBdLAogICAgfSwKICAgIHsKICAgICAgICAiaWQiOiAiZGxnX3dlZWtlbmRfZnJpZW5kIiwgImRvbWFpbklkIjogImQxMiIsICJ0aXRsZSI6ICLmnIvlj4vnuqblkajmnKvnnIvnlLXlvbEiLCAibGV2ZWwiOiAiQTEiLAogICAgICAgICJzdHlsZSI6ICLmma7pgJogwrcg44GP44Gg44GR44Gf6Kmx44GX6KiA6JGJIiwKICAgICAgICAic2NlbmUiOiAi5aW95pyL5Y+L5Y+R5raI5oGv57qm5L2g5ZGo5pyr55yL55S15b2x44CC5L2g5Lus5YWz57O75Lqy6L+R77yM5L2/55So5pmu6YCa5L2T6IGK5aSp44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIuaci+WPiyIsICLjga3jgYjjgIHku4rpgLHmnKvjgbLjgb7vvJ8iLCAi5Zi/77yM6L+Z5ZGo5pyr5pyJ56m65ZCX77yfIiwgWwogICAgICAgICAgICAgICAgKCLjgbLjgb7jgaDjgZHjganjgIHkvZXjgZnjgovjga7vvJ8iLCAi5pyJ56m65ZWK77yM5YGa5LuA5LmI77yfIiwgVHJ1ZSwgIuaci+WPi+mXtOaZrumAmuS9k+OAjOOBsuOBvuOBoOOBkeOBqeOAgeS9leOBmeOCi+OBru+8n+OAjeiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLjgYTjgYTjgYjjgIHntZDmp4vjgafjgZnjgIIiLCAi5LiN77yM5LiN55So5LqG44CCIiwgRmFsc2UsICLlr7nlpb3mnIvlj4vor7TjgIzntZDmp4vjgafjgZnjgI3lpKrmraPlvI/vvIzkvJrmmL7lvpfnlo/ov5zjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuaci+WPiyIsICLmmKDnlLvjgpLopovjgavooYzjgYvjgarjgYTvvJ8iLCAi6KaB5LiN6KaB5Y6755yL55S15b2x77yfIiwgWwogICAgICAgICAgICAgICAgKCLjgYTjgYTjga3jgIHkuIDnt5LjgavooYzjgZPjgYbjgojjgIIiLCAi5aW95ZWK77yM5LiA6LW35Y675ZCn44CCIiwgVHJ1ZSwgIueUqOOAjOOBhOOBhOOBreOAjeOAjOihjOOBk+OBhuOCiOOAjeeDreaDheWbnuW6lOOAgiIpLAogICAgICAgICAgICAgICAgKCLmmKDnlLvppKjjga/jgYLjgorjgb7jgZvjgpPjgIIiLCAi5rKh5pyJ55S15b2x6Zmi44CCIiwgRmFsc2UsICLov5nlj6XmnKzouqvkuI3oh6rnhLbvvIzkuZ/msqHmnInlm57lupTpgoDor7fjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuaci+WPiyIsICLjgZjjgoPjgYLjgIHlnJ/mm5zml6Xjga7ljYjlvozjga/jganjgYbvvJ8iLCAi6YKj5ZGo5YWt5LiL5Y2I5oCO5LmI5qC377yfIiwgWwogICAgICAgICAgICAgICAgKCLlnJ/mm5zml6XjgarjgonlpKfkuIjlpKvjgILkvZXmmYLjgavjgZnjgovvvJ8iLCAi5ZGo5YWt55qE6K+d5Y+v5Lul44CC5Yeg54K577yfIiwgVHJ1ZSwgIuaZrumAmuS9k+ehruiupOaXtumXtOW+iOiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLlnJ/mm5zml6Xjga/lq4zjgYTjgafjgZnjgIIiLCAi5oiR6K6o5Y6M5ZGo5YWt44CCIiwgRmFsc2UsICLnrZTpnZ7miYDpl67vvIzkuZ/kvJrorqnmnIvlj4vlsLTlsKzvvJvkuI3mg7Pljrvlj6/ku6Xor7TjgIzjgZTjgoHjgpPjgIHjgZ3jga7ml6Xjga/nhKHnkIbjgI3jgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgXSwKICAgIH0sCiAgICB7CiAgICAgICAgImlkIjogImRsZ19mYW1pbHlfZGlubmVyIiwgImRvbWFpbklkIjogImQxMSIsICJ0aXRsZSI6ICLlrrbkurrmmZrppJDkuI7mlLbmi74iLCAibGV2ZWwiOiAiQTAiLAogICAgICAgICJzdHlsZSI6ICLmma7pgJogwrcg5a625peP44Gu5Lya6KmxIiwKICAgICAgICAic2NlbmUiOiAi5aaI5aaI5YGa5aW95pma6aWt5Y+r5L2g5ZCD6aWt77yM5bm25o+Q6YaS5L2g6aWt5ZCO5pS25ou+56KX55uY44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIuWmiOWmiCIsICLjgoLjgYbjgZnjgZDjgZTpo6/jgaDjgojjgILmiYvjgpLmtJfjgaPjgabjgY3jgabjgIIiLCAi6ams5LiK5ZCD6aWt5LqG44CC5Y675rSX5omL5ZCn44CCIiwgWwogICAgICAgICAgICAgICAgKCLjga/jg7zjgYTjgIHku4rooYzjgY/jgIIiLCAi5aW94oCU4oCU546w5Zyo5bCx5Y6744CCIiwgVHJ1ZSwgIuWutuS6uumXtOeUqOOAjOS7iuihjOOBj+OAjeeugOefreiHqueEtuOAgiIpLAogICAgICAgICAgICAgICAgKCLjga/jgYTjgIHpo5/jgbnjgb7jgZvjgpPjgIIiLCAi5aW955qE77yM5oiR5LiN5ZCD44CCIiwgRmFsc2UsICLkvaDlubbmsqHmnInor7TkuI3lkIPvvJvlpojlpojlj6rmmK/lj6vkvaDmtJfmiYvjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWmiOWmiCIsICLku4rml6Xjga/jgqvjg6zjg7zjgavjgZfjgZ/jgojjgIIiLCAi5LuK5aSp5YGa5LqG5ZKW5Zax5ZOm44CCIiwgWwogICAgICAgICAgICAgICAgKCLjgoTjgaPjgZ/jg7zjgIHlpKflpb3jgY3vvIEiLCAi5aSq5qOS5LqG77yM5pyA5Zac5qyi77yBIiwgVHJ1ZSwgIueUqOaEn+WPueihqOi+vuW8gOW/g+OAgiIpLAogICAgICAgICAgICAgICAgKCLjgqvjg6zjg7zjga/jganjgZPjgavjgYLjgorjgb7jgZnjgYvjgIIiLCAi5ZKW5Zax5Zyo5ZOq6YeM77yfIiwgRmFsc2UsICLlpojlpojlt7Lnu4/or7TlgZrlpb3kuobvvIzov5nmoLfpl67kuI3oh6rnhLbjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIuWmiOWmiCIsICLpo5/jgbnntYLjgo/jgaPjgZ/jgonjgYrnmr/jgpLniYfku5jjgZHjgabjga3jgIIiLCAi5ZCD5a6M5ZCO5oqK55uY5a2Q5pS25ou+5LiA5LiL5ZOm44CCIiwgWwogICAgICAgICAgICAgICAgKCLjgYbjgpPjgIHjgo/jgYvjgaPjgZ/jgIIiLCAi5Zev77yM55+l6YGT5LqG44CCIiwgVHJ1ZSwgIueugOefreehruiupOWNs+WPr+OAgiIpLAogICAgICAgICAgICAgICAgKCLniYfku5jjgZHjgarjgYTjgafjgY/jgaDjgZXjgYTjgIIiLCAi6K+35LiN6KaB5pS25ou+44CCIiwgRmFsc2UsICLov5nmmK/lnKjor7flr7nmlrnkuI3opoHmlLbmi77vvIzlkozlpojlpojnmoTopoHmsYLkuI3kuIDoh7TjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgXSwKICAgIH0sCiAgICB7CiAgICAgICAgImlkIjogImRsZ19taXN1bmRlcnN0YW5kaW5nIiwgImRvbWFpbklkIjogImQxOCIsICJ0aXRsZSI6ICLmnIvlj4vpl7Top6Pph4rniL3nuqbor6/kvJoiLCAibGV2ZWwiOiAiQTEiLAogICAgICAgICJzdHlsZSI6ICLmma7pgJogwrcg6LCi572q44Go5ZKM6KejIiwKICAgICAgICAic2NlbmUiOiAi5L2g5pio5aSp552h6L+H5aS077yM5rKh5pyJ6LW057qm44CC5pyL5Y+L562J5LqGIDMwIOWIhumSn++8jOeOsOWcqOadpemXruS9oOOAgiIsCiAgICAgICAgInR1cm5zIjogWwogICAgICAgICAgICB0dXJuKCLmnIvlj4siLCAi5pio5pel44CB5b6F44Gh5ZCI44KP44Gb44Gr5p2l44Gq44GL44Gj44Gf44KI44Gt77yfIiwgIuaYqOWkqeS9oOayoeadpeingemdouWQp++8nyIsIFsKICAgICAgICAgICAgICAgICgi44GZ44GU44GP44GU44KB44KT44CC5a+d5Z2K44GX44Gh44KD44Gj44Gm44CCIiwgIuecn+eahOWvueS4jei1t+OAguaIkeedoei/h+WktOS6huOAgiIsIFRydWUsICLlhYjpgZPmrYnlho3or7TmmI7ljp/lm6DvvIzmma7pgJrkvZPkuZ/kv53mjIHor5rmhI/jgIIiKSwKICAgICAgICAgICAgICAgICgi55+l44KK44G+44Gb44KT44CC6Zai5L+C44Gq44GE44CCIiwgIuaIkeS4jeefpemBk+OAgui3n+aIkeayoeWFs+ezu+OAgiIsIEZhbHNlLCAi6L+Z5piv5o6o5Y246LSj5Lu777yM5Lya6K6p6K+v5Lya5pu05Lil6YeN44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgICAgICB0dXJuKCLmnIvlj4siLCAiMzDliIbjgoLlvoXjgaPjgZ/jgpPjgaDjgojjgIIiLCAi562J5LqG6Laz6LazIDMwIOWIhumSn+WViuOAgiIsIFsKICAgICAgICAgICAgICAgICgi5pys5b2T44Gr55Sz44GX6Kiz44Gq44GE44CC5qyh44Gu44GU6aOv44Gv44GK44GU44KL44Gt44CCIiwgIuecn+eahOW+iOaKseatieOAguS4i+asoeWQg+mlreaIkeivt+OAgiIsIFRydWUsICLmib/orqTlr7nmlrnnmoTnrYnlvoXlubbnu5nlh7rooaXmlZHjgIIiKSwKICAgICAgICAgICAgICAgICgi44Gf44GL44GMMzDliIbjgafjgZfjgofjgIIiLCAi5LiN5bCxIDMwIOWIhumSn+WYm+OAgiIsIEZhbHNlLCAi6L276KeG5a+55pa555qE5pe26Ze077yM5b6I5LiN5bCK6YeN44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgICAgICB0dXJuKCLmnIvlj4siLCAi44G+44GC44CB5p2l44Gq44GL44Gj44Gf55CG55Sx44Gv44KP44GL44Gj44Gf44KI44CCIiwgIuWlveWQp++8jOS9oOayoeadpeeahOeQhueUseaIkeaYjueZveS6huOAgiIsIFsKICAgICAgICAgICAgICAgICgi44GC44KK44GM44Go44GG44CB5LuK5bqm44Gv57W25a++44Gr6KGM44GP44GL44KJ44CCIiwgIuiwouiwou+8jOS4i+asoeaIkeS4gOWumuWOu+OAgiIsIFRydWUsICLmhJ/osKLnkIbop6Plubbmib/or7rmlLnov5vjgIIiKSwKICAgICAgICAgICAgICAgICgi44GY44KD44GC44CB44KC44GG5biw44KL44Gt44CCIiwgIumCo+aIkeWFiOWbnuWOu+S6huOAgiIsIEZhbHNlLCAi6K+d6aKY6L+Y5rKh57uT5p2f77yM56qB54S25ZGK5Yir5b6I56qB5YWA44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgIF0sCiAgICB9LAogICAgewogICAgICAgICJpZCI6ICJkbGdfaW50ZXJ2aWV3IiwgImRvbWFpbklkIjogImQyMiIsICJ0aXRsZSI6ICLmsYLogYzpnaLor5XlvIDlnLoiLCAibGV2ZWwiOiAiQTIiLAogICAgICAgICJzdHlsZSI6ICLmraPlvI8gwrcg6Z2i6K+V5pWs6K+tIiwKICAgICAgICAic2NlbmUiOiAi5L2g5Y+C5Yqg5rGC6IGM6Z2i6K+V77yM6Z2i6K+V5a6Y6K+35L2g5byA5Zy66Ieq5oiR5LuL57uN5bm26K+i6Zeu5pel6K+t5a2m5Lmg57uP5Y6G44CCIiwKICAgICAgICAidHVybnMiOiBbCiAgICAgICAgICAgIHR1cm4oIumdouivleWumCIsICLmnKzml6Xjga/jgYrotorjgZfjgYTjgZ/jgaDjgY3jgIHjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgIIiLCAi5oSf6LCi5oKo5LuK5aSp5YmN5p2l44CCIiwgWwogICAgICAgICAgICAgICAgKCLmnKzml6Xjga/pnaLmjqXjga7mqZ/kvJrjgpLjgYTjgZ/jgaDjgY3jgIHjgYLjgorjgYzjgajjgYbjgZTjgZbjgYTjgb7jgZnjgIIiLCAi5oSf6LCi5LuK5aSp57uZ5oiR6Z2i6K+V5py65Lya44CCIiwgVHJ1ZSwgIumdouivleW8gOWcuueUqOWujOaVtOato+W8j+aEn+iwouWPpeOAgiIpLAogICAgICAgICAgICAgICAgKCLjgoTjgaPjgbvjg7zjgIHjgojjgo3jgZfjgY/vvIEiLCAi5Zeo77yM5aSa5aSa5YWz54Wn77yBIiwgRmFsc2UsICLpnaLor5XkuK3lpKrpmo/mhI/vvIzkuI3pgILlkIjjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIumdouivleWumCIsICLjgb7jgZrjgIHoh6rlt7HntLnku4vjgpLjgYrpoZjjgYTjgZfjgb7jgZnjgIIiLCAi6aaW5YWI6K+35YGa6Ieq5oiR5LuL57uN44CCIiwgWwogICAgICAgICAgICAgICAgKCLmnY7jgajnlLPjgZfjgb7jgZnjgILkuK3lm73jgYvjgonlj4Ljgorjgb7jgZfjgZ/jgIIiLCAi5oiR5aeT5p2O77yM5p2l6Ieq5Lit5Zu944CCIiwgVHJ1ZSwgIuOAjOOAnOOBqOeUs+OBl+OBvuOBmeOAjeOAjOWPguOCiuOBvuOBl+OBn+OAjeaYr+ato+W8j+iHquaIkeS7i+e7jeOAgiIpLAogICAgICAgICAgICAgICAgKCLmnY7jgafjgZnjgILkuK3lm73jgYvjgonmnaXjgZ/jgIIiLCAi5oiR5piv5bCP5p2O44CC5LuO5Lit5Zu95p2l55qE44CCIiwgRmFsc2UsICLlj6XlsL7nlKjmma7pgJrkvZPjgIzmnaXjgZ/jgI3kuI3pgILlkIjmraPlvI/pnaLor5XjgIIiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIHR1cm4oIumdouivleWumCIsICLml6XmnKzoqp7jga/jganjga7jgY/jgonjgYTli4nlvLfjgZXjgozjgabjgYTjgb7jgZnjgYvjgIIiLCAi5oKo5pel6K+t5a2m5LqG5aSa5LmF77yfIiwgWwogICAgICAgICAgICAgICAgKCIy5bm044G744Gp5YuJ5by344GX44Gm44GK44KK44G+44GZ44CCIiwgIuWtpuS5oOS6huWkp+e6puS4pOW5tOOAgiIsIFRydWUsICLnlKjjgIzjgJzjgbvjganli4nlvLfjgZfjgabjgYrjgorjgb7jgZnjgI3mraPlvI/or7TmmI7nu4/ljobjgIIiKSwKICAgICAgICAgICAgICAgICgi5pel5pys6Kqe44Gv5YuJ5by344GX44Gf44GP44Gq44GE44Gn44GZ44CCIiwgIuaIkeS4jeaDs+WtpuaXpeivreOAgiIsIEZhbHNlLCAi562U6Z2e5omA6Zeu77yM5Lmf5LiO5bqU6IGY6K+t5aKD5Yay56qB44CCIiksCiAgICAgICAgICAgIF0pLAogICAgICAgIF0sCiAgICB9LAogICAgewogICAgICAgICJpZCI6ICJkbGdfbmVpZ2hib3IiLCAiZG9tYWluSWQiOiAiZDE0IiwgInRpdGxlIjogIumCu+mHjOWZqumfs+aKleiviSIsICJsZXZlbCI6ICJBMiIsCiAgICAgICAgInN0eWxlIjogIuekvOiyjCDCtyDoi6bmg4Xnt6nlkowiLAogICAgICAgICJzY2VuZSI6ICLkvaDluIzmnJvlkozpgrvlsYXosIjlpJzpl7Tlmarpn7Ppl67popjjgILnm7TmjqXmjIfotKPlrrnmmJPmv4DljJbnn5vnm77vvIzpnIDopoHml6LmuIXmpZrlj4jnlZnmnInkvZnlnLDjgIIiLAogICAgICAgICJ0dXJucyI6IFsKICAgICAgICAgICAgdHVybigi6YK75bGFIiwgIuOBk+OCk+OBq+OBoeOBr+OAguS9leOBi+OBguOCiuOBvuOBl+OBn+OBi+OAgiIsICLkvaDlpb3jgILmnInku4DkuYjkuovlkJfvvJ8iLCBbCiAgICAgICAgICAgICAgICAoIuOBmeOBv+OBvuOBm+OCk+OAgeWknOOBrumfs+OBjOWwkeOBl+awl+OBq+OBquOCiuOBvuOBl+OBpuOAgiIsICLkuI3lpb3mhI/mgJ3vvIzmiJHmnInngrnlnKjmhI/lpJzph4znmoTlo7Dpn7PjgIIiLCBUcnVlLCAi55So44CM5bCR44GX5rCX44Gr44Gq44KK44G+44GX44Gm44CN57yT5ZKM5Zyw5o+Q5Ye65oqV6K+J44CCIiksCiAgICAgICAgICAgICAgICAoIuWknOOBr+OBhuOCi+OBleOBhO+8gemdmeOBi+OBq+OBl+OCje+8gSIsICLmmZrkuIrlpKrlkLXkuobvvIHlronpnZnngrnvvIEiLCBGYWxzZSwgIuWRveS7pOW8j+aMh+i0o+WuueaYk+a/gOWMluefm+ebvuOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgdHVybigi6YK75bGFIiwgIuOBguOBguOAgeeUs+OBl+ios+OBguOCiuOBvuOBm+OCk+OAguawl+OBpeOBjeOBvuOBm+OCk+OBp+OBl+OBn+OAgiIsICLllYrvvIzpnZ7luLjmirHmrYnjgILmiJHmsqHmnInms6jmhI/liLDjgIIiLCBbCiAgICAgICAgICAgICAgICAoIuOBlOeQhuino+OBhOOBn+OBoOOBjeOBguOCiuOBjOOBqOOBhuOBlOOBluOBhOOBvuOBmeOAgiIsICLmhJ/osKLmgqjnmoTnkIbop6PjgIIiLCBUcnVlLCAi5a+55pa56YGT5q2J5ZCO77yM6KGo56S655CG6Kej6IO957yT5ZKM5YWz57O744CCIiksCiAgICAgICAgICAgICAgICAoIuOBneOCjOOBr+OCiOOBi+OBo+OBn+OBp+OBmeOAgiIsICLpgqPlpKrlpb3kuobjgIIiLCBGYWxzZSwgIuWvueaWueWcqOmBk+atie+8jOKAnOmCo+WkquWlveS6huKAneS4jeiHqueEtuS5n+S4jeS9k+i0tOOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgdHVybigi6YK75bGFIiwgIuS7iuWknOOBi+OCieawl+OCkuOBpOOBkeOBvuOBmeOAgiIsICLku4rmmZrlvIDlp4vmiJHkvJrms6jmhI/jgIIiLCBbCiAgICAgICAgICAgICAgICAoIuOCiOOCjeOBl+OBj+OBiumhmOOBhOOBl+OBvuOBmeOAgiIsICLpurvng6bmgqjkuoYgLyDmi5zmiZjkuobjgIIiLCBUcnVlLCAi56S86LKM5pS25bC+77yM5L+d5oyB6YK76YeM5YWz57O744CCIiksCiAgICAgICAgICAgICAgICAoIuS7iuWknOOCgumokuOBhOOBp+OBj+OBoOOBleOBhOOAgiIsICLku4rmmZrkuZ/or7fnu6fnu63lkLXjgIIiLCBGYWxzZSwgIuWSjOimgeaxguebuOWPjeOAgiIpLAogICAgICAgICAgICBdKSwKICAgICAgICBdLAogICAgfSwKXQoKZm9yIGRsZyBpbiBESUFMT0dVRVM6CiAgICBmb3IgdCBpbiBkbGdbInR1cm5zIl06CiAgICAgICAgYXNzZXJ0IHN1bSgxIGZvciBjIGluIHRbImNob2ljZXMiXSBpZiBjWyJjb3JyZWN0Il0pID09IDEsIChkbGdbImlkIl0sIHRbImpwIl0pCgpwYXlsb2FkID0gewogICAgIm1ldGEiOiB7CiAgICAgICAgInZlcnNpb24iOiAiMC40LjAtc2VlZCIsICJyZXZpZXdTdGF0dXMiOiAiZHJhZnQtbmVlZHMtbmF0aXZlLXJldmlldyIsCiAgICAgICAgImRpYWxvZ3VlQ291bnQiOiBsZW4oRElBTE9HVUVTKSwKICAgICAgICAibm90ZSI6ICLlpJrova7mg4Xmma/lr7nor53kuLogQUkg5qC356i/77yM5q2j5byP5Y+R5biD5YmN6ZyA5pel6K+t5q+N6K+t5a6h5qCh44CCIiwKICAgIH0sCiAgICAiZGlhbG9ndWVzIjogRElBTE9HVUVTLAp9Ck9VVC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpPVVQud3JpdGVfdGV4dChqc29uLmR1bXBzKHBheWxvYWQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpLCBlbmNvZGluZz0idXRmLTgiKQpwcmludChmIndyb3RlIHtPVVR9IGRpYWxvZ3Vlcz17bGVuKERJQUxPR1VFUyl9IHR1cm5zPXtzdW0obGVuKGRbJ3R1cm5zJ10pIGZvciBkIGluIERJQUxPR1VFUyl9IikK
+# -*- coding: utf-8 -*-
+"""Generate multi-turn scenario dialogues for KotobaPath."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "app" / "assets" / "content" / "dialogues.json"
+
+
+def turn(speaker, jp, cn, choices):
+    return {
+        "speaker": speaker, "jp": jp, "cn": cn,
+        "choices": [
+            {"text": t, "cn": c, "correct": ok, "feedback": fb}
+            for (t, c, ok, fb) in choices
+        ],
+    }
+
+
+DIALOGUES = [
+    {
+        "id": "dlg_cafe", "domainId": "d01", "title": "咖啡店点单与外带", "level": "A0",
+        "style": "礼貌 · 丁寧体",
+        "scene": "你走进一家咖啡店，想把饮料打包带走。店员正在接待你。",
+        "turns": [
+            turn("店员", "いらっしゃいませ。店内でお召し上がりですか。", "欢迎光临。您在店里用餐吗？", [
+                ("いいえ、持ち帰りでお願いします。", "不，请打包带走。", True, "「持ち帰り」是外带，配合「お願いします」礼貌自然。"),
+                ("いいえ、店内でお願いします。", "不，请在店里。", False, "「店内」是在店里吃；你想外带，应说「持ち帰り」。"),
+            ]),
+            turn("店员", "かしこまりました。ご注文はお決まりですか。", "好的。决定好点什么了吗？", [
+                ("アイスコーヒーを一つお願いします。", "请给我一杯冰咖啡。", True, "「〜を一つお願いします」是点单常用礼貌句式。"),
+                ("アイスコーヒーはおいしいです。", "冰咖啡很好喝。", False, "这是在评价饮品，不是在点单。"),
+            ]),
+            turn("店员", "サイズはMでよろしいですか。", "M 号可以吗？", [
+                ("はい、Mでお願いします。", "好的，请给我 M 号。", True, "确认规格用「〜でお願いします」自然简洁。"),
+                ("はい、Mはどこですか。", "好的，M 在哪里？", False, "这是在问地点，不是在确认尺寸。"),
+            ]),
+            turn("店员", "ありがとうございます。お会計は450円です。", "谢谢。一共 450 日元。", [
+                ("カードでお願いします。", "请刷卡。", True, "说明支付方式用「〜でお願いします」。"),
+                ("カードが好きです。", "我喜欢卡。", False, "这是表达喜好，不是选择支付方式。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_allergy", "domainId": "d01", "title": "餐厅说明食物过敏", "level": "A1",
+        "style": "礼貌 · 敬语/謙譲語",
+        "scene": "你在餐厅点餐，需要告诉店员自己对鸡蛋过敏，并请对方推荐菜品。",
+        "turns": [
+            turn("店员", "ご注文はお決まりですか。", "您决定好点什么了吗？", [
+                ("すみません、卵のアレルギーがあります。", "不好意思，我对鸡蛋过敏。", True, "先说过敏信息，比直接点菜更重要。"),
+                ("卵はおいしいですね。", "鸡蛋很好吃呢。", False, "这是闲聊；过敏信息没有传达出去。"),
+            ]),
+            turn("店员", "承知しました。卵を使わない料理をご案内できます。", "明白了。我为您介绍不使用鸡蛋的菜。", [
+                ("ありがとうございます。おすすめはありますか。", "谢谢。有推荐的吗？", True, "先感谢，再请求推荐，礼貌自然。"),
+                ("大丈夫です、卵をください。", "没关系，请给我鸡蛋。", False, "和刚才的过敏说明矛盾，店员会困惑。"),
+            ]),
+            turn("店员", "こちらのサラダはいかがですか。", "这边的沙拉怎么样？", [
+                ("では、それを一つお願いします。", "那么，请给我一份那个。", True, "接受推荐并下单：「それを一つお願いします」。"),
+                ("それは嫌いです。", "我讨厌那个。", False, "即使不想吃，也可以说「別のものをお願いします」；直接说讨厌太生硬。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_pharmacy", "domainId": "d05", "title": "药店说明症状与用药", "level": "A1",
+        "style": "礼貌 · 丁寧体",
+        "scene": "你感冒了，来到药店向药剂师说明症状并确认用药方法。",
+        "turns": [
+            turn("药剂师", "どのような症状ですか。", "是什么样的症状呢？", [
+                ("熱と咳があります。", "我发烧、咳嗽。", True, "用「〇〇があります」陈述症状简洁清楚。"),
+                ("薬が好きです。", "我喜欢药。", False, "药剂师问症状，不是问喜好。"),
+            ]),
+            turn("药剂师", "この薬は食後に飲んでください。", "这个药请在饭后服用。", [
+                ("食後に飲めばいいですか。", "饭后服用就可以吗？", True, "确认医嘱用「〜ばいいですか」。"),
+                ("食前に飲みます。", "我在饭前喝。", False, "药剂师说的是「食後」，擅自改成饭前不准确。"),
+            ]),
+            turn("药剂师", "はい、食後30分以内にお願いします。薬のアレルギーはありますか。", "是的，请在饭后 30 分钟内服用。有药物过敏吗？", [
+                ("薬のアレルギーはありません。", "没有药物过敏。", True, "医疗场景要明确回答过敏史。"),
+                ("アレルギーが大好きです。", "我很喜欢过敏。", False, "答非所问，也容易让药剂师误解。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_hotel", "domainId": "d04", "title": "酒店入住与行李寄存", "level": "A1",
+        "style": "礼貌 · 敬语/謙譲語",
+        "scene": "你到达酒店前台，办理入住并询问能否先寄存行李。",
+        "turns": [
+            turn("前台", "いらっしゃいませ。チェックインですか。", "欢迎光临。是办理入住吗？", [
+                ("はい、チェックインをお願いします。", "是的，请办理入住。", True, "对前台用「お願いします」礼貌自然。"),
+                ("いいえ、チェックアウトです。", "不，是退房。", False, "你刚到达并带着行李，应该是入住。"),
+            ]),
+            turn("前台", "お名前とパスポートをお願いします。", "请告知姓名并出示护照。", [
+                ("はい、こちらです。", "好的，在这里。", True, "递交证件时说「こちらです」简洁礼貌。"),
+                ("名前はありません。", "我没有名字。", False, "答非所问；护照上也有姓名。"),
+            ]),
+            turn("前台", "お荷物を先に預かりましょうか。", "要我先帮您寄存行李吗？", [
+                ("はい、お願いします。", "好的，麻烦您了。", True, "接受服务用「お願いします」。"),
+                ("いいえ、荷物はいりません。", "不，不需要行李。", False, "行李已经在身边；拒绝寄存应说「いいえ、大丈夫です」。"),
+            ]),
+            turn("前台", "かしこまりました。お部屋は3階の305号室です。", "好的。您的房间是 3 楼 305 号。", [
+                ("ありがとうございます。", "谢谢。", True, "接受信息并致谢即可。"),
+                ("部屋をください。", "请给我一个房间。", False, "已经为您安排好房间，这样说会让对方困惑。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_station", "domainId": "d03", "title": "车站问路与换乘", "level": "A1",
+        "style": "礼貌 · 丁寧体",
+        "scene": "你在车站想知道这趟车是否到新宿，以及是否需要换乘。",
+        "turns": [
+            turn("站员", "新宿駅ですか。この電車は新宿に行きますよ。", "新宿站吗？这趟电车去新宿哦。", [
+                ("ありがとうございます。乗り換えは必要ですか。", "谢谢。需要换乘吗？", True, "先致谢，再问换乘，礼貌自然。"),
+                ("いいえ、結構です。", "不，不用了。", False, "对方提供了信息，直接说“不用了”会显得拒绝帮助。"),
+            ]),
+            turn("站员", "いいえ、この電車のままで大丈夫です。次は新宿です。", "不用，坐这趟车就行。下一站就是新宿。", [
+                ("何分くらいかかりますか。", "大概要多少分钟？", True, "询问所需时间用「何分くらいかかりますか」。"),
+                ("新宿には行きたくないです。", "我不想去新宿。", False, "和你的目的地矛盾。"),
+            ]),
+            turn("站员", "だいたい10分です。", "大约 10 分钟。", [
+                ("わかりました。ありがとうございます。", "明白了。谢谢。", True, "确认理解并致谢。"),
+                ("10分ください。", "请给我 10 分钟。", False, "这是在索要时间，不是确认所需时间。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_work_request", "domainId": "d21", "title": "请部长确认资料", "level": "A2",
+        "style": "敬语 · 尊敬語/謙譲語Ⅰ",
+        "scene": "会议前，部长询问资料是否准备好。你需要说明资料已整理，并礼貌请求确认。",
+        "turns": [
+            turn("部长", "山田さん、資料は準備できましたか。", "山田，资料准备好了吗？", [
+                ("はい、こちらにまとめました。ご確認いただけますか。", "是的，整理在这里了。能请您确认吗？", True, "「ご確認いただけますか」是常见的謙譲語Ⅰ请求。"),
+                ("はい、資料はできた。見てくれる？", "是的，做好了。帮我看看？", False, "对部长用普通体和「見てくれる？」过于随意。"),
+            ]),
+            turn("部长", "ありがとう。会議の前に目を通しておくよ。", "谢谢。会议前我会过目。", [
+                ("恐れ入ります。お忙しいところすみません。", "不好意思。您忙还打扰您。", True, "用「恐れ入ります」「お忙しいところ」表达对负担的考虑。"),
+                ("当然です。早く見てください。", "当然。请快点看。", False, "这是在催促上级，语气不成体统。"),
+            ]),
+            turn("部长", "この部分は少し説明が必要だね。15分後に部屋に来られますか。", "这部分需要稍微说明一下。15 分钟后能来我房间吗？", [
+                ("はい、15分後に伺います。", "好的，15 分钟后我去拜访。", True, "去上级那里用謙譲語Ⅰ「伺います」。"),
+                ("はい、15分後に行ってください。", "好的，请 15 分钟后去。", False, "「行ってください」是在命令对方去，方向完全反了。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_work_refuse", "domainId": "d21", "title": "拒绝临时委托并商量时间", "level": "A2",
+        "style": "礼貌 · 敬语/緩和表現",
+        "scene": "同僚临时请你帮忙做资料，但你今天已有截止任务。你需要拒绝，并和对方商量替代时间。",
+        "turns": [
+            turn("同事", "悪いんだけど、今日の会議資料を作ってもらえる？", "不好意思，今天的会议资料能帮我做吗？", [
+                ("申し訳ありませんが、今日は別の締め切りがありまして。", "很抱歉，今天还有别的截止任务。", True, "先道歉，再说明原因，拒绝更自然。"),
+                ("無理。", "不行。", False, "朋友间也嫌生硬；对同事更不合适。"),
+            ]),
+            turn("同事", "そうか。じゃあ、明日の朝まででも大丈夫？", "这样啊。那明天早上之前也可以？", [
+                ("明日の朝なら対応できます。", "如果是明天早上，我可以处理。", True, "给出可行条件，解决问题。"),
+                ("明日も絶対無理です。", "明天也绝对不行。", False, "拒绝可以，但对方已提出替代方案，直接说绝对不行会显得不合作。"),
+            ]),
+            turn("同事", "ありがとう、助かるよ。", "谢谢，帮大忙了。", [
+                ("いえいえ、こちらこそ。", "哪里哪里，彼此彼此。", True, "同事间礼貌回应。"),
+                ("そうですか。便利ですね。", "是吗。真方便呢。", False, "答非所问，也不像在回应感谢。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_repair", "domainId": "d06", "title": "租房报修：厨房水管", "level": "A1",
+        "style": "礼貌 · 丁寧体",
+        "scene": "你发现厨房水管关不上，打电话给管理公司说明故障并约定维修时间。",
+        "turns": [
+            turn("管理公司", "もしもし、管理会社の佐藤です。", "喂，我是管理公司的佐藤。", [
+                ("お世話になっております。台所の水道が止まらないのですが。", "承蒙关照。厨房的水管关不上。", True, "报修先说故障位置和现象，用「〜のですが」引出请求。"),
+                ("もしもし、水道壊れてるよ。今すぐ直して。", "喂，水管坏了。现在马上来修。", False, "对管理公司用命令形非常失礼。"),
+            ]),
+            turn("管理公司", "水漏れはありますか。", "有漏水吗？", [
+                ("いいえ、水は出るのですが、全然止まりません。", "没有漏水，但水一直关不上。", True, "准确说明“没有漏水、只是关不上”。"),
+                ("いいえ、水はありません。", "不，没有水。", False, "这和“水关不上”矛盾。"),
+            ]),
+            turn("管理公司", "では、明日の午前中に伺っても大丈夫ですか。", "那么，明天上午过去可以吗？", [
+                ("はい、大丈夫です。お待ちしております。", "好的，没问题。我等您。", True, "接受安排并礼貌回应。"),
+                ("いいえ、水は出ます。", "不，水会出来。", False, "答非所问；对方是在约时间。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_weekend_friend", "domainId": "d12", "title": "朋友约周末看电影", "level": "A1",
+        "style": "普通 · くだけた話し言葉",
+        "scene": "好朋友发消息约你周末看电影。你们关系亲近，使用普通体聊天。",
+        "turns": [
+            turn("朋友", "ねえ、今週末ひま？", "嘿，这周末有空吗？", [
+                ("ひまだけど、何するの？", "有空啊，做什么？", True, "朋友间普通体「ひまだけど、何するの？」自然。"),
+                ("いいえ、結構です。", "不，不用了。", False, "对好朋友说「結構です」太正式，会显得疏远。"),
+            ]),
+            turn("朋友", "映画を見に行かない？", "要不要去看电影？", [
+                ("いいね、一緒に行こうよ。", "好啊，一起去吧。", True, "用「いいね」「行こうよ」热情回应。"),
+                ("映画館はありません。", "没有电影院。", False, "这句本身不自然，也没有回应邀请。"),
+            ]),
+            turn("朋友", "じゃあ、土曜日の午後はどう？", "那周六下午怎么样？", [
+                ("土曜日なら大丈夫。何時にする？", "周六的话可以。几点？", True, "普通体确认时间很自然。"),
+                ("土曜日は嫌いです。", "我讨厌周六。", False, "答非所问，也会让朋友尴尬；不想去可以说「ごめん、その日は無理」。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_family_dinner", "domainId": "d11", "title": "家人晚餐与收拾", "level": "A0",
+        "style": "普通 · 家族の会話",
+        "scene": "妈妈做好晚饭叫你吃饭，并提醒你饭后收拾碗盘。",
+        "turns": [
+            turn("妈妈", "もうすぐご飯だよ。手を洗ってきて。", "马上吃饭了。去洗手吧。", [
+                ("はーい、今行く。", "好——现在就去。", True, "家人间用「今行く」简短自然。"),
+                ("はい、食べません。", "好的，我不吃。", False, "你并没有说不吃；妈妈只是叫你洗手。"),
+            ]),
+            turn("妈妈", "今日はカレーにしたよ。", "今天做了咖喱哦。", [
+                ("やったー、大好き！", "太棒了，最喜欢！", True, "用感叹表达开心。"),
+                ("カレーはどこにありますか。", "咖喱在哪里？", False, "妈妈已经说做好了，这样问不自然。"),
+            ]),
+            turn("妈妈", "食べ終わったらお皿を片付けてね。", "吃完后把盘子收拾一下哦。", [
+                ("うん、わかった。", "嗯，知道了。", True, "简短确认即可。"),
+                ("片付けないでください。", "请不要收拾。", False, "这是在请对方不要收拾，和妈妈的要求不一致。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_misunderstanding", "domainId": "d18", "title": "朋友间解释爽约误会", "level": "A1",
+        "style": "普通 · 谢罪と和解",
+        "scene": "你昨天睡过头，没有赴约。朋友等了 30 分钟，现在来问你。",
+        "turns": [
+            turn("朋友", "昨日、待ち合わせに来なかったよね？", "昨天你没来见面吧？", [
+                ("すごくごめん。寝坊しちゃって。", "真的对不起。我睡过头了。", True, "先道歉再说明原因，普通体也保持诚意。"),
+                ("知りません。関係ない。", "我不知道。跟我没关系。", False, "这是推卸责任，会让误会更严重。"),
+            ]),
+            turn("朋友", "30分も待ったんだよ。", "等了足足 30 分钟啊。", [
+                ("本当に申し訳ない。次のご飯はおごるね。", "真的很抱歉。下次吃饭我请。", True, "承认对方的等待并给出补救。"),
+                ("たかが30分でしょ。", "不就 30 分钟嘛。", False, "轻视对方的时间，很不尊重。"),
+            ]),
+            turn("朋友", "まあ、来なかった理由はわかったよ。", "好吧，你没来的理由我明白了。", [
+                ("ありがとう、今度は絶対に行くから。", "谢谢，下次我一定去。", True, "感谢理解并承诺改进。"),
+                ("じゃあ、もう帰るね。", "那我先回去了。", False, "话题还没结束，突然告别很突兀。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_interview", "domainId": "d22", "title": "求职面试开场", "level": "A2",
+        "style": "正式 · 面试敬语",
+        "scene": "你参加求职面试，面试官请你开场自我介绍并询问日语学习经历。",
+        "turns": [
+            turn("面试官", "本日はお越しいただき、ありがとうございます。", "感谢您今天前来。", [
+                ("本日は面接の機会をいただき、ありがとうございます。", "感谢今天给我面试机会。", True, "面试开场用完整正式感谢句。"),
+                ("やっほー、よろしく！", "嗨，多多关照！", False, "面试中太随意，不适合。"),
+            ]),
+            turn("面试官", "まず、自己紹介をお願いします。", "首先请做自我介绍。", [
+                ("李と申します。中国から参りました。", "我姓李，来自中国。", True, "「〜と申します」「参りました」是正式自我介绍。"),
+                ("李です。中国から来た。", "我是小李。从中国来的。", False, "句尾用普通体「来た」不适合正式面试。"),
+            ]),
+            turn("面试官", "日本語はどのくらい勉強されていますか。", "您日语学了多久？", [
+                ("2年ほど勉強しております。", "学习了大约两年。", True, "用「〜ほど勉強しております」正式说明经历。"),
+                ("日本語は勉強したくないです。", "我不想学日语。", False, "答非所问，也与应聘语境冲突。"),
+            ]),
+        ],
+    },
+    {
+        "id": "dlg_neighbor", "domainId": "d14", "title": "邻里噪音投诉", "level": "A2",
+        "style": "礼貌 · 苦情緩和",
+        "scene": "你希望和邻居谈夜间噪音问题。直接指责容易激化矛盾，需要既清楚又留有余地。",
+        "turns": [
+            turn("邻居", "こんにちは。何かありましたか。", "你好。有什么事吗？", [
+                ("すみません、夜の音が少し気になりまして。", "不好意思，我有点在意夜里的声音。", True, "用「少し気になりまして」缓和地提出投诉。"),
+                ("夜はうるさい！静かにしろ！", "晚上太吵了！安静点！", False, "命令式指责容易激化矛盾。"),
+            ]),
+            turn("邻居", "ああ、申し訳ありません。気づきませんでした。", "啊，非常抱歉。我没有注意到。", [
+                ("ご理解いただきありがとうございます。", "感谢您的理解。", True, "对方道歉后，表示理解能缓和关系。"),
+                ("それはよかったです。", "那太好了。", False, "对方在道歉，“那太好了”不自然也不体贴。"),
+            ]),
+            turn("邻居", "今夜から気をつけます。", "今晚开始我会注意。", [
+                ("よろしくお願いします。", "麻烦您了 / 拜托了。", True, "礼貌收尾，保持邻里关系。"),
+                ("今夜も騒いでください。", "今晚也请继续吵。", False, "和要求相反。"),
+            ]),
+        ],
+    },
+]
+
+for dlg in DIALOGUES:
+    for t in dlg["turns"]:
+        assert sum(1 for c in t["choices"] if c["correct"]) == 1, (dlg["id"], t["jp"])
+
+payload = {
+    "meta": {
+        "version": "0.4.0-seed", "reviewStatus": "draft-needs-native-review",
+        "dialogueCount": len(DIALOGUES),
+        "note": "多轮情景对话为 AI 样稿，正式发布前需日语母语审校。",
+    },
+    "dialogues": DIALOGUES,
+}
+OUT.parent.mkdir(parents=True, exist_ok=True)
+OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+print(f"wrote {OUT} dialogues={len(DIALOGUES)} turns={sum(len(d['turns']) for d in DIALOGUES)}")

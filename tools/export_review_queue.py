@@ -1,1 +1,120 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiRXhwb3J0IHJldmlldyB3b3Jrc2hlZXRzIGZvciBKYXBhbmVzZSB0ZWFjaGVycyAvIG5hdGl2ZSBlZGl0b3JzLgoKVGhlIGFwcCBjb250ZW50IHJlbWFpbnMgJ2RyYWZ0LW5lZWRzLW5hdGl2ZS1yZXZpZXcnIHVudGlsIGEgaHVtYW4gcmV2aWV3ZXIKZmlsbHMgaW4gdGhlIHJldmlldyBjb2x1bW5zIGFuZCB0aGVpciBmaW5kaW5ncyBhcmUgYXBwbGllZCBkZWxpYmVyYXRlbHkuCiIiIgppbXBvcnQgY3N2CmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCkNPTlRFTlQgPSBST09UIC8gImFwcCIgLyAiYXNzZXRzIiAvICJjb250ZW50IgpPVVQgPSBST09UIC8gInJldmlldyIKT1VULm1rZGlyKGV4aXN0X29rPVRydWUpCgpjdXJyaWN1bHVtID0ganNvbi5sb2FkcygoQ09OVEVOVCAvICJjdXJyaWN1bHVtLmpzb24iKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCmRpYWxvZ3VlcyA9IGpzb24ubG9hZHMoKENPTlRFTlQgLyAiZGlhbG9ndWVzLmpzb24iKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCmRvbWFpbnMgPSB7ZFsiaWQiXTogZFsibmFtZSJdIGZvciBkIGluIGN1cnJpY3VsdW1bImRvbWFpbnMiXX0KCgpkZWYgd3JpdGVfY3N2KG5hbWUsIGhlYWRlciwgcm93cyk6CiAgICBwYXRoID0gT1VUIC8gbmFtZQogICAgd2l0aCBwYXRoLm9wZW4oInciLCBlbmNvZGluZz0idXRmLTgtc2lnIiwgbmV3bGluZT0iIikgYXMgZjoKICAgICAgICB3ID0gY3N2LndyaXRlcihmKQogICAgICAgIHcud3JpdGVyb3coaGVhZGVyKQogICAgICAgIHcud3JpdGVyb3dzKHJvd3MpCiAgICBwcmludChmIndyb3RlIHtwYXRofSByb3dzPXtsZW4ocm93cyl9IikKCgpzY2VuZV9oZWFkZXIgPSBbCiAgICAic2NlbmVfaWQiLCAiZG9tYWluIiwgInRpdGxlIiwgImxldmVsIiwgInJvdXRlIiwgImNvbnRleHQiLAogICAgImphcGFuZXNlIiwgImNoaW5lc2UiLCAidGVhY2hpbmdfbm90ZSIsCiAgICAicmV2aWV3X3N0YXR1cyIsICJyZXZpZXdlciIsICJyZXZpZXdfZGF0ZSIsICJjb21tZW50IiwKXQpzY2VuZV9yb3dzID0gW10KZm9yIHMgaW4gY3VycmljdWx1bVsic2NlbmVzIl06CiAgICBmb3Igcm91dGUsIGtleSBpbiAoKCLnpLzosowv5pWs6K+t6Lev57q/IiwgImZvcm1hbCIpLCAoIuaZrumAmi/pmo/mhI/ot6/nur8iLCAiY2FzdWFsIikpOgogICAgICAgIHYgPSBzW2tleV0KICAgICAgICBzY2VuZV9yb3dzLmFwcGVuZChbCiAgICAgICAgICAgIHNbImlkIl0sIHNbImRvbWFpbk5hbWUiXSwgc1sidGl0bGUiXSwgc1sibGV2ZWwiXSwgcm91dGUsCiAgICAgICAgICAgIHZbImNvbnRleHQiXSwgdlsianAiXSwgdlsiY24iXSwgc1sibm90ZSJdLAogICAgICAgICAgICAicGVuZGluZyIsICIiLCAiIiwgIiIsCiAgICAgICAgXSkKd3JpdGVfY3N2KCLlnLrmma/lrqHmoKHooaguY3N2Iiwgc2NlbmVfaGVhZGVyLCBzY2VuZV9yb3dzKQoKd29yZF9oZWFkZXIgPSBbIndvcmRfaWQiLCAiZG9tYWluIiwgImthbmppIiwgImthbmEiLCAiY2hpbmVzZSIsICJyZXZpZXdfc3RhdHVzIiwgInJldmlld2VyIiwgInJldmlld19kYXRlIiwgImNvbW1lbnQiXQp3b3JkX3Jvd3MgPSBbXQpmb3IgdyBpbiBjdXJyaWN1bHVtWyJ3b3JkcyJdOgogICAgd29yZF9yb3dzLmFwcGVuZChbCiAgICAgICAgd1siaWQiXSwgZG9tYWlucy5nZXQod1siZG9tYWluSWQiXSwgd1siZG9tYWluSWQiXSksIHdbImthbmppIl0sIHdbImthbmEiXSwgd1siY24iXSwKICAgICAgICAicGVuZGluZyIsICIiLCAiIiwgIiIsCiAgICBdKQp3cml0ZV9jc3YoIuivjeaxh+WuoeagoeihqC5jc3YiLCB3b3JkX2hlYWRlciwgd29yZF9yb3dzKQoKZGlhbG9ndWVfaGVhZGVyID0gWwogICAgImRpYWxvZ3VlX2lkIiwgImRvbWFpbiIsICJ0aXRsZSIsICJsZXZlbCIsICJzdHlsZSIsICJ0dXJuX25vIiwKICAgICJzcGVha2VyIiwgImphcGFuZXNlIiwgImNoaW5lc2UiLCAiY29ycmVjdF9hbnN3ZXIiLCAiYWx0ZXJuYXRpdmVzIiwKICAgICJyZXZpZXdfc3RhdHVzIiwgInJldmlld2VyIiwgInJldmlld19kYXRlIiwgImNvbW1lbnQiLApdCmRpYWxvZ3VlX3Jvd3MgPSBbXQpmb3IgZCBpbiBkaWFsb2d1ZXNbImRpYWxvZ3VlcyJdOgogICAgZm9yIGksIHQgaW4gZW51bWVyYXRlKGRbInR1cm5zIl0sIDEpOgogICAgICAgIGNvcnJlY3QgPSBuZXh0KGNbInRleHQiXSBmb3IgYyBpbiB0WyJjaG9pY2VzIl0gaWYgY1siY29ycmVjdCJdKQogICAgICAgIGFsdGVybmF0aXZlcyA9ICIgLyAiLmpvaW4oY1sidGV4dCJdICsgIu+8miIgKyBjWyJmZWVkYmFjayJdIGZvciBjIGluIHRbImNob2ljZXMiXSBpZiBub3QgY1siY29ycmVjdCJdKQogICAgICAgIGRpYWxvZ3VlX3Jvd3MuYXBwZW5kKFsKICAgICAgICAgICAgZFsiaWQiXSwgZG9tYWlucy5nZXQoZFsiZG9tYWluSWQiXSwgIue7vOWQiCIpLCBkWyJ0aXRsZSJdLCBkWyJsZXZlbCJdLCBkWyJzdHlsZSJdLCBpLAogICAgICAgICAgICB0WyJzcGVha2VyIl0sIHRbImpwIl0sIHRbImNuIl0sIGNvcnJlY3QsIGFsdGVybmF0aXZlcywKICAgICAgICAgICAgInBlbmRpbmciLCAiIiwgIiIsICIiLAogICAgICAgIF0pCndyaXRlX2Nzdigi5a+56K+d5a6h5qCh6KGoLmNzdiIsIGRpYWxvZ3VlX2hlYWRlciwgZGlhbG9ndWVfcm93cykKCmd1aWRlID0gZnIiIiIjIOiogOi3ryBLb3RvYmFQYXRoIOWGheWuueWuoeagoeivtOaYjgoK55Sf5oiQ5pe26Ze077yaMjAyNi0xMi0yNe+8iEFzaWEvU2hhbmdoYWnvvIkKCuacrOebruW9leS4reeahCBDU1Yg5piv57uZ5pel6K+t5pWZ5biIIC8g5q+N6K+t57yW6L6R5L2/55So55qEKirlrqHmoKHlt6XkvZzooagqKu+8jOS4jeaYr+W3suWujOaIkOeahOWuoeagoee7k+aenOOAguW9k+WJjeW6lOeUqOWGheaJgOacieWcuuaZr+OAgeivjeaxh+OAgeWvueivneS7jeagh+iusOS4uiBgZHJhZnQtbmVlZHMtbmF0aXZlLXJldmlld2DjgIIKCiMjIOW+heWuoeaVsOmHjwoKLSDlnLrmma/ljZXlhYPvvJp7bGVuKGN1cnJpY3VsdW1bJ3NjZW5lcyddKX3vvIjmr4/mnaHlkKvnpLzosozot6/nur8gKyDpmo/mhI/ot6/nur/vvIzlhbEge2xlbihzY2VuZV9yb3dzKX0g6KGM77yJCi0g6K+N5rGH77yae2xlbihjdXJyaWN1bHVtWyd3b3JkcyddKX0g6KGMCi0g5aSa6L2u5oOF5pmv5a+56K+d77yae2xlbihkaWFsb2d1ZXNbJ2RpYWxvZ3VlcyddKX0g5q6177yMe2xlbihkaWFsb2d1ZV9yb3dzKX0g6L2uCgojIyDmr4/ooYzmgI7kuYjloasKCi0gYHJldmlld19zdGF0dXNg77yaYGFwcHJvdmVkYO+8iOWPr+ebtOaOpeS9v+eUqO+8iS8gYG5lZWRzLWNoYW5nZWDvvIjpnIDkv67mlLnvvIkvIGByZWplY3RlZGDvvIjliKDpmaTmiJbph43lhpnvvIkKLSBgcmV2aWV3ZXJg77ya5a6h5qCh5Lq65aeT5ZCN5oiW5Luj5Y+3Ci0gYHJldmlld19kYXRlYO+8mllZWVktTU0tREQKLSBgY29tbWVudGDvvJrpl67popjkuI7lu7rorq7vvJvmtonlj4rmlazor63jgIHmlrnoqIDjgIHljLvnlpfjgIHms5XlvovjgIHngb7lrrPml7blv4XpobvlhpnmmI7kvp3mja7miJbmm7/mjaLor7Tms5UKCiMjIOW/hemhu+mHjeeCueajgOafpQoKMS4gKirmlazor63mlrnlkJEqKu+8muWwiuaVrOiqnuaKrOmrmOKAnOiwgeKAneOAgeismeitsuiqnuKFoOaKrOmrmOKAnOWKqOS9nOacneWQkeiwgeKAneOAgeismeitsuiqnuKFoeaYr+S4gemHjeiqnu+8jOS4jeaKiuiHquaWueS6uuWRmOWvueWkluaKrOW+l+i/h+mrmOOAggoyLiAqKuWFs+ezu+S4juWcuuWQiCoq77ya5LiK5LiL44CB5Lqy55aP44CB5YaF5aSW77yI44Km44OB44O744K944OI77yJ44CB5YWs5byAL+engeS4i+OAgeWqkuS7i++8m+ekvOiyjOi3r+e6v+S4jumaj+aEj+i3r+e6v+aYr+WQpuespuWQiOiuvuWumuWvueixoeOAggozLiAqKuiHqueEtuW6puS4jue/u+ivkSoq77ya5Lit5paH5piv5ZCm5YeG56Gu44CB5piv5ZCm5pyJ5aSa5L2ZL+e8uuWwkeS/oeaBr++8m+WvueivneiDveWQpumhuuedgOS4iuS4gOi9ruiHqueEtuaOpeS4i+WOu+OAggo0LiAqKuWPr+aOpeWPl+etlOahiCoq77ya5Lit5paH5o+Q56S65piv5ZCm6Laz5aSf5ZSv5LiA77yb5piv5ZCm5a2Y5Zyo5ZCM5qC36Ieq54S25Y206KKr5qCH5oiQ6ZSZ6K+v55qE6YCJ5oup77yb6ZSZ6K+v5Y+N6aaI5piv5ZCm6Kej6YeK5riF5qWa44CCCjUuICoq6auY6aOO6Zmp5YaF5a65KirvvJrljLvnlpfjgIHnlKjoja/jgIHms5XlvovjgIHngb7lrrPjgIHor4jpqpfjgIHmtojotLnlkIjlkIzlv4XpobvnlLHmnInotYTotKgv5pyJ57uP6aqM6ICF5aSN5qC477yM6YG/5YWN5oqK6K+t6KiA57uD5Lmg5b2T5L2c5LiT5Lia5bu66K6u44CCCjYuICoq5pa56KiA5LiO5aqS5L2T6K+tKirvvJrmmK/lkKbmoIfms6jkuoblnLDln58v5ZyI5bGC6L6555WM77yb5piv5ZCm5YWI5L2c5Li65ZCs6L6o5p2Q5paZ6ICM5LiN5piv6YCa55So5qih5p2/44CCCjcuICoq5pyX6K+75LiO6Z+z6aKRKirvvIjlkI7nu63vvInvvJror7vpn7PjgIHph43pn7PjgIHlgZzpob/jgIHor63osIPjgIHmlazor63or63msJTmmK/lkKbljLnphY3lnLrmma/jgIIKCiMjIOW6lOeUqOWGheWuoeagoe+8iFdpbmRvd3MgLyBBbmRyb2lk77yJCgoxLiDmiZPlvIDjgIzmiJHnmoTlrabkuaDjgI3ihpLjgIzlhoXlrrnkuI7lrqHmoLjjgI3ihpLjgIzmnKzlnLDlrqHmoKHmqKHlvI/jgI3jgIIKMi4g6YCQ5p2h5omT5byA5Zy65pmv5oiW5a+56K+d77yM6ZiF6K+75pel6K+t5Y+C6ICD5LiO5pWZ5a2m5o+Q56S677yM6YCJ5oup44CM5b6F5a6hIC8g6YCa6L+HIC8g6ZyA5L+u5pS544CN77yM5aGr5YaZ5YW35L2T5oSP6KeB5bm25L+d5a2Y44CCCjMuIOWcqOmhtemdouWPs+S4iuinkuWvvOWHuuWuoeagoSBKU09O77yb5a6D5Lya5ZCM5pe25aSN5Yi25Yiw5Ymq6LS05p2/5bm25YaZ5YWl5bqU55So5pys5py65pWw5o2u55uu5b2V55qEIGBrb3RvYmFwYXRoX3Jldmlldy5qc29uYOOAggo0LiDmiorlr7zlh7rnmoQgSlNPTiDkuqTnu5nlvIDlj5HogIXvvIzov5DooYzvvJoKCmBgYHBvd2Vyc2hlbGwKcHl0aG9uIHRvb2xzL2FwcGx5X3Jldmlldy5weSBwYXRoXHRvXGtvdG9iYXBhdGhfcmV2aWV3Lmpzb24KYGBgCgrohJrmnKzkvJrmoKHpqozmnaHnm64gSUQg5LiO54q25oCB77yM55Sf5oiQIGByZXZpZXcvcmV2aWV3X3N0YXR1cy5qc29uYCDlkowgYHJldmlldy/lrqHmoKHnu5PmnpzmkZjopoEubWRg77yb5pyq5aGr5YaZ55qE5p2h55uu6Ieq5Yqo5L+d5oyBIGBwZW5kaW5nYO+8jOS4jeS8muS/ruaUueivvueoiyBKU09O77yM5Lmf5LiN5Lya5oqK5pyq5a6h5YaF5a655qCH5Li66YCa6L+H44CC5b2T5YmN5LuT5bqT6ZmE5bim55qEIGByZXZpZXdfc3RhdHVzLmpzb25gIOaYr+KAnOWFqOmDqOW+heWuoeKAneeahOWIneWni+W/q+eFp+OAggoKIyMg5a6h5qCh5ZCO5aaC5L2V5Zue5YaZCgrmiorloavlhpnlkI7nmoQgQ1NWIOaIluWvvOWHuueahCBKU09OIOi/lOWbnue7meW8gOWPkeiAheOAguWuoeagoee7k+aenOS4jeS8muiHquWKqOWPkeW4g++8mumcgOmAkOadoeaguOWvueW3ruW8guOAgeabtOaWsOWvueW6lCBKU09OIOWGheWuue+8jOWGjemHjeaWsOi/kOihjOa1i+ivleS4juaehOW7uuOAguS7u+S9leacquWhq+WGmeeahOihjOe7p+e7reaMiSBgcGVuZGluZ2Ag5aSE55CG77yM5LiN6KaB6buY6K6k6KeG5Li66YCa6L+H44CCCiIiIgooT1VUIC8gIuWuoeagoeivtOaYji5tZCIpLndyaXRlX3RleHQoZ3VpZGUsIGVuY29kaW5nPSJ1dGYtOCIpCnByaW50KGYid3JvdGUge09VVCAvICflrqHmoKHor7TmmI4ubWQnfSIpCnByaW50KGYic3VtbWFyeSBzY2VuZXM9e2xlbihjdXJyaWN1bHVtWydzY2VuZXMnXSl9IHdvcmRzPXtsZW4oY3VycmljdWx1bVsnd29yZHMnXSl9IGRpYWxvZ3Vlcz17bGVuKGRpYWxvZ3Vlc1snZGlhbG9ndWVzJ10pfSB0dXJucz17bGVuKGRpYWxvZ3VlX3Jvd3MpfSIpCg==
+# -*- coding: utf-8 -*-
+"""Export review worksheets for Japanese teachers / native editors.
+
+The app content remains 'draft-needs-native-review' until a human reviewer
+fills in the review columns and their findings are applied deliberately.
+"""
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT = ROOT / "app" / "assets" / "content"
+OUT = ROOT / "review"
+OUT.mkdir(exist_ok=True)
+
+curriculum = json.loads((CONTENT / "curriculum.json").read_text(encoding="utf-8"))
+dialogues = json.loads((CONTENT / "dialogues.json").read_text(encoding="utf-8"))
+domains = {d["id"]: d["name"] for d in curriculum["domains"]}
+
+
+def write_csv(name, header, rows):
+    path = OUT / name
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(header)
+        w.writerows(rows)
+    print(f"wrote {path} rows={len(rows)}")
+
+
+scene_header = [
+    "scene_id", "domain", "title", "level", "route", "context",
+    "japanese", "chinese", "teaching_note",
+    "review_status", "reviewer", "review_date", "comment",
+]
+scene_rows = []
+for s in curriculum["scenes"]:
+    for route, key in (("礼貌/敬语路线", "formal"), ("普通/随意路线", "casual")):
+        v = s[key]
+        scene_rows.append([
+            s["id"], s["domainName"], s["title"], s["level"], route,
+            v["context"], v["jp"], v["cn"], s["note"],
+            "pending", "", "", "",
+        ])
+write_csv("场景审校表.csv", scene_header, scene_rows)
+
+word_header = ["word_id", "domain", "kanji", "kana", "chinese", "review_status", "reviewer", "review_date", "comment"]
+word_rows = []
+for w in curriculum["words"]:
+    word_rows.append([
+        w["id"], domains.get(w["domainId"], w["domainId"]), w["kanji"], w["kana"], w["cn"],
+        "pending", "", "", "",
+    ])
+write_csv("词汇审校表.csv", word_header, word_rows)
+
+dialogue_header = [
+    "dialogue_id", "domain", "title", "level", "style", "turn_no",
+    "speaker", "japanese", "chinese", "correct_answer", "alternatives",
+    "review_status", "reviewer", "review_date", "comment",
+]
+dialogue_rows = []
+for d in dialogues["dialogues"]:
+    for i, t in enumerate(d["turns"], 1):
+        correct = next(c["text"] for c in t["choices"] if c["correct"])
+        alternatives = " / ".join(c["text"] + "：" + c["feedback"] for c in t["choices"] if not c["correct"])
+        dialogue_rows.append([
+            d["id"], domains.get(d["domainId"], "综合"), d["title"], d["level"], d["style"], i,
+            t["speaker"], t["jp"], t["cn"], correct, alternatives,
+            "pending", "", "", "",
+        ])
+write_csv("对话审校表.csv", dialogue_header, dialogue_rows)
+
+guide = fr"""# 言路 KotobaPath 内容审校说明
+
+生成时间：2026-12-25（Asia/Shanghai）
+
+本目录中的 CSV 是给日语教师 / 母语编辑使用的**审校工作表**，不是已完成的审校结果。当前应用内所有场景、词汇、对话仍标记为 `draft-needs-native-review`。
+
+## 待审数量
+
+- 场景单元：{len(curriculum['scenes'])}（每条含礼貌路线 + 随意路线，共 {len(scene_rows)} 行）
+- 词汇：{len(curriculum['words'])} 行
+- 多轮情景对话：{len(dialogues['dialogues'])} 段，{len(dialogue_rows)} 轮
+
+## 每行怎么填
+
+- `review_status`：`approved`（可直接使用）/ `needs-change`（需修改）/ `rejected`（删除或重写）
+- `reviewer`：审校人姓名或代号
+- `review_date`：YYYY-MM-DD
+- `comment`：问题与建议；涉及敬语、方言、医疗、法律、灾害时必须写明依据或替换说法
+
+## 必须重点检查
+
+1. **敬语方向**：尊敬語抬高“谁”、謙譲語Ⅰ抬高“动作朝向谁”、謙譲語Ⅱ是丁重語，不把自方人员对外抬得过高。
+2. **关系与场合**：上下、亲疏、内外（ウチ・ソト）、公开/私下、媒介；礼貌路线与随意路线是否符合设定对象。
+3. **自然度与翻译**：中文是否准确、是否有多余/缺少信息；对话能否顺着上一轮自然接下去。
+4. **可接受答案**：中文提示是否足够唯一；是否存在同样自然却被标成错误的选择；错误反馈是否解释清楚。
+5. **高风险内容**：医疗、用药、法律、灾害、诈骗、消费合同必须由有资质/有经验者复核，避免把语言练习当作专业建议。
+6. **方言与媒体语**：是否标注了地域/圈层边界；是否先作为听辨材料而不是通用模板。
+7. **朗读与音频**（后续）：读音、重音、停顿、语调、敬语语气是否匹配场景。
+
+## 应用内审校（Windows / Android）
+
+1. 打开「我的学习」→「内容与审核」→「本地审校模式」。
+2. 逐条打开场景或对话，阅读日语参考与教学提示，选择「待审 / 通过 / 需修改」，填写具体意见并保存。
+3. 在页面右上角导出审校 JSON；它会同时复制到剪贴板并写入应用本机数据目录的 `kotobapath_review.json`。
+4. 把导出的 JSON 交给开发者，运行：
+
+```powershell
+python tools/apply_review.py path\to\kotobapath_review.json
+```
+
+脚本会校验条目 ID 与状态，生成 `review/review_status.json` 和 `review/审校结果摘要.md`；未填写的条目自动保持 `pending`，不会修改课程 JSON，也不会把未审内容标为通过。当前仓库附带的 `review_status.json` 是“全部待审”的初始快照。
+
+## 审校后如何回写
+
+把填写后的 CSV 或导出的 JSON 返回给开发者。审校结果不会自动发布：需逐条核对差异、更新对应 JSON 内容，再重新运行测试与构建。任何未填写的行继续按 `pending` 处理，不要默认视为通过。
+"""
+(OUT / "审校说明.md").write_text(guide, encoding="utf-8")
+print(f"wrote {OUT / '审校说明.md'}")
+print(f"summary scenes={len(curriculum['scenes'])} words={len(curriculum['words'])} dialogues={len(dialogues['dialogues'])} turns={len(dialogue_rows)}")

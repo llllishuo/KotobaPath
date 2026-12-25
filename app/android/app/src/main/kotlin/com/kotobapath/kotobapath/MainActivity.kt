@@ -1,1 +1,5 @@
-cGFja2FnZSBjb20ua290b2JhcGF0aC5rb3RvYmFwYXRoDQoNCmltcG9ydCBpby5mbHV0dGVyLmVtYmVkZGluZy5hbmRyb2lkLkZsdXR0ZXJBY3Rpdml0eQ0KDQpjbGFzcyBNYWluQWN0aXZpdHkgOiBGbHV0dGVyQWN0aXZpdHkoKQ0K
+package com.kotobapath.kotobapath
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()

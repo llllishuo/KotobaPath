@@ -1,1 +1,44 @@
-Ly8gTG9jYWwgR3JhZGxlIGluaXQgc2NyaXB0IGZvciBLb3RvYmFQYXRoIGJ1aWxkcy4KLy8gUHJlcGVuZHMgcmVhY2hhYmxlIENoaW5hIG1pcnJvcnMgZm9yIGV2ZXJ5IHJlcG9zaXRvcnkgaGFuZGxlciwgaW5jbHVkaW5nIHRoZQovLyBpbmNsdWRlZCBGbHV0dGVyIEdyYWRsZSBwbHVnaW4gYnVpbGQuIERvZXMgbm90IGFkZCBwcm9qZWN0IHJlcG9zaXRvcmllcywKLy8gYXZvaWRpbmcgdGhlIHJlcG9zaXRvcnktbW9kZSBjb25mbGljdCBjYXVzZWQgYnkgdGhlIG1hY2hpbmUncyBnbG9iYWwgaW5pdCBzY3JpcHQuCmRlZiBtaXJyb3JzID0gWwogICAgJ2h0dHBzOi8vbWF2ZW4uYWxpeXVuLmNvbS9yZXBvc2l0b3J5L2dvb2dsZScsCiAgICAnaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvY2VudHJhbCcsCiAgICAnaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvcHVibGljJywKICAgICdodHRwczovL21hdmVuLmFsaXl1bi5jb20vcmVwb3NpdG9yeS9ncmFkbGUtcGx1Z2luJywKICAgICdodHRwczovL21pcnJvcnMuY2xvdWQudGVuY2VudC5jb20vbmV4dXMvcmVwb3NpdG9yeS9tYXZlbi1wdWJsaWMvJywKICAgICdodHRwczovL3JlcG8uaHVhd2VpY2xvdWQuY29tL3JlcG9zaXRvcnkvbWF2ZW4vJywKXQoKZGVmIGFkZE1pcnJvcnMgPSB7IHJlcG9zLCBib29sZWFuIGNsZWFyRmlyc3QgPSBmYWxzZSAtPgogICAgaWYgKGNsZWFyRmlyc3QpIHsKICAgICAgICByZXBvcy5jbGVhcigpCiAgICB9CiAgICBtaXJyb3JzLmVhY2ggeyBtYXZlblVybCAtPgogICAgICAgIHJlcG9zLm1hdmVuIHsgdXJsID0gdXJpKG1hdmVuVXJsKSB9CiAgICB9Cn0KCnNldHRpbmdzRXZhbHVhdGVkIHsgc2V0dGluZ3MgLT4KICAgIGFkZE1pcnJvcnMoc2V0dGluZ3MucGx1Z2luTWFuYWdlbWVudC5yZXBvc2l0b3JpZXMsIGZhbHNlKQogICAgLy8gT25seSB0aGUgaW5jbHVkZWQgZmx1dHRlcl90b29scy9ncmFkbGUgYnVpbGQgbmVlZHMgaXRzIEdvb2dsZS9DZW50cmFsCiAgICAvLyByZXBvc2l0b3JpZXMgcmVwbGFjZWQuIERvIE5PVCBjbGVhciByZXBvc2l0b3JpZXMgZm9yIHRoZSBhcHAgYnVpbGQ6CiAgICAvLyBGbHV0dGVyIGluamVjdHMgaXRzIGxvY2FsIGVuZ2luZSBNYXZlbiByZXBvc2l0b3J5IHRoZXJlIGF0IHNldHRpbmdzIHRpbWUuCiAgICBkZWYgbm9ybWFsaXplZCA9IHNldHRpbmdzLnJvb3REaXIuYWJzb2x1dGVQYXRoLnJlcGxhY2UoJ1xcJywgJy8nKQogICAgZGVmIGlzRmx1dHRlclBsdWdpbkJ1aWxkID0gbm9ybWFsaXplZC5lbmRzV2l0aCgnL3BhY2thZ2VzL2ZsdXR0ZXJfdG9vbHMvZ3JhZGxlJykKICAgIGFkZE1pcnJvcnMoc2V0dGluZ3MuZGVwZW5kZW5jeVJlc29sdXRpb25NYW5hZ2VtZW50LnJlcG9zaXRvcmllcywgaXNGbHV0dGVyUGx1Z2luQnVpbGQpCiAgICBwcmludGxuICJLT1RPQkFQQVRIX0lOSVQgc2V0dGluZ3M9JHtub3JtYWxpemVkfSBjbGVhckRlcGVuZGVuY3lSZXBvcz0ke2lzRmx1dHRlclBsdWdpbkJ1aWxkfSIKfQoKLy8gU29tZSBGbHV0dGVyIHBsdWdpbnMgKGUuZy4gZmx1dHRlcl90dHMpIGRlY2xhcmUgYnVpbGRzY3JpcHQgcmVwb3NpdG9yaWVzCi8vIHdpdGggZ29vZ2xlKCkgZmlyc3QuIEFkZCBtaXJyb3JzIHRvIGJ1aWxkc2NyaXB0IHJlcG9zaXRvcmllcyBvbmx5OyBkbyBOT1QKLy8gYWRkIHRvIHByb2plY3QgZGVwZW5kZW5jeSByZXBvc2l0b3JpZXMgaGVyZSwgYmVjYXVzZSB0aGUgaW5jbHVkZWQgRmx1dHRlcgovLyBHcmFkbGUgYnVpbGQgZm9yYmlkcyBwcm9qZWN0IHJlcG9zaXRvcmllcy4KYWxscHJvamVjdHMgewogICAgYnVpbGRzY3JpcHQgewogICAgICAgIHJlcG9zaXRvcmllcyB7CiAgICAgICAgICAgIGFkZE1pcnJvcnMoZGVsZWdhdGUsIGZhbHNlKQogICAgICAgIH0KICAgIH0KfQo=
+// Local Gradle init script for KotobaPath builds.
+// Prepends reachable China mirrors for every repository handler, including the
+// included Flutter Gradle plugin build. Does not add project repositories,
+// avoiding the repository-mode conflict caused by the machine's global init script.
+def mirrors = [
+    'https://maven.aliyun.com/repository/google',
+    'https://maven.aliyun.com/repository/central',
+    'https://maven.aliyun.com/repository/public',
+    'https://maven.aliyun.com/repository/gradle-plugin',
+    'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/',
+    'https://repo.huaweicloud.com/repository/maven/',
+]
+
+def addMirrors = { repos, boolean clearFirst = false ->
+    if (clearFirst) {
+        repos.clear()
+    }
+    mirrors.each { mavenUrl ->
+        repos.maven { url = uri(mavenUrl) }
+    }
+}
+
+settingsEvaluated { settings ->
+    addMirrors(settings.pluginManagement.repositories, false)
+    // Only the included flutter_tools/gradle build needs its Google/Central
+    // repositories replaced. Do NOT clear repositories for the app build:
+    // Flutter injects its local engine Maven repository there at settings time.
+    def normalized = settings.rootDir.absolutePath.replace('\\', '/')
+    def isFlutterPluginBuild = normalized.endsWith('/packages/flutter_tools/gradle')
+    addMirrors(settings.dependencyResolutionManagement.repositories, isFlutterPluginBuild)
+    println "KOTOBAPATH_INIT settings=${normalized} clearDependencyRepos=${isFlutterPluginBuild}"
+}
+
+// Some Flutter plugins (e.g. flutter_tts) declare buildscript repositories
+// with google() first. Add mirrors to buildscript repositories only; do NOT
+// add to project dependency repositories here, because the included Flutter
+// Gradle build forbids project repositories.
+allprojects {
+    buildscript {
+        repositories {
+            addMirrors(delegate, false)
+        }
+    }
+}

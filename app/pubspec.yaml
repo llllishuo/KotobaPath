@@ -1,1 +1,31 @@
-bmFtZToga290b2JhcGF0aApkZXNjcmlwdGlvbjogIuiogOi3ryBLb3RvYmFQYXRoIOKAlCDml6Xor63lrabkuaDlupTnlKjvvIhXaW5kb3dzIC8gQW5kcm9pZO+8iSIKcHVibGlzaF90bzogJ25vbmUnCnZlcnNpb246IDEuMC4wKzEKCmVudmlyb25tZW50OgogIHNkazogXjMuMTQuNAoKZGVwZW5kZW5jaWVzOgogIGZsdXR0ZXI6CiAgICBzZGs6IGZsdXR0ZXIKICBtYXRlcmlhbF91aTogXjEuMTQuMAogIGZsdXR0ZXJfdHRzOiBeNC4yLjUKICByZWNvcmQ6IF43LjIuMAogIGF1ZGlvcGxheWVyczogXjYuOC4xCiAgcGF0aF9wcm92aWRlcjogXjIuMS43CiAgIyAyLjMueCBwdWxscyB0aGUgSk5JIG5hdGl2ZSBicmlkZ2UgKHJlcXVpcmVzIENNYWtlIDMuMjIuMSBpbiB0aGUgU0RLKS4KICAjIFRoaXMgYXBwIG9ubHkgbmVlZHMgdGhlIGFwcC1zdXBwb3J0IGRpcmVjdG9yeSwgc28gdXNlIHRoZSBtZXRob2QtY2hhbm5lbAogICMgaW1wbGVtZW50YXRpb24gd2l0aG91dCB0aGUgbmF0aXZlIEpOSSBkZXBlbmRlbmN5LgogIHBhdGhfcHJvdmlkZXJfYW5kcm9pZDogMi4yLjIzCgpkZXZfZGVwZW5kZW5jaWVzOgogIGZsdXR0ZXJfdGVzdDoKICAgIHNkazogZmx1dHRlcgogIGZsdXR0ZXJfbGludHM6IF42LjAuMAoKZmx1dHRlcjoKICB1c2VzLW1hdGVyaWFsLWRlc2lnbjogdHJ1ZQogIGFzc2V0czoKICAgIC0gYXNzZXRzL2NvbnRlbnQvY3VycmljdWx1bS5qc29uCiAgICAtIGFzc2V0cy9jb250ZW50L2RpYWxvZ3Vlcy5qc29uCg==
+name: kotobapath
+description: "言路 KotobaPath — 日语学习应用（Windows / Android）"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  flutter_tts: ^4.2.5
+  record: ^7.2.0
+  audioplayers: ^6.8.1
+  path_provider: ^2.1.7
+  # 2.3.x pulls the JNI native bridge (requires CMake 3.22.1 in the SDK).
+  # This app only needs the app-support directory, so use the method-channel
+  # implementation without the native JNI dependency.
+  path_provider_android: 2.2.23
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/curriculum.json
+    - assets/content/dialogues.json

@@ -1,1 +1,43 @@
-I2luY2x1ZGUgPGZsdXR0ZXIvZGFydF9wcm9qZWN0Lmg+DQojaW5jbHVkZSA8Zmx1dHRlci9mbHV0dGVyX3ZpZXdfY29udHJvbGxlci5oPg0KI2luY2x1ZGUgPHdpbmRvd3MuaD4NCg0KI2luY2x1ZGUgImZsdXR0ZXJfd2luZG93LmgiDQojaW5jbHVkZSAidXRpbHMuaCINCg0KaW50IEFQSUVOVFJZIHdXaW5NYWluKF9Jbl8gSElOU1RBTkNFIGluc3RhbmNlLCBfSW5fb3B0XyBISU5TVEFOQ0UgcHJldiwNCiAgICAgICAgICAgICAgICAgICAgICBfSW5fIHdjaGFyX3QgKmNvbW1hbmRfbGluZSwgX0luXyBpbnQgc2hvd19jb21tYW5kKSB7DQogIC8vIEF0dGFjaCB0byBjb25zb2xlIHdoZW4gcHJlc2VudCAoZS5nLiwgJ2ZsdXR0ZXIgcnVuJykgb3IgY3JlYXRlIGENCiAgLy8gbmV3IGNvbnNvbGUgd2hlbiBydW5uaW5nIHdpdGggYSBkZWJ1Z2dlci4NCiAgaWYgKCE6OkF0dGFjaENvbnNvbGUoQVRUQUNIX1BBUkVOVF9QUk9DRVNTKSAmJiA6OklzRGVidWdnZXJQcmVzZW50KCkpIHsNCiAgICBDcmVhdGVBbmRBdHRhY2hDb25zb2xlKCk7DQogIH0NCg0KICAvLyBJbml0aWFsaXplIENPTSwgc28gdGhhdCBpdCBpcyBhdmFpbGFibGUgZm9yIHVzZSBpbiB0aGUgbGlicmFyeSBhbmQvb3INCiAgLy8gcGx1Z2lucy4NCiAgOjpDb0luaXRpYWxpemVFeChudWxscHRyLCBDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQpOw0KDQogIGZsdXR0ZXI6OkRhcnRQcm9qZWN0IHByb2plY3QoTCJkYXRhIik7DQoNCiAgc3RkOjp2ZWN0b3I8c3RkOjpzdHJpbmc+IGNvbW1hbmRfbGluZV9hcmd1bWVudHMgPQ0KICAgICAgR2V0Q29tbWFuZExpbmVBcmd1bWVudHMoKTsNCg0KICBwcm9qZWN0LnNldF9kYXJ0X2VudHJ5cG9pbnRfYXJndW1lbnRzKHN0ZDo6bW92ZShjb21tYW5kX2xpbmVfYXJndW1lbnRzKSk7DQoNCiAgRmx1dHRlcldpbmRvdyB3aW5kb3cocHJvamVjdCk7DQogIFdpbjMyV2luZG93OjpQb2ludCBvcmlnaW4oMTAsIDEwKTsNCiAgV2luMzJXaW5kb3c6OlNpemUgc2l6ZSgxMjgwLCA3MjApOw0KICBpZiAoIXdpbmRvdy5DcmVhdGUoTCJLb3RvYmFQYXRoIiwgb3JpZ2luLCBzaXplKSkgew0KICAgIHJldHVybiBFWElUX0ZBSUxVUkU7DQogIH0NCiAgd2luZG93LlNldFF1aXRPbkNsb3NlKHRydWUpOw0KDQogIDo6TVNHIG1zZzsNCiAgd2hpbGUgKDo6R2V0TWVzc2FnZSgmbXNnLCBudWxscHRyLCAwLCAwKSkgew0KICAgIDo6VHJhbnNsYXRlTWVzc2FnZSgmbXNnKTsNCiAgICA6OkRpc3BhdGNoTWVzc2FnZSgmbXNnKTsNCiAgfQ0KDQogIDo6Q29VbmluaXRpYWxpemUoKTsNCiAgcmV0dXJuIEVYSVRfU1VDQ0VTUzsNCn0NCg==
+#include <flutter/dart_project.h>
+#include <flutter/flutter_view_controller.h>
+#include <windows.h>
+
+#include "flutter_window.h"
+#include "utils.h"
+
+int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
+                      _In_ wchar_t *command_line, _In_ int show_command) {
+  // Attach to console when present (e.g., 'flutter run') or create a
+  // new console when running with a debugger.
+  if (!::AttachConsole(ATTACH_PARENT_PROCESS) && ::IsDebuggerPresent()) {
+    CreateAndAttachConsole();
+  }
+
+  // Initialize COM, so that it is available for use in the library and/or
+  // plugins.
+  ::CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
+
+  flutter::DartProject project(L"data");
+
+  std::vector<std::string> command_line_arguments =
+      GetCommandLineArguments();
+
+  project.set_dart_entrypoint_arguments(std::move(command_line_arguments));
+
+  FlutterWindow window(project);
+  Win32Window::Point origin(10, 10);
+  Win32Window::Size size(1280, 720);
+  if (!window.Create(L"KotobaPath", origin, size)) {
+    return EXIT_FAILURE;
+  }
+  window.SetQuitOnClose(true);
+
+  ::MSG msg;
+  while (::GetMessage(&msg, nullptr, 0, 0)) {
+    ::TranslateMessage(&msg);
+    ::DispatchMessage(&msg);
+  }
+
+  ::CoUninitialize();
+  return EXIT_SUCCESS;
+}

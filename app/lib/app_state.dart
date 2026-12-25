@@ -1,1 +1,594 @@
-Ly8g6KiA6LevIEtvdG9iYVBhdGgg5bqU55So54q25oCB44CB5a2m5Lmg6K6h5YiS5LiO6Ze06ZqU5aSN5LmgDQppbXBvcnQgJ2RhcnQ6YXN5bmMnOw0KaW1wb3J0ICdkYXJ0OmNvbnZlcnQnOw0KaW1wb3J0ICdkYXJ0OmlvJzsNCg0KaW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXIvZm91bmRhdGlvbi5kYXJ0JzsNCmltcG9ydCAncGFja2FnZTpwYXRoX3Byb3ZpZGVyL3BhdGhfcHJvdmlkZXIuZGFydCc7DQoNCmltcG9ydCAnbW9kZWxzLmRhcnQnOw0KDQpjbGFzcyBBcHBTZXR0aW5ncyB7DQogIFN0cmluZyBnb2FsOw0KICBpbnQgZGFpbHlNaW51dGVzOw0KICBMaXN0PGludD4gd2Vla2RheXM7DQogIFN0cmluZyBwcmVmZXJlbmNlOw0KICBib29sIG9uYm9hcmRpbmdEb25lOw0KICBib29sIGRhcmtNb2RlOw0KICBib29sIHNob3dSb21hamk7DQogIGJvb2wgdHRzRW5hYmxlZDsNCiAgU3RyaW5nIHJldmlld2VyTmFtZTsNCg0KICBBcHBTZXR0aW5ncyh7DQogICAgdGhpcy5nb2FsID0gJ+aXpeW4uOeUn+a0uycsDQogICAgdGhpcy5kYWlseU1pbnV0ZXMgPSAxNSwNCiAgICB0aGlzLndlZWtkYXlzID0gY29uc3QgWzEsIDIsIDMsIDQsIDUsIDYsIDddLA0KICAgIHRoaXMucHJlZmVyZW5jZSA9ICflnYfooaEnLA0KICAgIHRoaXMub25ib2FyZGluZ0RvbmUgPSBmYWxzZSwNCiAgICB0aGlzLmRhcmtNb2RlID0gZmFsc2UsDQogICAgdGhpcy5zaG93Um9tYWppID0gdHJ1ZSwNCiAgICB0aGlzLnR0c0VuYWJsZWQgPSB0cnVlLA0KICAgIHRoaXMucmV2aWV3ZXJOYW1lID0gJycsDQogIH0pOw0KDQogIE1hcDxTdHJpbmcsIGR5bmFtaWM+IHRvSnNvbigpID0+IHsNCiAgICAgICAgJ2dvYWwnOiBnb2FsLA0KICAgICAgICAnZGFpbHlNaW51dGVzJzogZGFpbHlNaW51dGVzLA0KICAgICAgICAnd2Vla2RheXMnOiB3ZWVrZGF5cywNCiAgICAgICAgJ3ByZWZlcmVuY2UnOiBwcmVmZXJlbmNlLA0KICAgICAgICAnb25ib2FyZGluZ0RvbmUnOiBvbmJvYXJkaW5nRG9uZSwNCiAgICAgICAgJ2RhcmtNb2RlJzogZGFya01vZGUsDQogICAgICAgICdzaG93Um9tYWppJzogc2hvd1JvbWFqaSwNCiAgICAgICAgJ3R0c0VuYWJsZWQnOiB0dHNFbmFibGVkLA0KICAgICAgICAncmV2aWV3ZXJOYW1lJzogcmV2aWV3ZXJOYW1lLA0KICAgICAgfTsNCg0KICBmYWN0b3J5IEFwcFNldHRpbmdzLmZyb21Kc29uKE1hcDxTdHJpbmcsIGR5bmFtaWM+IGopID0+IEFwcFNldHRpbmdzKA0KICAgICAgICBnb2FsOiBqWydnb2FsJ10gYXMgU3RyaW5nPyA/PyAn5pel5bi455Sf5rS7JywNCiAgICAgICAgZGFpbHlNaW51dGVzOiBqWydkYWlseU1pbnV0ZXMnXSBhcyBpbnQ/ID8/IDE1LA0KICAgICAgICB3ZWVrZGF5czogKGpbJ3dlZWtkYXlzJ10gYXMgTGlzdD8pDQogICAgICAgICAgICAgICAgPy5tYXAoKGUpID0+IGUgYXMgaW50KQ0KICAgICAgICAgICAgICAgIC50b0xpc3QoKSA/Pw0KICAgICAgICAgICAgWzEsIDIsIDMsIDQsIDUsIDYsIDddLA0KICAgICAgICBwcmVmZXJlbmNlOiBqWydwcmVmZXJlbmNlJ10gYXMgU3RyaW5nPyA/PyAn5Z2H6KGhJywNCiAgICAgICAgb25ib2FyZGluZ0RvbmU6IGpbJ29uYm9hcmRpbmdEb25lJ10gYXMgYm9vbD8gPz8gZmFsc2UsDQogICAgICAgIGRhcmtNb2RlOiBqWydkYXJrTW9kZSddIGFzIGJvb2w/ID8/IGZhbHNlLA0KICAgICAgICBzaG93Um9tYWppOiBqWydzaG93Um9tYWppJ10gYXMgYm9vbD8gPz8gdHJ1ZSwNCiAgICAgICAgdHRzRW5hYmxlZDogalsndHRzRW5hYmxlZCddIGFzIGJvb2w/ID8/IHRydWUsDQogICAgICAgIHJldmlld2VyTmFtZTogalsncmV2aWV3ZXJOYW1lJ10gYXMgU3RyaW5nPyA/PyAnJywNCiAgICAgICk7DQp9DQoNCmNsYXNzIERhaWx5VGFzayB7DQogIGZpbmFsIFN0cmluZyBpZDsNCiAgZmluYWwgU3RyaW5nIHRpdGxlOw0KICBmaW5hbCBTdHJpbmcgc3VidGl0bGU7DQogIGZpbmFsIGludCBjb3VudDsNCiAgZmluYWwgU3RyaW5nIGtpbmQ7DQogIERhaWx5VGFzayh7DQogICAgcmVxdWlyZWQgdGhpcy5pZCwNCiAgICByZXF1aXJlZCB0aGlzLnRpdGxlLA0KICAgIHJlcXVpcmVkIHRoaXMuc3VidGl0bGUsDQogICAgcmVxdWlyZWQgdGhpcy5jb3VudCwNCiAgICByZXF1aXJlZCB0aGlzLmtpbmQsDQogIH0pOw0KfQ0KDQpjbGFzcyBBcHBTdGF0ZSBleHRlbmRzIENoYW5nZU5vdGlmaWVyIHsNCiAgZmluYWwgQ29udGVudFJlcG9zaXRvcnkgcmVwbzsNCiAgQXBwU2V0dGluZ3Mgc2V0dGluZ3M7DQogIE1hcDxTdHJpbmcsIFN0dWR5UHJvZ3Jlc3M+IHByb2dyZXNzOw0KICBTZXQ8U3RyaW5nPiBmYXZvcml0ZXM7DQogIFNldDxTdHJpbmc+IGNvbXBsZXRlZERpYWxvZ3VlczsNCiAgTWFwPFN0cmluZywgaW50PiBzaGFkb3dpbmdSYXRpbmdzOw0KICBNYXA8U3RyaW5nLCBTdHJpbmc+IHJldmlld1N0YXR1c2VzOw0KICBNYXA8U3RyaW5nLCBTdHJpbmc+IHJldmlld0NvbW1lbnRzOw0KICBNYXA8U3RyaW5nLCBTdHJpbmc+IHJldmlld1VwZGF0ZWQ7DQogIE1hcDxTdHJpbmcsIGludD4gc3R1ZHlMb2c7DQogIE1hcDxTdHJpbmcsIGJvb2w+IHRvZGF5VGFza0RvbmU7DQogIFN0cmluZyB0b2RheVRhc2tEYXRlOw0KICBpbnQgdG90YWxBbnN3ZXJlZDsNCiAgaW50IHRvdGFsQ29ycmVjdDsNCiAgU3RyaW5nPyBfc3RvcmFnZVBhdGg7DQogIFRpbWVyPyBfc2F2ZVRpbWVyOw0KICBib29sIHN0b3JhZ2VBdmFpbGFibGUgPSB0cnVlOw0KDQogIEFwcFN0YXRlLl8oew0KICAgIHJlcXVpcmVkIHRoaXMucmVwbywNCiAgICByZXF1aXJlZCB0aGlzLnNldHRpbmdzLA0KICAgIHJlcXVpcmVkIHRoaXMucHJvZ3Jlc3MsDQogICAgcmVxdWlyZWQgdGhpcy5mYXZvcml0ZXMsDQogICAgcmVxdWlyZWQgdGhpcy5jb21wbGV0ZWREaWFsb2d1ZXMsDQogICAgcmVxdWlyZWQgdGhpcy5zaGFkb3dpbmdSYXRpbmdzLA0KICAgIHJlcXVpcmVkIHRoaXMucmV2aWV3U3RhdHVzZXMsDQogICAgcmVxdWlyZWQgdGhpcy5yZXZpZXdDb21tZW50cywNCiAgICByZXF1aXJlZCB0aGlzLnJldmlld1VwZGF0ZWQsDQogICAgcmVxdWlyZWQgdGhpcy5zdHVkeUxvZywNCiAgICByZXF1aXJlZCB0aGlzLnRvZGF5VGFza0RvbmUsDQogICAgcmVxdWlyZWQgdGhpcy50b2RheVRhc2tEYXRlLA0KICAgIHRoaXMudG90YWxBbnN3ZXJlZCA9IDAsDQogICAgdGhpcy50b3RhbENvcnJlY3QgPSAwLA0KICB9KTsNCg0KICBmYWN0b3J5IEFwcFN0YXRlLm1lbW9yeShDb250ZW50UmVwb3NpdG9yeSByZXBvKSB7DQogICAgZmluYWwgc3RhdGUgPSBBcHBTdGF0ZS5fKA0KICAgICAgcmVwbzogcmVwbywNCiAgICAgIHNldHRpbmdzOiBBcHBTZXR0aW5ncygpLA0KICAgICAgcHJvZ3Jlc3M6IHt9LA0KICAgICAgZmF2b3JpdGVzOiB7fSwNCiAgICAgIGNvbXBsZXRlZERpYWxvZ3Vlczoge30sDQogICAgICBzaGFkb3dpbmdSYXRpbmdzOiB7fSwNCiAgICAgIHJldmlld1N0YXR1c2VzOiB7fSwNCiAgICAgIHJldmlld0NvbW1lbnRzOiB7fSwNCiAgICAgIHJldmlld1VwZGF0ZWQ6IHt9LA0KICAgICAgc3R1ZHlMb2c6IHt9LA0KICAgICAgdG9kYXlUYXNrRG9uZToge30sDQogICAgICB0b2RheVRhc2tEYXRlOiBkYXlLZXkoRGF0ZVRpbWUubm93KCkpLA0KICAgICk7DQogICAgc3RhdGUuc3RvcmFnZUF2YWlsYWJsZSA9IGZhbHNlOw0KICAgIHJldHVybiBzdGF0ZTsNCiAgfQ0KDQogIHN0YXRpYyBGdXR1cmU8QXBwU3RhdGU+IGxvYWQoQ29udGVudFJlcG9zaXRvcnkgcmVwbykgYXN5bmMgeyAgICB2YXIgc2V0dGluZ3MgPSBBcHBTZXR0aW5ncygpOw0KICAgIHZhciBwcm9ncmVzcyA9IDxTdHJpbmcsIFN0dWR5UHJvZ3Jlc3M+e307DQogICAgdmFyIGZhdm9yaXRlcyA9IDxTdHJpbmc+e307DQogICAgdmFyIGNvbXBsZXRlZERpYWxvZ3VlcyA9IDxTdHJpbmc+e307DQogICAgdmFyIHNoYWRvd2luZ1JhdGluZ3MgPSA8U3RyaW5nLCBpbnQ+e307DQogICAgdmFyIHJldmlld1N0YXR1c2VzID0gPFN0cmluZywgU3RyaW5nPnt9Ow0KICAgIHZhciByZXZpZXdDb21tZW50cyA9IDxTdHJpbmcsIFN0cmluZz57fTsNCiAgICB2YXIgcmV2aWV3VXBkYXRlZCA9IDxTdHJpbmcsIFN0cmluZz57fTsNCiAgICB2YXIgc3R1ZHlMb2cgPSA8U3RyaW5nLCBpbnQ+e307DQogICAgdmFyIGRvbmUgPSA8U3RyaW5nLCBib29sPnt9Ow0KICAgIHZhciBkYXRlID0gZGF5S2V5KERhdGVUaW1lLm5vdygpKTsNCiAgICB2YXIgdG90YWxBbnN3ZXJlZCA9IDA7DQogICAgdmFyIHRvdGFsQ29ycmVjdCA9IDA7DQogICAgU3RyaW5nPyBwYXRoOw0KICAgIHZhciBhdmFpbGFibGUgPSB0cnVlOw0KICAgIHRyeSB7DQogICAgICBmaW5hbCBkaXIgPSBhd2FpdCBnZXRBcHBsaWNhdGlvblN1cHBvcnREaXJlY3RvcnkoKTsNCiAgICAgIGZpbmFsIGZpbGUgPSBGaWxlKCcke2Rpci5wYXRofSR7UGxhdGZvcm0ucGF0aFNlcGFyYXRvcn1rb3RvYmFwYXRoX3N0YXRlLmpzb24nKTsNCiAgICAgIHBhdGggPSBmaWxlLnBhdGg7DQogICAgICBpZiAoYXdhaXQgZmlsZS5leGlzdHMoKSkgew0KICAgICAgICBmaW5hbCBtYXAgPSBqc29uRGVjb2RlKGF3YWl0IGZpbGUucmVhZEFzU3RyaW5nKCkpIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+Ow0KICAgICAgICBzZXR0aW5ncyA9IEFwcFNldHRpbmdzLmZyb21Kc29uKG1hcFsnc2V0dGluZ3MnXSBhcyBNYXA8U3RyaW5nLCBkeW5hbWljPj8gPz8ge30pOw0KICAgICAgICBmaW5hbCBwID0gbWFwWydwcm9ncmVzcyddIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+PyA/PyB7fTsNCiAgICAgICAgcHJvZ3Jlc3MgPSBwLm1hcCgoaywgdikgPT4gTWFwRW50cnkoaywgU3R1ZHlQcm9ncmVzcy5mcm9tSnNvbih2IGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+KSkpOw0KICAgICAgICBmYXZvcml0ZXMgPSAoKG1hcFsnZmF2b3JpdGVzJ10gYXMgTGlzdD8pID8/IFtdKS5tYXAoKGUpID0+IGUgYXMgU3RyaW5nKS50b1NldCgpOw0KICAgICAgICBjb21wbGV0ZWREaWFsb2d1ZXMgPSAoKG1hcFsnY29tcGxldGVkRGlhbG9ndWVzJ10gYXMgTGlzdD8pID8/IFtdKS5tYXAoKGUpID0+IGUgYXMgU3RyaW5nKS50b1NldCgpOw0KICAgICAgICBzaGFkb3dpbmdSYXRpbmdzID0gKChtYXBbJ3NoYWRvd2luZ1JhdGluZ3MnXSBhcyBNYXA/KSA/PyB7fSkubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrIGFzIFN0cmluZywgdiBhcyBpbnQpKTsNCiAgICAgICAgcmV2aWV3U3RhdHVzZXMgPSAoKG1hcFsncmV2aWV3U3RhdHVzZXMnXSBhcyBNYXA/KSA/PyB7fSkubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrIGFzIFN0cmluZywgdiBhcyBTdHJpbmcpKTsNCiAgICAgICAgcmV2aWV3Q29tbWVudHMgPSAoKG1hcFsncmV2aWV3Q29tbWVudHMnXSBhcyBNYXA/KSA/PyB7fSkubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrIGFzIFN0cmluZywgdiBhcyBTdHJpbmcpKTsNCiAgICAgICAgcmV2aWV3VXBkYXRlZCA9ICgobWFwWydyZXZpZXdVcGRhdGVkJ10gYXMgTWFwPykgPz8ge30pLm1hcCgoaywgdikgPT4gTWFwRW50cnkoayBhcyBTdHJpbmcsIHYgYXMgU3RyaW5nKSk7DQogICAgICAgIHN0dWR5TG9nID0gKChtYXBbJ3N0dWR5TG9nJ10gYXMgTWFwPykgPz8ge30pLm1hcCgoaywgdikgPT4gTWFwRW50cnkoayBhcyBTdHJpbmcsIHYgYXMgaW50KSk7DQogICAgICAgIHRvdGFsQW5zd2VyZWQgPSBtYXBbJ3RvdGFsQW5zd2VyZWQnXSBhcyBpbnQ/ID8/IDA7DQogICAgICAgIHRvdGFsQ29ycmVjdCA9IG1hcFsndG90YWxDb3JyZWN0J10gYXMgaW50PyA/PyAwOw0KICAgICAgICBkb25lID0gKChtYXBbJ3RvZGF5VGFza0RvbmUnXSBhcyBNYXA/KSA/PyB7fSkubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrIGFzIFN0cmluZywgdiBhcyBib29sKSk7DQogICAgICAgIGRhdGUgPSBtYXBbJ3RvZGF5VGFza0RhdGUnXSBhcyBTdHJpbmc/ID8/IGRhdGU7DQogICAgICB9DQogICAgfSBjYXRjaCAoXykgew0KICAgICAgYXZhaWxhYmxlID0gZmFsc2U7DQogICAgfQ0KICAgIGZpbmFsIHN0YXRlID0gQXBwU3RhdGUuXygNCiAgICAgIHJlcG86IHJlcG8sDQogICAgICBzZXR0aW5nczogc2V0dGluZ3MsDQogICAgICBwcm9ncmVzczogcHJvZ3Jlc3MsDQogICAgICBmYXZvcml0ZXM6IGZhdm9yaXRlcywNCiAgICAgIGNvbXBsZXRlZERpYWxvZ3VlczogY29tcGxldGVkRGlhbG9ndWVzLA0KICAgICAgc2hhZG93aW5nUmF0aW5nczogc2hhZG93aW5nUmF0aW5ncywNCiAgICAgIHJldmlld1N0YXR1c2VzOiByZXZpZXdTdGF0dXNlcywNCiAgICAgIHJldmlld0NvbW1lbnRzOiByZXZpZXdDb21tZW50cywNCiAgICAgIHJldmlld1VwZGF0ZWQ6IHJldmlld1VwZGF0ZWQsDQogICAgICBzdHVkeUxvZzogc3R1ZHlMb2csDQogICAgICB0b2RheVRhc2tEb25lOiBkb25lLA0KICAgICAgdG9kYXlUYXNrRGF0ZTogZGF0ZSwNCiAgICAgIHRvdGFsQW5zd2VyZWQ6IHRvdGFsQW5zd2VyZWQsDQogICAgICB0b3RhbENvcnJlY3Q6IHRvdGFsQ29ycmVjdCwNCiAgICApOw0KICAgIHN0YXRlLl9zdG9yYWdlUGF0aCA9IHBhdGg7DQogICAgc3RhdGUuc3RvcmFnZUF2YWlsYWJsZSA9IGF2YWlsYWJsZTsNCiAgICBzdGF0ZS5fcmVzZXRUYXNrc0lmTmV3RGF5KCk7DQogICAgcmV0dXJuIHN0YXRlOw0KICB9DQoNCiAgc3RhdGljIFN0cmluZyBkYXlLZXkoRGF0ZVRpbWUgZCkgPT4NCiAgICAgICcke2QueWVhci50b1N0cmluZygpLnBhZExlZnQoNCwgJzAnKX0tJHtkLm1vbnRoLnRvU3RyaW5nKCkucGFkTGVmdCgyLCAnMCcpfS0ke2QuZGF5LnRvU3RyaW5nKCkucGFkTGVmdCgyLCAnMCcpfSc7DQoNCiAgdm9pZCBfcmVzZXRUYXNrc0lmTmV3RGF5KCkgew0KICAgIGZpbmFsIHRvZGF5ID0gZGF5S2V5KERhdGVUaW1lLm5vdygpKTsNCiAgICBpZiAodG9kYXlUYXNrRGF0ZSAhPSB0b2RheSkgew0KICAgICAgdG9kYXlUYXNrRGF0ZSA9IHRvZGF5Ow0KICAgICAgdG9kYXlUYXNrRG9uZSA9IHt9Ow0KICAgIH0NCiAgfQ0KDQogIEZ1dHVyZTx2b2lkPiBfcGVyc2lzdCgpIGFzeW5jIHsNCiAgICBpZiAoX3N0b3JhZ2VQYXRoID09IG51bGwpIHJldHVybjsNCiAgICB0cnkgew0KICAgICAgZmluYWwgZmlsZSA9IEZpbGUoX3N0b3JhZ2VQYXRoISk7DQogICAgICBmaW5hbCBtYXAgPSB7DQogICAgICAgICdzY2hlbWEnOiAxLA0KICAgICAgICAnc2V0dGluZ3MnOiBzZXR0aW5ncy50b0pzb24oKSwNCiAgICAgICAgJ3Byb2dyZXNzJzogcHJvZ3Jlc3MubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrLCB2LnRvSnNvbigpKSksDQogICAgICAgICdmYXZvcml0ZXMnOiBmYXZvcml0ZXMudG9MaXN0KCksDQogICAgICAgICdjb21wbGV0ZWREaWFsb2d1ZXMnOiBjb21wbGV0ZWREaWFsb2d1ZXMudG9MaXN0KCksDQogICAgICAgICdzaGFkb3dpbmdSYXRpbmdzJzogc2hhZG93aW5nUmF0aW5ncywNCiAgICAgICAgJ3Jldmlld1N0YXR1c2VzJzogcmV2aWV3U3RhdHVzZXMsDQogICAgICAgICdyZXZpZXdDb21tZW50cyc6IHJldmlld0NvbW1lbnRzLA0KICAgICAgICAncmV2aWV3VXBkYXRlZCc6IHJldmlld1VwZGF0ZWQsDQogICAgICAgICdzdHVkeUxvZyc6IHN0dWR5TG9nLA0KICAgICAgICAndG90YWxBbnN3ZXJlZCc6IHRvdGFsQW5zd2VyZWQsDQogICAgICAgICd0b3RhbENvcnJlY3QnOiB0b3RhbENvcnJlY3QsDQogICAgICAgICd0b2RheVRhc2tEb25lJzogdG9kYXlUYXNrRG9uZSwNCiAgICAgICAgJ3RvZGF5VGFza0RhdGUnOiB0b2RheVRhc2tEYXRlLA0KICAgICAgfTsNCiAgICAgIGF3YWl0IGZpbGUud3JpdGVBc1N0cmluZyhqc29uRW5jb2RlKG1hcCkpOw0KICAgIH0gY2F0Y2ggKF8pIHsNCiAgICAgIC8vIOWtmOWCqOWksei0peS4jemYu+WhnuWtpuS5oO+8m+ahjOmdoi/np7vliqjnq6/kuIvmrKHlhpnlhaXkvJrph43or5XjgIINCiAgICB9DQogIH0NCg0KICB2b2lkIF9zYXZlU29vbigpIHsNCiAgICBfc2F2ZVRpbWVyPy5jYW5jZWwoKTsNCiAgICBfc2F2ZVRpbWVyID0gVGltZXIoY29uc3QgRHVyYXRpb24obWlsbGlzZWNvbmRzOiAyNTApLCAoKSB7DQogICAgICB1bmF3YWl0ZWQoX3BlcnNpc3QoKSk7DQogICAgfSk7DQogIH0NCg0KICBAb3ZlcnJpZGUNCiAgdm9pZCBkaXNwb3NlKCkgew0KICAgIF9zYXZlVGltZXI/LmNhbmNlbCgpOw0KICAgIHVuYXdhaXRlZChfcGVyc2lzdCgpKTsNCiAgICBzdXBlci5kaXNwb3NlKCk7DQogIH0NCg0KICBGdXR1cmU8dm9pZD4gc2F2ZU5vdygpID0+IF9wZXJzaXN0KCk7DQoNCiAgdm9pZCBjb21wbGV0ZU9uYm9hcmRpbmcoKSB7DQogICAgc2V0dGluZ3Mub25ib2FyZGluZ0RvbmUgPSB0cnVlOw0KICAgIG5vdGlmeUxpc3RlbmVycygpOw0KICAgIF9zYXZlU29vbigpOw0KICB9DQoNCiAgdm9pZCB1cGRhdGVTZXR0aW5ncyh2b2lkIEZ1bmN0aW9uKEFwcFNldHRpbmdzIHMpIGNoYW5nZSkgew0KICAgIGNoYW5nZShzZXR0aW5ncyk7DQogICAgbm90aWZ5TGlzdGVuZXJzKCk7DQogICAgX3NhdmVTb29uKCk7DQogIH0NCg0KICBMaXN0PFN0cmluZz4gZ2V0IHByZWZlcnJlZERvbWFpbnMgew0KICAgIHN3aXRjaCAoc2V0dGluZ3MuZ29hbCkgew0KICAgICAgY2FzZSAn5peF6KGM5pel6K+tJzoNCiAgICAgICAgcmV0dXJuIFsnZDAxJywgJ2QwMicsICdkMDMnLCAnZDA0JywgJ2QyNycsICdkMjgnLCAnZDM2J107DQogICAgICBjYXNlICfogYzlnLrllYbliqEnOg0KICAgICAgICByZXR1cm4gWydkMjEnLCAnZDIzJywgJ2QzMicsICdkMjUnLCAnZDIyJywgJ2QyMCcsICdkMjQnXTsNCiAgICAgIGNhc2UgJ+WKqOa8q+a4uOaIjyc6DQogICAgICAgIHJldHVybiBbJ2QzNCcsICdkMzAnLCAnZDMzJywgJ2QzNScsICdkMzYnLCAnZDEyJywgJ2QxOSddOw0KICAgICAgY2FzZSAn57O757uf5a2m5LmgJzoNCiAgICAgICAgcmV0dXJuIFsnZDAxJywgJ2QwMicsICdkMDMnLCAnZDExJywgJ2QxMicsICdkMjAnLCAnZDIxJywgJ2QzMScsICdkMzInXTsNCiAgICAgIGRlZmF1bHQ6DQogICAgICAgIHJldHVybiBbJ2QwMScsICdkMDInLCAnZDAzJywgJ2QwNCcsICdkMDUnLCAnZDA2JywgJ2QwNycsICdkMzEnLCAnZDEyJywgJ2QxNiddOw0KICAgIH0NCiAgfQ0KDQogIGJvb2wgZ2V0IGlzUmVzdERheSA9PiAhc2V0dGluZ3Mud2Vla2RheXMuY29udGFpbnMoRGF0ZVRpbWUubm93KCkud2Vla2RheSk7DQoNCiAgaW50IF90YXNrQ291bnQoaW50IGJhc2UsIHtpbnQgbWluID0gMiwgaW50IG1heCA9IDh9KSA9Pg0KICAgICAgKGJhc2UpLmNsYW1wKG1pbiwgbWF4KTsNCg0KICBMaXN0PERhaWx5VGFzaz4gYnVpbGREYWlseVBsYW4oKSB7DQogICAgX3Jlc2V0VGFza3NJZk5ld0RheSgpOw0KICAgIGZpbmFsIGR1ZUtleXMgPSBkdWVJdGVtczsNCiAgICBmaW5hbCByZXZpZXdDb3VudCA9IGR1ZUtleXMuaXNFbXB0eSA/IDUgOiBfdGFza0NvdW50KGR1ZUtleXMubGVuZ3RoLCBtaW46IDQsIG1heDogMTIpOw0KICAgIGZpbmFsIG5ld0NvdW50ID0gX3Rhc2tDb3VudChzZXR0aW5ncy5kYWlseU1pbnV0ZXMgfi8gNSwgbWluOiAyLCBtYXg6IDYpOw0KICAgIGZpbmFsIGthbmFDb3VudCA9IF90YXNrQ291bnQoc2V0dGluZ3MuZGFpbHlNaW51dGVzIH4vIDMsIG1pbjogNCwgbWF4OiAxMCk7DQogICAgZmluYWwgd29yZENvdW50ID0gX3Rhc2tDb3VudChzZXR0aW5ncy5kYWlseU1pbnV0ZXMgfi8gMywgbWluOiA0LCBtYXg6IDEwKTsNCiAgICByZXR1cm4gWw0KICAgICAgRGFpbHlUYXNrKA0KICAgICAgICBpZDogJ3JldmlldycsDQogICAgICAgIHRpdGxlOiAn5LuK5pel5aSN5LmgJywNCiAgICAgICAgc3VidGl0bGU6IGR1ZUtleXMuaXNFbXB0eSA/ICfmmoLml6DliLDmnJ/vvJrnlKjoloTlvLHpobnlt6nlm7rorrDlv4YnIDogJ+aMieWIsOacn+S4juiWhOW8semhueWuieaOkiAke2R1ZUtleXMubGVuZ3RofSDpobknLA0KICAgICAgICBjb3VudDogcmV2aWV3Q291bnQsDQogICAgICAgIGtpbmQ6ICdyZXZpZXcnLA0KICAgICAgKSwNCiAgICAgIERhaWx5VGFzaygNCiAgICAgICAgaWQ6ICdzY2VuZXMnLA0KICAgICAgICB0aXRsZTogJ+aWsOWcuuaZrycsDQogICAgICAgIHN1YnRpdGxlOiAn5oyJ44CMJHtzZXR0aW5ncy5nb2FsfeOAjeS8mOWFiOaMkSAkbmV3Q291bnQg5Liq5pyq5a2m5Zy65pmvJywNCiAgICAgICAgY291bnQ6IG5ld0NvdW50LA0KICAgICAgICBraW5kOiAnc2NlbmVzJywNCiAgICAgICksDQogICAgICBEYWlseVRhc2soDQogICAgICAgIGlkOiAna2FuYScsDQogICAgICAgIHRpdGxlOiAn5YGH5ZCN6K6t57uDJywNCiAgICAgICAgc3VidGl0bGU6ICflubPlgYflkI0gLyDniYflgYflkI0gwrcgJGthbmFDb3VudCDpopgnLA0KICAgICAgICBjb3VudDoga2FuYUNvdW50LA0KICAgICAgICBraW5kOiAna2FuYScsDQogICAgICApLA0KICAgICAgRGFpbHlUYXNrKA0KICAgICAgICBpZDogJ3dvcmRzJywNCiAgICAgICAgdGl0bGU6ICfljZXor43lm57lv4YnLA0KICAgICAgICBzdWJ0aXRsZTogJ+WcuuaZr+ivjeaxhyDCtyAkd29yZENvdW50IOmimCcsDQogICAgICAgIGNvdW50OiB3b3JkQ291bnQsDQogICAgICAgIGtpbmQ6ICd3b3JkcycsDQogICAgICApLA0KICAgIF07DQogIH0NCg0KICB2b2lkIG1hcmtUYXNrRG9uZShTdHJpbmcgaWQpIHsNCiAgICBfcmVzZXRUYXNrc0lmTmV3RGF5KCk7DQogICAgdG9kYXlUYXNrRG9uZVtpZF0gPSB0cnVlOw0KICAgIG5vdGlmeUxpc3RlbmVycygpOw0KICAgIF9zYXZlU29vbigpOw0KICB9DQoNCiAgaW50IGdldCB0b2RheURvbmVDb3VudCB7DQogICAgX3Jlc2V0VGFza3NJZk5ld0RheSgpOw0KICAgIHJldHVybiB0b2RheVRhc2tEb25lLnZhbHVlcy53aGVyZSgodikgPT4gdikubGVuZ3RoLmNsYW1wKDAsIDQpOw0KICB9DQoNCiAgU3R1ZHlQcm9ncmVzcyBwcm9ncmVzc09mKFN0cmluZyBrZXkpID0+IHByb2dyZXNzW2tleV0gPz8gU3R1ZHlQcm9ncmVzcygpOw0KDQogIExpc3Q8U3RyaW5nPiBnZXQgZHVlSXRlbXMgew0KICAgIGZpbmFsIG5vdyA9IERhdGVUaW1lLm5vdygpOw0KICAgIGZpbmFsIG91dCA9IHByb2dyZXNzLmVudHJpZXMNCiAgICAgICAgLndoZXJlKChlKSA9PiBlLnZhbHVlLmlzRHVlKG5vdykpDQogICAgICAgIC50b0xpc3QoKQ0KICAgICAgLi5zb3J0KChhLCBiKSA9PiAoYS52YWx1ZS5kdWUgPz8gbm93KS5jb21wYXJlVG8oYi52YWx1ZS5kdWUgPz8gbm93KSk7DQogICAgcmV0dXJuIG91dC5tYXAoKGUpID0+IGUua2V5KS50b0xpc3QoKTsNCiAgfQ0KDQogIGludCBnZXQgZHVlQ291bnQgPT4gZHVlSXRlbXMubGVuZ3RoOw0KDQogIExpc3Q8U3RyaW5nPiBnZXQgc3R1ZGllZEtleXMgPT4NCiAgICAgIHByb2dyZXNzLmVudHJpZXMud2hlcmUoKGUpID0+IGUudmFsdWUuc3R1ZGllZCkubWFwKChlKSA9PiBlLmtleSkudG9MaXN0KCk7DQoNCiAgTGlzdDxTdHJpbmc+IHdlYWtlc3RJdGVtcyhpbnQgbGltaXQpIHsNCiAgICBmaW5hbCBsaXN0ID0gcHJvZ3Jlc3MuZW50cmllcy53aGVyZSgoZSkgPT4gZS52YWx1ZS5zdHVkaWVkKS50b0xpc3QoKQ0KICAgICAgLi5zb3J0KChhLCBiKSB7DQogICAgICAgIGZpbmFsIGJveCA9IGEudmFsdWUuYm94LmNvbXBhcmVUbyhiLnZhbHVlLmJveCk7DQogICAgICAgIGlmIChib3ggIT0gMCkgcmV0dXJuIGJveDsNCiAgICAgICAgcmV0dXJuIGIudmFsdWUud3JvbmcuY29tcGFyZVRvKGEudmFsdWUud3JvbmcpOw0KICAgICAgfSk7DQogICAgcmV0dXJuIGxpc3QudGFrZShsaW1pdCkubWFwKChlKSA9PiBlLmtleSkudG9MaXN0KCk7DQogIH0NCg0KICBpbnQgZ2V0IHN0dWRpZWRTY2VuZUNvdW50IHsNCiAgICBmaW5hbCBpZHMgPSA8U3RyaW5nPnt9Ow0KICAgIGZvciAoZmluYWwgZW50cnkgaW4gcHJvZ3Jlc3MuZW50cmllcykgew0KICAgICAgaWYgKCFlbnRyeS52YWx1ZS5zdHVkaWVkKSBjb250aW51ZTsNCiAgICAgIGZpbmFsIGtleSA9IGVudHJ5LmtleTsNCiAgICAgIGlmIChrZXkuc3RhcnRzV2l0aCgnc2NlbmU6JykpIHsNCiAgICAgICAgZmluYWwgcGFydHMgPSBrZXkuc3BsaXQoJzonKTsNCiAgICAgICAgaWYgKHBhcnRzLmxlbmd0aCA+PSAzKSBpZHMuYWRkKCcke3BhcnRzWzBdfToke3BhcnRzWzFdfToke3BhcnRzWzJdfScpOw0KICAgICAgfQ0KICAgIH0NCiAgICByZXR1cm4gaWRzLmxlbmd0aDsNCiAgfQ0KDQogIGludCBnZXQgbWFzdGVyZWRJdGVtcyB7DQogICAgcmV0dXJuIHByb2dyZXNzLnZhbHVlcy53aGVyZSgocCkgPT4gcC5zdHVkaWVkICYmIHAuYm94ID49IDMpLmxlbmd0aDsNCiAgfQ0KDQogIGludCBnZXQgdG90YWxTdHVkaWVkID0+IHByb2dyZXNzLnZhbHVlcy53aGVyZSgocCkgPT4gcC5zdHVkaWVkKS5sZW5ndGg7DQoNCiAgaW50IGdldCBzdHJlYWsgew0KICAgIHZhciBjb3VudCA9IDA7DQogICAgdmFyIGRheSA9IERhdGVUaW1lLm5vdygpOw0KICAgIC8vIOS7iuWkqeayoeWtpuS9huS7juaYqOWkqei/nue7re+8jOS5n+aYvuekuuW9k+WJjei/nue7reWkqeaVsO+8iOS4jeWboOaXqeS4iuayoeWtpuiAjOW9kumbtu+8ieOAgg0KICAgIGlmICgoc3R1ZHlMb2dbZGF5S2V5KGRheSldID8/IDApID09IDApIHsNCiAgICAgIGRheSA9IGRheS5zdWJ0cmFjdChjb25zdCBEdXJhdGlvbihkYXlzOiAxKSk7DQogICAgfQ0KICAgIHdoaWxlICgoc3R1ZHlMb2dbZGF5S2V5KGRheSldID8/IDApID4gMCkgew0KICAgICAgY291bnQrKzsNCiAgICAgIGRheSA9IGRheS5zdWJ0cmFjdChjb25zdCBEdXJhdGlvbihkYXlzOiAxKSk7DQogICAgfQ0KICAgIHJldHVybiBjb3VudDsNCiAgfQ0KDQogIExpc3Q8TWFwRW50cnk8U3RyaW5nLCBpbnQ+PiBsYXN0U2V2ZW5EYXlzKCkgew0KICAgIGZpbmFsIG5vdyA9IERhdGVUaW1lLm5vdygpOw0KICAgIGZpbmFsIG91dCA9IDxNYXBFbnRyeTxTdHJpbmcsIGludD4+W107DQogICAgZm9yICh2YXIgaSA9IDY7IGkgPj0gMDsgaS0tKSB7DQogICAgICBmaW5hbCBkID0gbm93LnN1YnRyYWN0KER1cmF0aW9uKGRheXM6IGkpKTsNCiAgICAgIG91dC5hZGQoTWFwRW50cnkoZGF5S2V5KGQpLCBzdHVkeUxvZ1tkYXlLZXkoZCldID8/IDApKTsNCiAgICB9DQogICAgcmV0dXJuIG91dDsNCiAgfQ0KDQogIHZvaWQgdG9nZ2xlRmF2b3JpdGUoU3RyaW5nIHNjZW5lSWQpIHsNCiAgICBpZiAoIWZhdm9yaXRlcy5hZGQoc2NlbmVJZCkpIGZhdm9yaXRlcy5yZW1vdmUoc2NlbmVJZCk7DQogICAgbm90aWZ5TGlzdGVuZXJzKCk7DQogICAgX3NhdmVTb29uKCk7DQogIH0NCg0KICBib29sIGlzRmF2b3JpdGUoU3RyaW5nIHNjZW5lSWQpID0+IGZhdm9yaXRlcy5jb250YWlucyhzY2VuZUlkKTsNCg0KICB2b2lkIGNvbXBsZXRlRGlhbG9ndWUoU3RyaW5nIGlkKSB7DQogICAgaWYgKGNvbXBsZXRlZERpYWxvZ3Vlcy5hZGQoaWQpKSB7DQogICAgICBmaW5hbCB0b2RheSA9IGRheUtleShEYXRlVGltZS5ub3coKSk7DQogICAgICBzdHVkeUxvZ1t0b2RheV0gPSAoc3R1ZHlMb2dbdG9kYXldID8/IDApICsgMTsNCiAgICAgIG5vdGlmeUxpc3RlbmVycygpOw0KICAgICAgX3NhdmVTb29uKCk7DQogICAgfQ0KICB9DQoNCiAgYm9vbCBpc0RpYWxvZ3VlRG9uZShTdHJpbmcgaWQpID0+IGNvbXBsZXRlZERpYWxvZ3Vlcy5jb250YWlucyhpZCk7DQoNCiAgaW50IGdldCBjb21wbGV0ZWREaWFsb2d1ZUNvdW50ID0+IGNvbXBsZXRlZERpYWxvZ3Vlcy5sZW5ndGg7DQoNCiAgdm9pZCByYXRlU2hhZG93aW5nKFN0cmluZyBrZXksIGludCByYXRpbmcpIHsNCiAgICBmaW5hbCBmaXJzdCA9ICFzaGFkb3dpbmdSYXRpbmdzLmNvbnRhaW5zS2V5KGtleSk7DQogICAgc2hhZG93aW5nUmF0aW5nc1trZXldID0gcmF0aW5nOw0KICAgIGlmIChmaXJzdCkgew0KICAgICAgZmluYWwgdG9kYXkgPSBkYXlLZXkoRGF0ZVRpbWUubm93KCkpOw0KICAgICAgc3R1ZHlMb2dbdG9kYXldID0gKHN0dWR5TG9nW3RvZGF5XSA/PyAwKSArIDE7DQogICAgfQ0KICAgIG5vdGlmeUxpc3RlbmVycygpOw0KICAgIF9zYXZlU29vbigpOw0KICB9DQoNCiAgaW50PyBzaGFkb3dpbmdSYXRpbmcoU3RyaW5nIGtleSkgPT4gc2hhZG93aW5nUmF0aW5nc1trZXldOw0KDQogIGludCBnZXQgc2hhZG93aW5nQ291bnQgPT4gc2hhZG93aW5nUmF0aW5ncy5sZW5ndGg7DQoNCiAgSXRlcmFibGU8U3RyaW5nPiBnZXQgcmV2aWV3S2V5cyBzeW5jKiB7DQogICAgZm9yIChmaW5hbCBzIGluIHJlcG8uc2NlbmVzKSB7DQogICAgICB5aWVsZCBzLmlkOw0KICAgIH0NCiAgICBmb3IgKGZpbmFsIGQgaW4gcmVwby5kaWFsb2d1ZXMpIHsNCiAgICAgIHlpZWxkIGQuaWQ7DQogICAgfQ0KICB9DQoNCiAgU3RyaW5nIHJldmlld1N0YXR1c09mKFN0cmluZyBrZXkpID0+IHJldmlld1N0YXR1c2VzW2tleV0gPz8gJ3BlbmRpbmcnOw0KDQogIHZvaWQgc2V0UmV2aWV3RGVjaXNpb24oU3RyaW5nIGtleSwgU3RyaW5nIHN0YXR1cywgU3RyaW5nIGNvbW1lbnQpIHsNCiAgICByZXZpZXdTdGF0dXNlc1trZXldID0gc3RhdHVzOw0KICAgIHJldmlld0NvbW1lbnRzW2tleV0gPSBjb21tZW50LnRyaW0oKTsNCiAgICByZXZpZXdVcGRhdGVkW2tleV0gPSBEYXRlVGltZS5ub3coKS50b0lzbzg2MDFTdHJpbmcoKTsNCiAgICBub3RpZnlMaXN0ZW5lcnMoKTsNCiAgICBfc2F2ZVNvb24oKTsNCiAgfQ0KDQogIGludCByZXZpZXdDb3VudChTdHJpbmcgc3RhdHVzKSB7DQogICAgdmFyIG4gPSAwOw0KICAgIGZvciAoZmluYWwga2V5IGluIHJldmlld0tleXMpIHsNCiAgICAgIGlmIChyZXZpZXdTdGF0dXNPZihrZXkpID09IHN0YXR1cykgbisrOw0KICAgIH0NCiAgICByZXR1cm4gbjsNCiAgfQ0KDQogIE1hcDxTdHJpbmcsIGR5bmFtaWM+IGV4cG9ydFJldmlld0pzb24oKSB7DQogICAgZmluYWwgZGVjaXNpb25zID0gPFN0cmluZywgZHluYW1pYz57fTsNCiAgICBmb3IgKGZpbmFsIGtleSBpbiByZXZpZXdLZXlzKSB7DQogICAgICBkZWNpc2lvbnNba2V5XSA9IHsNCiAgICAgICAgJ3N0YXR1cyc6IHJldmlld1N0YXR1c09mKGtleSksDQogICAgICAgICdjb21tZW50JzogcmV2aWV3Q29tbWVudHNba2V5XSA/PyAnJywNCiAgICAgICAgJ3VwZGF0ZWRBdCc6IHJldmlld1VwZGF0ZWRba2V5XSA/PyAnJywNCiAgICAgIH07DQogICAgfQ0KICAgIHJldHVybiB7DQogICAgICAndmVyc2lvbic6IDEsDQogICAgICAnY29udGVudFZlcnNpb24nOiByZXBvLmNvbnRlbnRWZXJzaW9uLA0KICAgICAgJ2V4cG9ydGVkQXQnOiBEYXRlVGltZS5ub3coKS50b0lzbzg2MDFTdHJpbmcoKSwNCiAgICAgICdyZXZpZXdlcic6IHNldHRpbmdzLnJldmlld2VyTmFtZSwNCiAgICAgICdkZWNpc2lvbnMnOiBkZWNpc2lvbnMsDQogICAgfTsNCiAgfQ0KDQogIFN0cmluZyBleHBvcnRSZXZpZXdUZXh0KCkgPT4NCiAgICAgIGNvbnN0IEpzb25FbmNvZGVyLndpdGhJbmRlbnQoJyAgJykuY29udmVydChleHBvcnRSZXZpZXdKc29uKCkpOw0KDQogIHZvaWQgcmVjb3JkQW5zd2VyKFN0cmluZyBrZXksIGJvb2wgY29ycmVjdCkgew0KICAgIF9yZXNldFRhc2tzSWZOZXdEYXkoKTsNCiAgICBmaW5hbCBwID0gcHJvZ3Jlc3Nba2V5XSA/PyBTdHVkeVByb2dyZXNzKCk7DQogICAgcC5jb3JyZWN0ICs9IGNvcnJlY3QgPyAxIDogMDsNCiAgICBwLndyb25nICs9IGNvcnJlY3QgPyAwIDogMTsNCiAgICBwLmxhc3QgPSBEYXRlVGltZS5ub3coKTsNCiAgICBpZiAoY29ycmVjdCkgew0KICAgICAgcC5ib3ggPSAocC5ib3ggKyAxKS5jbGFtcCgwLCA1KTsNCiAgICAgIGZpbmFsIGRheXMgPSBbMCwgMSwgMywgNywgMTQsIDMwXVtwLmJveF07DQogICAgICBwLmR1ZSA9IERhdGVUaW1lLm5vdygpLmFkZChEdXJhdGlvbihkYXlzOiBkYXlzID09IDAgPyAwIDogZGF5cywgbWludXRlczogZGF5cyA9PSAwID8gMTAgOiAwKSk7DQogICAgfSBlbHNlIHsNCiAgICAgIHAuYm94ID0gKHAuYm94IC0gMSkuY2xhbXAoMCwgNSk7DQogICAgICBwLmR1ZSA9IERhdGVUaW1lLm5vdygpLmFkZChjb25zdCBEdXJhdGlvbihtaW51dGVzOiAxMCkpOw0KICAgIH0NCiAgICBwcm9ncmVzc1trZXldID0gcDsNCiAgICB0b3RhbEFuc3dlcmVkKys7DQogICAgaWYgKGNvcnJlY3QpIHRvdGFsQ29ycmVjdCsrOw0KICAgIGZpbmFsIHRvZGF5ID0gZGF5S2V5KERhdGVUaW1lLm5vdygpKTsNCiAgICBzdHVkeUxvZ1t0b2RheV0gPSAoc3R1ZHlMb2dbdG9kYXldID8/IDApICsgMTsNCiAgICBub3RpZnlMaXN0ZW5lcnMoKTsNCiAgICBfc2F2ZVNvb24oKTsNCiAgfQ0KDQogIExpc3Q8U2NlbmU+IG5leHROZXdTY2VuZXMoaW50IGNvdW50KSB7DQogICAgZmluYWwgcHJlZmVycmVkID0gcHJlZmVycmVkRG9tYWluczsNCiAgICBmaW5hbCBvcmRlcmVkID0gPFNjZW5lPltdOw0KICAgIGZvciAoZmluYWwgZGlkIGluIHByZWZlcnJlZCkgew0KICAgICAgb3JkZXJlZC5hZGRBbGwocmVwby5zY2VuZXNPZihkaWQpKTsNCiAgICB9DQogICAgb3JkZXJlZC5hZGRBbGwocmVwby5zY2VuZXMud2hlcmUoKHMpID0+ICFvcmRlcmVkLmNvbnRhaW5zKHMpKSk7DQogICAgZmluYWwgb3V0ID0gPFNjZW5lPltdOw0KICAgIGZvciAoZmluYWwgcyBpbiBvcmRlcmVkKSB7DQogICAgICBpZiAoIXByb2dyZXNzT2Yocy5wb2xpdGVLZXkpLnN0dWRpZWQgJiYgIXByb2dyZXNzT2Yocy5jYXN1YWxLZXkpLnN0dWRpZWQpIHsNCiAgICAgICAgb3V0LmFkZChzKTsNCiAgICAgICAgaWYgKG91dC5sZW5ndGggPj0gY291bnQpIGJyZWFrOw0KICAgICAgfQ0KICAgIH0NCiAgICBpZiAob3V0Lmxlbmd0aCA8IGNvdW50KSB7DQogICAgICBmb3IgKGZpbmFsIHMgaW4gb3JkZXJlZCkgew0KICAgICAgICBpZiAoIW91dC5jb250YWlucyhzKSkgew0KICAgICAgICAgIG91dC5hZGQocyk7DQogICAgICAgICAgaWYgKG91dC5sZW5ndGggPj0gY291bnQpIGJyZWFrOw0KICAgICAgICB9DQogICAgICB9DQogICAgfQ0KICAgIHJldHVybiBvdXQ7DQogIH0NCg0KICBMaXN0PFdvcmRJdGVtPiBwaWNrV29yZHMoaW50IGNvdW50KSB7DQogICAgZmluYWwgcHJlZmVycmVkID0gcHJlZmVycmVkRG9tYWluczsNCiAgICBmaW5hbCB3b3JkcyA9IDxXb3JkSXRlbT5bXTsNCiAgICBmb3IgKGZpbmFsIGRpZCBpbiBwcmVmZXJyZWQpIHsNCiAgICAgIHdvcmRzLmFkZEFsbChyZXBvLndvcmRzT2YoZGlkKSk7DQogICAgfQ0KICAgIHdvcmRzLmFkZEFsbChyZXBvLndvcmRzLndoZXJlKCh3KSA9PiAhd29yZHMuY29udGFpbnModykpKTsNCiAgICBmaW5hbCBmcmVzaCA9IHdvcmRzLndoZXJlKCh3KSA9PiAhcHJvZ3Jlc3NPZih3LmlkKS5zdHVkaWVkKS50b0xpc3QoKTsNCiAgICBmaW5hbCBwb29sID0gZnJlc2guaXNOb3RFbXB0eSA/IGZyZXNoIDogd29yZHM7DQogICAgcmV0dXJuIHBvb2wudGFrZShjb3VudCkudG9MaXN0KCk7DQogIH0NCg0KICBMaXN0PEthbmFJdGVtPiBwaWNrS2FuYShpbnQgY291bnQpIHsNCiAgICBmaW5hbCBiYXNpYyA9IHJlcG8ua2FuYS53aGVyZSgoaykgPT4gay5iYXNpYykudG9MaXN0KCk7DQogICAgZmluYWwgZnJlc2ggPSBiYXNpYy53aGVyZSgoaykgPT4gIXByb2dyZXNzT2Yoay5pZCkuc3R1ZGllZCkudG9MaXN0KCk7DQogICAgZmluYWwgcG9vbCA9IGZyZXNoLmlzTm90RW1wdHkgPyBmcmVzaCA6IGJhc2ljOw0KICAgIHJldHVybiBwb29sLnRha2UoY291bnQpLnRvTGlzdCgpOw0KICB9DQoNCiAgTWFwPFN0cmluZywgZHluYW1pYz4gYmFja3VwSnNvbigpID0+IHsNCiAgICAgICAgJ3NjaGVtYSc6IDEsDQogICAgICAgICdleHBvcnRlZEF0JzogRGF0ZVRpbWUubm93KCkudG9Jc284NjAxU3RyaW5nKCksDQogICAgICAgICdzZXR0aW5ncyc6IHNldHRpbmdzLnRvSnNvbigpLA0KICAgICAgICAncHJvZ3Jlc3MnOiBwcm9ncmVzcy5tYXAoKGssIHYpID0+IE1hcEVudHJ5KGssIHYudG9Kc29uKCkpKSwNCiAgICAgICAgJ2Zhdm9yaXRlcyc6IGZhdm9yaXRlcy50b0xpc3QoKSwNCiAgICAgICAgJ2NvbXBsZXRlZERpYWxvZ3Vlcyc6IGNvbXBsZXRlZERpYWxvZ3Vlcy50b0xpc3QoKSwNCiAgICAgICAgJ3NoYWRvd2luZ1JhdGluZ3MnOiBzaGFkb3dpbmdSYXRpbmdzLA0KICAgICAgICAncmV2aWV3U3RhdHVzZXMnOiByZXZpZXdTdGF0dXNlcywNCiAgICAgICAgJ3Jldmlld0NvbW1lbnRzJzogcmV2aWV3Q29tbWVudHMsDQogICAgICAgICdyZXZpZXdVcGRhdGVkJzogcmV2aWV3VXBkYXRlZCwNCiAgICAgICAgJ3N0dWR5TG9nJzogc3R1ZHlMb2csDQogICAgICAgICd0b3RhbEFuc3dlcmVkJzogdG90YWxBbnN3ZXJlZCwNCiAgICAgICAgJ3RvdGFsQ29ycmVjdCc6IHRvdGFsQ29ycmVjdCwNCiAgICAgIH07DQoNCiAgU3RyaW5nIGV4cG9ydEJhY2t1cCgpID0+IGNvbnN0IEpzb25FbmNvZGVyLndpdGhJbmRlbnQoJyAgJykuY29udmVydChiYWNrdXBKc29uKCkpOw0KDQogIFN0cmluZz8gaW1wb3J0QmFja3VwKFN0cmluZyB0ZXh0KSB7DQogICAgdHJ5IHsNCiAgICAgIGZpbmFsIG1hcCA9IGpzb25EZWNvZGUodGV4dCkgYXMgTWFwPFN0cmluZywgZHluYW1pYz47DQogICAgICBpZiAobWFwWydzY2hlbWEnXSBpcyEgaW50IHx8IG1hcFsncHJvZ3Jlc3MnXSBpcyEgTWFwKSByZXR1cm4gJ+Wkh+S7veagvOW8j+S4jeato+ehru+8mue8uuWwkSBzY2hlbWEg5oiWIHByb2dyZXNz44CCJzsNCiAgICAgIGZpbmFsIHAgPSBtYXBbJ3Byb2dyZXNzJ10gYXMgTWFwPFN0cmluZywgZHluYW1pYz47DQogICAgICBmaW5hbCBwYXJzZWQgPSA8U3RyaW5nLCBTdHVkeVByb2dyZXNzPnt9Ow0KICAgICAgZm9yIChmaW5hbCBlIGluIHAuZW50cmllcykgew0KICAgICAgICBwYXJzZWRbZS5rZXldID0gU3R1ZHlQcm9ncmVzcy5mcm9tSnNvbihlLnZhbHVlIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+KTsNCiAgICAgIH0NCiAgICAgIHByb2dyZXNzID0gcGFyc2VkOw0KICAgICAgc2V0dGluZ3MgPSBBcHBTZXR0aW5ncy5mcm9tSnNvbihtYXBbJ3NldHRpbmdzJ10gYXMgTWFwPFN0cmluZywgZHluYW1pYz4/ID8/IHt9KTsNCiAgICAgIGZhdm9yaXRlcyA9ICgobWFwWydmYXZvcml0ZXMnXSBhcyBMaXN0PykgPz8gW10pLm1hcCgoZSkgPT4gZSBhcyBTdHJpbmcpLnRvU2V0KCk7DQogICAgICBjb21wbGV0ZWREaWFsb2d1ZXMgPSAoKG1hcFsnY29tcGxldGVkRGlhbG9ndWVzJ10gYXMgTGlzdD8pID8/IFtdKS5tYXAoKGUpID0+IGUgYXMgU3RyaW5nKS50b1NldCgpOw0KICAgICAgc2hhZG93aW5nUmF0aW5ncyA9ICgobWFwWydzaGFkb3dpbmdSYXRpbmdzJ10gYXMgTWFwPykgPz8ge30pLm1hcCgoaywgdikgPT4gTWFwRW50cnkoayBhcyBTdHJpbmcsIHYgYXMgaW50KSk7DQogICAgICByZXZpZXdTdGF0dXNlcyA9ICgobWFwWydyZXZpZXdTdGF0dXNlcyddIGFzIE1hcD8pID8/IHt9KS5tYXAoKGssIHYpID0+IE1hcEVudHJ5KGsgYXMgU3RyaW5nLCB2IGFzIFN0cmluZykpOw0KICAgICAgcmV2aWV3Q29tbWVudHMgPSAoKG1hcFsncmV2aWV3Q29tbWVudHMnXSBhcyBNYXA/KSA/PyB7fSkubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrIGFzIFN0cmluZywgdiBhcyBTdHJpbmcpKTsNCiAgICAgIHJldmlld1VwZGF0ZWQgPSAoKG1hcFsncmV2aWV3VXBkYXRlZCddIGFzIE1hcD8pID8/IHt9KS5tYXAoKGssIHYpID0+IE1hcEVudHJ5KGsgYXMgU3RyaW5nLCB2IGFzIFN0cmluZykpOw0KICAgICAgc3R1ZHlMb2cgPSAoKG1hcFsnc3R1ZHlMb2cnXSBhcyBNYXA/KSA/PyB7fSkubWFwKChrLCB2KSA9PiBNYXBFbnRyeShrIGFzIFN0cmluZywgdiBhcyBpbnQpKTsNCiAgICAgIHRvdGFsQW5zd2VyZWQgPSBtYXBbJ3RvdGFsQW5zd2VyZWQnXSBhcyBpbnQ/ID8/IDA7DQogICAgICB0b3RhbENvcnJlY3QgPSBtYXBbJ3RvdGFsQ29ycmVjdCddIGFzIGludD8gPz8gMDsNCiAgICAgIG5vdGlmeUxpc3RlbmVycygpOw0KICAgICAgX3NhdmVTb29uKCk7DQogICAgICByZXR1cm4gbnVsbDsNCiAgICB9IGNhdGNoIChfKSB7DQogICAgICByZXR1cm4gJ+aXoOazleino+aekOWkh+S7ve+8muivt+ehruiupOeymOi0tOeahOaYr+WujOaVtCBKU09O44CCJzsNCiAgICB9DQogIH0NCn0NCg==
+// 言路 KotobaPath 应用状态、学习计划与间隔复习
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/foundation.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'models.dart';
+
+class AppSettings {
+  String goal;
+  int dailyMinutes;
+  List<int> weekdays;
+  String preference;
+  bool onboardingDone;
+  bool darkMode;
+  bool showRomaji;
+  bool ttsEnabled;
+  String reviewerName;
+
+  AppSettings({
+    this.goal = '日常生活',
+    this.dailyMinutes = 15,
+    this.weekdays = const [1, 2, 3, 4, 5, 6, 7],
+    this.preference = '均衡',
+    this.onboardingDone = false,
+    this.darkMode = false,
+    this.showRomaji = true,
+    this.ttsEnabled = true,
+    this.reviewerName = '',
+  });
+
+  Map<String, dynamic> toJson() => {
+        'goal': goal,
+        'dailyMinutes': dailyMinutes,
+        'weekdays': weekdays,
+        'preference': preference,
+        'onboardingDone': onboardingDone,
+        'darkMode': darkMode,
+        'showRomaji': showRomaji,
+        'ttsEnabled': ttsEnabled,
+        'reviewerName': reviewerName,
+      };
+
+  factory AppSettings.fromJson(Map<String, dynamic> j) => AppSettings(
+        goal: j['goal'] as String? ?? '日常生活',
+        dailyMinutes: j['dailyMinutes'] as int? ?? 15,
+        weekdays: (j['weekdays'] as List?)
+                ?.map((e) => e as int)
+                .toList() ??
+            [1, 2, 3, 4, 5, 6, 7],
+        preference: j['preference'] as String? ?? '均衡',
+        onboardingDone: j['onboardingDone'] as bool? ?? false,
+        darkMode: j['darkMode'] as bool? ?? false,
+        showRomaji: j['showRomaji'] as bool? ?? true,
+        ttsEnabled: j['ttsEnabled'] as bool? ?? true,
+        reviewerName: j['reviewerName'] as String? ?? '',
+      );
+}
+
+class DailyTask {
+  final String id;
+  final String title;
+  final String subtitle;
+  final int count;
+  final String kind;
+  DailyTask({
+    required this.id,
+    required this.title,
+    required this.subtitle,
+    required this.count,
+    required this.kind,
+  });
+}
+
+class AppState extends ChangeNotifier {
+  final ContentRepository repo;
+  AppSettings settings;
+  Map<String, StudyProgress> progress;
+  Set<String> favorites;
+  Set<String> completedDialogues;
+  Map<String, int> shadowingRatings;
+  Map<String, String> reviewStatuses;
+  Map<String, String> reviewComments;
+  Map<String, String> reviewUpdated;
+  Map<String, int> studyLog;
+  Map<String, bool> todayTaskDone;
+  String todayTaskDate;
+  int totalAnswered;
+  int totalCorrect;
+  String? _storagePath;
+  Timer? _saveTimer;
+  bool storageAvailable = true;
+
+  AppState._({
+    required this.repo,
+    required this.settings,
+    required this.progress,
+    required this.favorites,
+    required this.completedDialogues,
+    required this.shadowingRatings,
+    required this.reviewStatuses,
+    required this.reviewComments,
+    required this.reviewUpdated,
+    required this.studyLog,
+    required this.todayTaskDone,
+    required this.todayTaskDate,
+    this.totalAnswered = 0,
+    this.totalCorrect = 0,
+  });
+
+  factory AppState.memory(ContentRepository repo) {
+    final state = AppState._(
+      repo: repo,
+      settings: AppSettings(),
+      progress: {},
+      favorites: {},
+      completedDialogues: {},
+      shadowingRatings: {},
+      reviewStatuses: {},
+      reviewComments: {},
+      reviewUpdated: {},
+      studyLog: {},
+      todayTaskDone: {},
+      todayTaskDate: dayKey(DateTime.now()),
+    );
+    state.storageAvailable = false;
+    return state;
+  }
+
+  static Future<AppState> load(ContentRepository repo) async {    var settings = AppSettings();
+    var progress = <String, StudyProgress>{};
+    var favorites = <String>{};
+    var completedDialogues = <String>{};
+    var shadowingRatings = <String, int>{};
+    var reviewStatuses = <String, String>{};
+    var reviewComments = <String, String>{};
+    var reviewUpdated = <String, String>{};
+    var studyLog = <String, int>{};
+    var done = <String, bool>{};
+    var date = dayKey(DateTime.now());
+    var totalAnswered = 0;
+    var totalCorrect = 0;
+    String? path;
+    var available = true;
+    try {
+      final dir = await getApplicationSupportDirectory();
+      final file = File('${dir.path}${Platform.pathSeparator}kotobapath_state.json');
+      path = file.path;
+      if (await file.exists()) {
+        final map = jsonDecode(await file.readAsString()) as Map<String, dynamic>;
+        settings = AppSettings.fromJson(map['settings'] as Map<String, dynamic>? ?? {});
+        final p = map['progress'] as Map<String, dynamic>? ?? {};
+        progress = p.map((k, v) => MapEntry(k, StudyProgress.fromJson(v as Map<String, dynamic>)));
+        favorites = ((map['favorites'] as List?) ?? []).map((e) => e as String).toSet();
+        completedDialogues = ((map['completedDialogues'] as List?) ?? []).map((e) => e as String).toSet();
+        shadowingRatings = ((map['shadowingRatings'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as int));
+        reviewStatuses = ((map['reviewStatuses'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as String));
+        reviewComments = ((map['reviewComments'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as String));
+        reviewUpdated = ((map['reviewUpdated'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as String));
+        studyLog = ((map['studyLog'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as int));
+        totalAnswered = map['totalAnswered'] as int? ?? 0;
+        totalCorrect = map['totalCorrect'] as int? ?? 0;
+        done = ((map['todayTaskDone'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as bool));
+        date = map['todayTaskDate'] as String? ?? date;
+      }
+    } catch (_) {
+      available = false;
+    }
+    final state = AppState._(
+      repo: repo,
+      settings: settings,
+      progress: progress,
+      favorites: favorites,
+      completedDialogues: completedDialogues,
+      shadowingRatings: shadowingRatings,
+      reviewStatuses: reviewStatuses,
+      reviewComments: reviewComments,
+      reviewUpdated: reviewUpdated,
+      studyLog: studyLog,
+      todayTaskDone: done,
+      todayTaskDate: date,
+      totalAnswered: totalAnswered,
+      totalCorrect: totalCorrect,
+    );
+    state._storagePath = path;
+    state.storageAvailable = available;
+    state._resetTasksIfNewDay();
+    return state;
+  }
+
+  static String dayKey(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+  void _resetTasksIfNewDay() {
+    final today = dayKey(DateTime.now());
+    if (todayTaskDate != today) {
+      todayTaskDate = today;
+      todayTaskDone = {};
+    }
+  }
+
+  Future<void> _persist() async {
+    if (_storagePath == null) return;
+    try {
+      final file = File(_storagePath!);
+      final map = {
+        'schema': 1,
+        'settings': settings.toJson(),
+        'progress': progress.map((k, v) => MapEntry(k, v.toJson())),
+        'favorites': favorites.toList(),
+        'completedDialogues': completedDialogues.toList(),
+        'shadowingRatings': shadowingRatings,
+        'reviewStatuses': reviewStatuses,
+        'reviewComments': reviewComments,
+        'reviewUpdated': reviewUpdated,
+        'studyLog': studyLog,
+        'totalAnswered': totalAnswered,
+        'totalCorrect': totalCorrect,
+        'todayTaskDone': todayTaskDone,
+        'todayTaskDate': todayTaskDate,
+      };
+      await file.writeAsString(jsonEncode(map));
+    } catch (_) {
+      // 存储失败不阻塞学习；桌面/移动端下次写入会重试。
+    }
+  }
+
+  void _saveSoon() {
+    _saveTimer?.cancel();
+    _saveTimer = Timer(const Duration(milliseconds: 250), () {
+      unawaited(_persist());
+    });
+  }
+
+  @override
+  void dispose() {
+    _saveTimer?.cancel();
+    unawaited(_persist());
+    super.dispose();
+  }
+
+  Future<void> saveNow() => _persist();
+
+  void completeOnboarding() {
+    settings.onboardingDone = true;
+    notifyListeners();
+    _saveSoon();
+  }
+
+  void updateSettings(void Function(AppSettings s) change) {
+    change(settings);
+    notifyListeners();
+    _saveSoon();
+  }
+
+  List<String> get preferredDomains {
+    switch (settings.goal) {
+      case '旅行日语':
+        return ['d01', 'd02', 'd03', 'd04', 'd27', 'd28', 'd36'];
+      case '职场商务':
+        return ['d21', 'd23', 'd32', 'd25', 'd22', 'd20', 'd24'];
+      case '动漫游戏':
+        return ['d34', 'd30', 'd33', 'd35', 'd36', 'd12', 'd19'];
+      case '系统学习':
+        return ['d01', 'd02', 'd03', 'd11', 'd12', 'd20', 'd21', 'd31', 'd32'];
+      default:
+        return ['d01', 'd02', 'd03', 'd04', 'd05', 'd06', 'd07', 'd31', 'd12', 'd16'];
+    }
+  }
+
+  bool get isRestDay => !settings.weekdays.contains(DateTime.now().weekday);
+
+  int _taskCount(int base, {int min = 2, int max = 8}) =>
+      (base).clamp(min, max);
+
+  List<DailyTask> buildDailyPlan() {
+    _resetTasksIfNewDay();
+    final dueKeys = dueItems;
+    final reviewCount = dueKeys.isEmpty ? 5 : _taskCount(dueKeys.length, min: 4, max: 12);
+    final newCount = _taskCount(settings.dailyMinutes ~/ 5, min: 2, max: 6);
+    final kanaCount = _taskCount(settings.dailyMinutes ~/ 3, min: 4, max: 10);
+    final wordCount = _taskCount(settings.dailyMinutes ~/ 3, min: 4, max: 10);
+    return [
+      DailyTask(
+        id: 'review',
+        title: '今日复习',
+        subtitle: dueKeys.isEmpty ? '暂无到期：用薄弱项巩固记忆' : '按到期与薄弱项安排 ${dueKeys.length} 项',
+        count: reviewCount,
+        kind: 'review',
+      ),
+      DailyTask(
+        id: 'scenes',
+        title: '新场景',
+        subtitle: '按「${settings.goal}」优先挑 $newCount 个未学场景',
+        count: newCount,
+        kind: 'scenes',
+      ),
+      DailyTask(
+        id: 'kana',
+        title: '假名训练',
+        subtitle: '平假名 / 片假名 · $kanaCount 题',
+        count: kanaCount,
+        kind: 'kana',
+      ),
+      DailyTask(
+        id: 'words',
+        title: '单词回忆',
+        subtitle: '场景词汇 · $wordCount 题',
+        count: wordCount,
+        kind: 'words',
+      ),
+    ];
+  }
+
+  void markTaskDone(String id) {
+    _resetTasksIfNewDay();
+    todayTaskDone[id] = true;
+    notifyListeners();
+    _saveSoon();
+  }
+
+  int get todayDoneCount {
+    _resetTasksIfNewDay();
+    return todayTaskDone.values.where((v) => v).length.clamp(0, 4);
+  }
+
+  StudyProgress progressOf(String key) => progress[key] ?? StudyProgress();
+
+  List<String> get dueItems {
+    final now = DateTime.now();
+    final out = progress.entries
+        .where((e) => e.value.isDue(now))
+        .toList()
+      ..sort((a, b) => (a.value.due ?? now).compareTo(b.value.due ?? now));
+    return out.map((e) => e.key).toList();
+  }
+
+  int get dueCount => dueItems.length;
+
+  List<String> get studiedKeys =>
+      progress.entries.where((e) => e.value.studied).map((e) => e.key).toList();
+
+  List<String> weakestItems(int limit) {
+    final list = progress.entries.where((e) => e.value.studied).toList()
+      ..sort((a, b) {
+        final box = a.value.box.compareTo(b.value.box);
+        if (box != 0) return box;
+        return b.value.wrong.compareTo(a.value.wrong);
+      });
+    return list.take(limit).map((e) => e.key).toList();
+  }
+
+  int get studiedSceneCount {
+    final ids = <String>{};
+    for (final entry in progress.entries) {
+      if (!entry.value.studied) continue;
+      final key = entry.key;
+      if (key.startsWith('scene:')) {
+        final parts = key.split(':');
+        if (parts.length >= 3) ids.add('${parts[0]}:${parts[1]}:${parts[2]}');
+      }
+    }
+    return ids.length;
+  }
+
+  int get masteredItems {
+    return progress.values.where((p) => p.studied && p.box >= 3).length;
+  }
+
+  int get totalStudied => progress.values.where((p) => p.studied).length;
+
+  int get streak {
+    var count = 0;
+    var day = DateTime.now();
+    // 今天没学但从昨天连续，也显示当前连续天数（不因早上没学而归零）。
+    if ((studyLog[dayKey(day)] ?? 0) == 0) {
+      day = day.subtract(const Duration(days: 1));
+    }
+    while ((studyLog[dayKey(day)] ?? 0) > 0) {
+      count++;
+      day = day.subtract(const Duration(days: 1));
+    }
+    return count;
+  }
+
+  List<MapEntry<String, int>> lastSevenDays() {
+    final now = DateTime.now();
+    final out = <MapEntry<String, int>>[];
+    for (var i = 6; i >= 0; i--) {
+      final d = now.subtract(Duration(days: i));
+      out.add(MapEntry(dayKey(d), studyLog[dayKey(d)] ?? 0));
+    }
+    return out;
+  }
+
+  void toggleFavorite(String sceneId) {
+    if (!favorites.add(sceneId)) favorites.remove(sceneId);
+    notifyListeners();
+    _saveSoon();
+  }
+
+  bool isFavorite(String sceneId) => favorites.contains(sceneId);
+
+  void completeDialogue(String id) {
+    if (completedDialogues.add(id)) {
+      final today = dayKey(DateTime.now());
+      studyLog[today] = (studyLog[today] ?? 0) + 1;
+      notifyListeners();
+      _saveSoon();
+    }
+  }
+
+  bool isDialogueDone(String id) => completedDialogues.contains(id);
+
+  int get completedDialogueCount => completedDialogues.length;
+
+  void rateShadowing(String key, int rating) {
+    final first = !shadowingRatings.containsKey(key);
+    shadowingRatings[key] = rating;
+    if (first) {
+      final today = dayKey(DateTime.now());
+      studyLog[today] = (studyLog[today] ?? 0) + 1;
+    }
+    notifyListeners();
+    _saveSoon();
+  }
+
+  int? shadowingRating(String key) => shadowingRatings[key];
+
+  int get shadowingCount => shadowingRatings.length;
+
+  Iterable<String> get reviewKeys sync* {
+    for (final s in repo.scenes) {
+      yield s.id;
+    }
+    for (final d in repo.dialogues) {
+      yield d.id;
+    }
+  }
+
+  String reviewStatusOf(String key) => reviewStatuses[key] ?? 'pending';
+
+  void setReviewDecision(String key, String status, String comment) {
+    reviewStatuses[key] = status;
+    reviewComments[key] = comment.trim();
+    reviewUpdated[key] = DateTime.now().toIso8601String();
+    notifyListeners();
+    _saveSoon();
+  }
+
+  int reviewCount(String status) {
+    var n = 0;
+    for (final key in reviewKeys) {
+      if (reviewStatusOf(key) == status) n++;
+    }
+    return n;
+  }
+
+  Map<String, dynamic> exportReviewJson() {
+    final decisions = <String, dynamic>{};
+    for (final key in reviewKeys) {
+      decisions[key] = {
+        'status': reviewStatusOf(key),
+        'comment': reviewComments[key] ?? '',
+        'updatedAt': reviewUpdated[key] ?? '',
+      };
+    }
+    return {
+      'version': 1,
+      'contentVersion': repo.contentVersion,
+      'exportedAt': DateTime.now().toIso8601String(),
+      'reviewer': settings.reviewerName,
+      'decisions': decisions,
+    };
+  }
+
+  String exportReviewText() =>
+      const JsonEncoder.withIndent('  ').convert(exportReviewJson());
+
+  void recordAnswer(String key, bool correct) {
+    _resetTasksIfNewDay();
+    final p = progress[key] ?? StudyProgress();
+    p.correct += correct ? 1 : 0;
+    p.wrong += correct ? 0 : 1;
+    p.last = DateTime.now();
+    if (correct) {
+      p.box = (p.box + 1).clamp(0, 5);
+      final days = [0, 1, 3, 7, 14, 30][p.box];
+      p.due = DateTime.now().add(Duration(days: days == 0 ? 0 : days, minutes: days == 0 ? 10 : 0));
+    } else {
+      p.box = (p.box - 1).clamp(0, 5);
+      p.due = DateTime.now().add(const Duration(minutes: 10));
+    }
+    progress[key] = p;
+    totalAnswered++;
+    if (correct) totalCorrect++;
+    final today = dayKey(DateTime.now());
+    studyLog[today] = (studyLog[today] ?? 0) + 1;
+    notifyListeners();
+    _saveSoon();
+  }
+
+  List<Scene> nextNewScenes(int count) {
+    final preferred = preferredDomains;
+    final ordered = <Scene>[];
+    for (final did in preferred) {
+      ordered.addAll(repo.scenesOf(did));
+    }
+    ordered.addAll(repo.scenes.where((s) => !ordered.contains(s)));
+    final out = <Scene>[];
+    for (final s in ordered) {
+      if (!progressOf(s.politeKey).studied && !progressOf(s.casualKey).studied) {
+        out.add(s);
+        if (out.length >= count) break;
+      }
+    }
+    if (out.length < count) {
+      for (final s in ordered) {
+        if (!out.contains(s)) {
+          out.add(s);
+          if (out.length >= count) break;
+        }
+      }
+    }
+    return out;
+  }
+
+  List<WordItem> pickWords(int count) {
+    final preferred = preferredDomains;
+    final words = <WordItem>[];
+    for (final did in preferred) {
+      words.addAll(repo.wordsOf(did));
+    }
+    words.addAll(repo.words.where((w) => !words.contains(w)));
+    final fresh = words.where((w) => !progressOf(w.id).studied).toList();
+    final pool = fresh.isNotEmpty ? fresh : words;
+    return pool.take(count).toList();
+  }
+
+  List<KanaItem> pickKana(int count) {
+    final basic = repo.kana.where((k) => k.basic).toList();
+    final fresh = basic.where((k) => !progressOf(k.id).studied).toList();
+    final pool = fresh.isNotEmpty ? fresh : basic;
+    return pool.take(count).toList();
+  }
+
+  Map<String, dynamic> backupJson() => {
+        'schema': 1,
+        'exportedAt': DateTime.now().toIso8601String(),
+        'settings': settings.toJson(),
+        'progress': progress.map((k, v) => MapEntry(k, v.toJson())),
+        'favorites': favorites.toList(),
+        'completedDialogues': completedDialogues.toList(),
+        'shadowingRatings': shadowingRatings,
+        'reviewStatuses': reviewStatuses,
+        'reviewComments': reviewComments,
+        'reviewUpdated': reviewUpdated,
+        'studyLog': studyLog,
+        'totalAnswered': totalAnswered,
+        'totalCorrect': totalCorrect,
+      };
+
+  String exportBackup() => const JsonEncoder.withIndent('  ').convert(backupJson());
+
+  String? importBackup(String text) {
+    try {
+      final map = jsonDecode(text) as Map<String, dynamic>;
+      if (map['schema'] is! int || map['progress'] is! Map) return '备份格式不正确：缺少 schema 或 progress。';
+      final p = map['progress'] as Map<String, dynamic>;
+      final parsed = <String, StudyProgress>{};
+      for (final e in p.entries) {
+        parsed[e.key] = StudyProgress.fromJson(e.value as Map<String, dynamic>);
+      }
+      progress = parsed;
+      settings = AppSettings.fromJson(map['settings'] as Map<String, dynamic>? ?? {});
+      favorites = ((map['favorites'] as List?) ?? []).map((e) => e as String).toSet();
+      completedDialogues = ((map['completedDialogues'] as List?) ?? []).map((e) => e as String).toSet();
+      shadowingRatings = ((map['shadowingRatings'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as int));
+      reviewStatuses = ((map['reviewStatuses'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as String));
+      reviewComments = ((map['reviewComments'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as String));
+      reviewUpdated = ((map['reviewUpdated'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as String));
+      studyLog = ((map['studyLog'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, v as int));
+      totalAnswered = map['totalAnswered'] as int? ?? 0;
+      totalCorrect = map['totalCorrect'] as int? ?? 0;
+      notifyListeners();
+      _saveSoon();
+      return null;
+    } catch (_) {
+      return '无法解析备份：请确认粘贴的是完整 JSON。';
+    }
+  }
+}

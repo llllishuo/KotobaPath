@@ -1,1 +1,48 @@
-IyBNaXNjZWxsYW5lb3VzDQoqLmNsYXNzDQoqLmxvZw0KKi5weWMNCiouc3dwDQouRFNfU3RvcmUNCi5hdG9tLw0KLmJ1aWxkLw0KLmJ1aWxkbG9nLw0KLmhpc3RvcnkNCi5zdm4vDQouc3dpZnRwbS8NCm1pZ3JhdGVfd29ya2luZ19kaXIvDQoNCiMgSW50ZWxsaUogcmVsYXRlZA0KKi5pbWwNCiouaXByDQoqLml3cw0KLmlkZWEvDQoNCiMgVGhlIC52c2NvZGUgZm9sZGVyIGNvbnRhaW5zIGxhdW5jaCBjb25maWd1cmF0aW9uIGFuZCB0YXNrcyB5b3UgY29uZmlndXJlIGluDQojIFZTIENvZGUgd2hpY2ggeW91IG1heSB3aXNoIHRvIGJlIGluY2x1ZGVkIGluIHZlcnNpb24gY29udHJvbCwgc28gdGhpcyBsaW5lDQojIGlzIGNvbW1lbnRlZCBvdXQgYnkgZGVmYXVsdC4NCiMudnNjb2RlLw0KDQojIEZsdXR0ZXIvRGFydC9QdWIgcmVsYXRlZA0KKiovZG9jL2FwaS8NCioqL2lvcy9GbHV0dGVyLy5sYXN0X2J1aWxkX2lkDQouZGFydF90b29sLw0KLmZsdXR0ZXItcGx1Z2lucy1kZXBlbmRlbmNpZXMNCi5wdWItY2FjaGUvDQoucHViLw0KL2J1aWxkLw0KL2NvdmVyYWdlLw0KDQojIFN5bWJvbGljYXRpb24gcmVsYXRlZA0KYXBwLiouc3ltYm9scw0KDQojIE9iZnVzY2F0aW9uIHJlbGF0ZWQNCmFwcC4qLm1hcC5qc29uDQoNCiMgQW5kcm9pZCBTdHVkaW8gd2lsbCBwbGFjZSBidWlsZCBhcnRpZmFjdHMgaGVyZQ0KL2FuZHJvaWQvYXBwL2RlYnVnDQovYW5kcm9pZC9hcHAvcHJvZmlsZQ0KL2FuZHJvaWQvYXBwL3JlbGVhc2UNCg0KIyBXaWRnZXQgUHJldmlldyByZWxhdGVkDQoud2lkZ2V0X3ByZXZpZXcvDQo=
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/

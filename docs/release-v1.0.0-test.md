@@ -1,1 +1,68 @@
-IyDoqIDot68gS290b2JhUGF0aCDCtyB2MS4wLjAtdGVzdCDlj5HooYzor7TmmI4KCioq5Y+R6KGM57G75Z6L77yaKiogR2l0SHViIFByZS1yZWxlYXNl77yI5YaF5rWL6aKE5Y+R5biD77yJICAKKirlj5HooYzml6XmnJ/vvJoqKiAyMDI2LTEyLTI177yIQXNpYS9TaGFuZ2hhae+8iSAgCioq5pSv5oyB5bmz5Y+w77yaKiogV2luZG93cyB4NjTjgIFBbmRyb2lkIDcuMCvvvIhtaW5TZGsgMjTvvIkKCiMjIOS4i+i9veS4juagoemqjAoKfCDlubPlj7AgfCDmlofku7YgfCBTSEEtMjU2IHwKfC0tLXwtLS18LS0tfAp8IFdpbmRvd3MgeDY0IHwgYEtvdG9iYVBhdGgtV2luZG93cy14NjQuemlwYCB8IGA3NGM0YjRjNDk0YzI5YjZmZjg0N2I3OTIwNWU0NTk0NmZiNThjZWRjYWY4MDFhYWExNmRlYjE5NzI2YTljNDc2YCB8CnwgQW5kcm9pZCB8IGBLb3RvYmFQYXRoLUFuZHJvaWQuYXBrYCB8IGAzODU0NTQyOWM0NWI2MGU4OWUzYmMyYTk2N2M1ZGZiMzc0MDM4YzA2ZTE0MTc0NWQ3M2I4Y2Y1MDA2ZGQzMDRjYCB8CgrmoKHpqozlkb3ku6TvvIhQb3dlclNoZWxs77yJ77yaCgpgYGBwb3dlcnNoZWxsCkdldC1GaWxlSGFzaCAuXEtvdG9iYVBhdGgtV2luZG93cy14NjQuemlwIC1BbGdvcml0aG0gU0hBMjU2CkdldC1GaWxlSGFzaCAuXEtvdG9iYVBhdGgtQW5kcm9pZC5hcGsgLUFsZ29yaXRobSBTSEEyNTYKYGBgCgpgU0hBMjU2U1VNUy50eHRgIOWQjOaXtuS9nOS4uuWPkeihjOmZhOS7tuaPkOS+m+OAggoKIyMg5pys54mI5YyF5ZCrCgotIDM4IOS4qumihuWfn+OAgTIwMCDkuKrlnLrmma/ljZXlhYPvvIjlj6blkKsgMTAg5Liq57u85ZCI5Yqf6IO95Zy65pmv77yJ77yM5q+P5Liq5Zy65pmv5ZCr56S86LKML+aVrOivreS4juaZrumAmi/pmo/mhI/ot6/nur/jgIIKLSAxMyDmrrXlpJrova7mg4Xmma/lr7nor53vvIg0MSDova7vvInvvIzmlK/mjIHplJnor6/lj43ppojjgIHpmpDol4/kuK3mloflkozml6DlrZfluZXmjJHmiJjjgIIKLSDlj6Por63ot5/or7vvvJrlkKzojIPkvosgLyDmhaLpgJ/jgIHlvZXpn7PjgIHlm57lkKzjgIHkuInmoaPoh6ror4TvvIjkuI3mmK/oh6rliqjlj5Hpn7Por4TliIbvvJvlvZXpn7PnprvpobXliKDpmaTjgIHkuI3kuIrkvKDvvInjgIIKLSDlgYflkI3jgIHor43msYfjgIHlkKzpn7PjgIHovpPlhaXjgIHor63kvZPliKTmlq3jgIHor63kuYnnkIbop6PjgIHnu7zlkIjkuI7pl7TpmpTlpI3kuaDjgIIKLSDmr4/ml6XlrabkuaDorqHliJLjgIHov57nu63lpKnmlbDjgIHkuIDlkajoioLlpY/jgIHoloTlvLHpobnjgIHmnKzlnLDlpIfku70v5oGi5aSN44CCCi0g5bqU55So5YaF5a6h5qCh5qih5byP77ya6YCQ5p2h4oCc5b6F5a6hIC8g6YCa6L+HIC8g6ZyA5L+u5pS54oCd44CB5a6h5qCh5oSP6KeB44CB5a+85Ye6IEpTT07vvJtgdG9vbHMvYXBwbHlfcmV2aWV3LnB5YCDmoKHpqozlubbnlJ/miJDmkZjopoHjgIIKLSBXaW5kb3dzIOS4jiBBbmRyb2lkIFJlbGVhc2Ug5p6E5bu66ISa5pys77yM5Y+v5aSN546w55Sf5oiQ5a6J6KOF5YyF5LiO5qCh6aqM5YC844CCCgojIyDlronoo4UKCiMjIyBXaW5kb3dzIHg2NAoKMS4g5LiL6L295bm26Kej5Y6LIGBLb3RvYmFQYXRoLVdpbmRvd3MteDY0LnppcGDjgIIKMi4g6L+Q6KGMIGBrb3RvYmFwYXRoLmV4ZWDjgIIKMy4g6IulIFNtYXJ0U2NyZWVuIOaPkOekuu+8jOmAieaLqeKAnOabtOWkmuS/oeaBryDihpIg5LuN6KaB6L+Q6KGM4oCd77yI5b2T5YmN54mI5pys5pyq562+5ZCN77yM5LuF55So5LqO5YaF5rWL77yJ44CCCgojIyMgQW5kcm9pZAoKMS4g5LiL6L29IGBLb3RvYmFQYXRoLUFuZHJvaWQuYXBrYOOAggoyLiDlnKjorr7lpIfkuIrlhYHorrjlronoo4XmnKrnn6XmnaXmupDlupTnlKjjgIIKMy4g5a6J6KOF5bm25ZCv5Yqo77yb5b2T5YmNIEFQSyDkvb/nlKggQW5kcm9pZCBEZWJ1ZyDor4Hkuabnrb7lkI3vvIzku4XnlKjkuo7lhoXmtYvvvIzkuI3og73kvZzkuLrllYblupflj5HluIPljIXjgIIKCiMjIOW3suefpemZkOWItgoKLSDlhajpg6jml6Xor63lhoXlrrnkuLogQUkg56eN5a2Q5qC356i/77yM5bCa5pyq57uP6L+H5pel6K+t5pWZ5biI5oiW5q+N6K+t57yW6L6R6YCQ5p2h5a6h5qC477yb5a6h5qCh54q25oCB5Yid5aeL5Li65YWo6YOoIGBwZW5kaW5nYOOAggotIOayoeacieivremfs+ivhuWIq+OAgeiHquWKqOWPkemfs+ivhOWIhuaIluWjsOiwgy/pn7PoioLnuqflj43ppojvvJvot5/or7vlvZXpn7PnmoTlrp7pmYXpuqblhYvpo47lvZXmlL7pnIDlnKggV2luZG93cyDkuI4gQW5kcm9pZCDnnJ/mnLrkurrlt6Xpqozor4HjgIIKLSDlpJrova7lr7nor53kuLrlm7rlrprpgInpobnlj43ppojvvIzkuI3mmK/oh6rnlLHop5LoibLkupLmjaLjgIHlvIDmlL7kuqTmtYHmiJYgQUkg6Zmq57uD44CCCi0g5Y+q5pyJ5pys5Zyw5a2Y5YKo5LiO5omL5Yqo5aSH5Lu96L+B56e777yM5rKh5pyJ6LSm5Y+344CB5LqR5ZCM5q2l5oiW6Ieq5Yqo5Yay56qB5ZCI5bm244CCCi0gQW5kcm9pZCDmnKrlgZrnnJ/mnLov5qih5ouf5Zmo6L+Q6KGM5rWL6K+V77ybV2luZG93cyDlt7Lpqozor4HlkK/liqjkuI7pobXpnaLmuLLmn5PvvIzkvYbml6DkuqTkupLlvI/puqblhYvpo47pqozor4HjgIIKLSBBbmRyb2lkIERlYnVnIOetvuWQjeOAgVdpbmRvd3Mg5pyq562+5ZCN77yb5pyq5LiK5p625bqU55So5ZWG5bqX77yM5peg6ZqQ56eB5pS/562W5LiO5aSa6K+t6KiA55WM6Z2i44CCCi0g5b2T5YmN5YaF5a656KeE5qih5Li6IDIwMCDlnLrmma8gLyAxOTAg6K+N5rGHIC8gMTQyIOWBh+WQjSAvIDEzIOWvueivne+8jOacqui+vuWIsOiuvuiuoeiuoeWIkuS4reWQjuacnyA4MDDigJMxMjAwIOivjeetieebruagh+OAggoKIyMg6aqM6K+BCgotIGBmbHV0dGVyIGFuYWx5emVg77yaTm8gaXNzdWVzIGZvdW5kCi0gYGZsdXR0ZXIgdGVzdGDvvJo4IOmhuemAmui/hwotIGB0b29scy9idWlsZF9yZWxlYXNlLnBzMWDvvJrnq6/liLDnq6/ov5DooYzmiJDlip8KLSBXaW5kb3dzIHppcO+8muino+WOi+WQjuWQr+WKqO+8jOeql+WPo+WTjeW6lOato+W4uAotIGB0b29scy9hcHBseV9yZXZpZXcucHlg77ya5YWo5b6F5a6h5a+85Ye65qCh6aqM6YCa6L+H77yI5Zy65pmvIDIwMOOAgeWvueivnSAxM++8iQotIEFuZHJvaWQgQVBL77yaYGFhcHRgIOaguOWvueWMheWQjSBgY29tLmtvdG9iYXBhdGgua290b2JhcGF0aGDjgIHlupTnlKjlkI3jgIzoqIDot68gS290b2JhUGF0aOOAjeOAgW1pblNkayAyNCAvIHRhcmdldFNkayAzNuOAgWBSRUNPUkRfQVVESU9gIOadg+mZkOOAgUZsdXR0ZXIg6LWE5rqQ5LiO5LiJIEFCSSDlvJXmk47lupMKCiMjIOWPjemmiAoK6K+36YCa6L+HIEdpdEh1YiBJc3N1ZXMg5Y+N6aaI6Zeu6aKY77yM5bm26ZmE5LiK5bmz5Y+w44CB5aSN546w5q2l6aqk5LiO6aKE5pyf57uT5p6c44CC5YaF5a6557qg6ZSZ6K+35bC96YeP5oyH5Ye65Zy65pmvL+WvueivnSBJROOAgeWOn+WPpeOAgeW7uuiuruivtOazleS4juS+neaNruOAggo=
+# 言路 KotobaPath · v1.0.0-test 发行说明
+
+**发行类型：** GitHub Pre-release（内测预发布）  
+**发行日期：** 2026-12-25（Asia/Shanghai）  
+**支持平台：** Windows x64、Android 7.0+（minSdk 24）
+
+## 下载与校验
+
+| 平台 | 文件 | SHA-256 |
+|---|---|---|
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `74c4b4c494c29b6ff847b79205e45946fb58cedcaf801aaa16deb19726a9c476` |
+| Android | `KotobaPath-Android.apk` | `38545429c45b60e89e3bc2a967c5dfb374038c06e141745d73b8cf5006dd304c` |
+
+校验命令（PowerShell）：
+
+```powershell
+Get-FileHash .\KotobaPath-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
+```
+
+`SHA256SUMS.txt` 同时作为发行附件提供。
+
+## 本版包含
+
+- 38 个领域、200 个场景单元（另含 10 个综合功能场景），每个场景含礼貌/敬语与普通/随意路线。
+- 13 段多轮情景对话（41 轮），支持错误反馈、隐藏中文和无字幕挑战。
+- 口语跟读：听范例 / 慢速、录音、回听、三档自评（不是自动发音评分；录音离页删除、不上传）。
+- 假名、词汇、听音、输入、语体判断、语义理解、综合与间隔复习。
+- 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
+- 应用内审校模式：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
+- Windows 与 Android Release 构建脚本，可复现生成安装包与校验值。
+
+## 安装
+
+### Windows x64
+
+1. 下载并解压 `KotobaPath-Windows-x64.zip`。
+2. 运行 `kotobapath.exe`。
+3. 若 SmartScreen 提示，选择“更多信息 → 仍要运行”（当前版本未签名，仅用于内测）。
+
+### Android
+
+1. 下载 `KotobaPath-Android.apk`。
+2. 在设备上允许安装未知来源应用。
+3. 安装并启动；当前 APK 使用 Android Debug 证书签名，仅用于内测，不能作为商店发布包。
+
+## 已知限制
+
+- 全部日语内容为 AI 种子样稿，尚未经过日语教师或母语编辑逐条审核；审校状态初始为全部 `pending`。
+- 没有语音识别、自动发音评分或声调/音节级反馈；跟读录音的实际麦克风录放需在 Windows 与 Android 真机人工验证。
+- 多轮对话为固定选项反馈，不是自由角色互换、开放交流或 AI 陪练。
+- 只有本地存储与手动备份迁移，没有账号、云同步或自动冲突合并。
+- Android 未做真机/模拟器运行测试；Windows 已验证启动与页面渲染，但无交互式麦克风验证。
+- Android Debug 签名、Windows 未签名；未上架应用商店，无隐私政策与多语言界面。
+- 当前内容规模为 200 场景 / 190 词汇 / 142 假名 / 13 对话，未达到设计计划中后期 800–1200 词等目标。
+
+## 验证
+
+- `flutter analyze`：No issues found
+- `flutter test`：8 项通过
+- `tools/build_release.ps1`：端到端运行成功
+- Windows zip：解压后启动，窗口响应正常
+- `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）
+- Android APK：`aapt` 核对包名 `com.kotobapath.kotobapath`、应用名「言路 KotobaPath」、minSdk 24 / targetSdk 36、`RECORD_AUDIO` 权限、Flutter 资源与三 ABI 引擎库
+
+## 反馈
+
+请通过 GitHub Issues 反馈问题，并附上平台、复现步骤与预期结果。内容纠错请尽量指出场景/对话 ID、原句、建议说法与依据。
