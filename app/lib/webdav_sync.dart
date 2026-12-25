@@ -10,6 +10,12 @@ class WebDavException implements Exception {
   String toString() => message;
 }
 
+class WebDavFile {
+  final String text;
+  final String? etag;
+  WebDavFile(this.text, this.etag);
+}
+
 class WebDavSyncService {
   final http.Client _client;
   WebDavSyncService({http.Client? client}) : _client = client ?? http.Client();
@@ -48,17 +54,24 @@ class WebDavSyncService {
     required String username,
     required String password,
     required String jsonText,
+    String? ifMatch,
   }) async {
     final uri = parseUrl(url);
+    final headers = _headers(username, password, contentType: 'application/json; charset=utf-8');
+    if (ifMatch != null && ifMatch.isNotEmpty) headers['If-Match'] = ifMatch;
     final resp = await _client
-        .put(uri, headers: _headers(username, password, contentType: 'application/json; charset=utf-8'), body: utf8.encode(jsonText))
+        .put(uri, headers: headers, body: utf8.encode(jsonText))
         .timeout(const Duration(seconds: 45));
+    if (resp.statusCode == 412) {
+      throw WebDavException('远端文件已被其他设备修改（HTTP 412）。本次未写入，请重新合并同步。');
+    }
     if (resp.statusCode < 200 || resp.statusCode >= 300) {
       throw WebDavException(_friendly(resp.statusCode));
     }
   }
 
-  Future<String> download({
+  /// 读取远端文件；404 返回 null（表示尚未创建备份）。
+  Future<WebDavFile?> fetch({
     required String url,
     required String username,
     required String password,
@@ -67,12 +80,21 @@ class WebDavSyncService {
     final resp = await _client
         .get(uri, headers: _headers(username, password))
         .timeout(const Duration(seconds: 45));
-    if (resp.statusCode != 200) {
-      throw WebDavException(_friendly(resp.statusCode));
-    }
+    if (resp.statusCode == 404) return null;
+    if (resp.statusCode != 200) throw WebDavException(_friendly(resp.statusCode));
     final text = utf8.decode(resp.bodyBytes, allowMalformed: true);
-    if (text.trim().isEmpty) throw WebDavException('远端文件为空，无法恢复。');
-    return text;
+    if (text.trim().isEmpty) throw WebDavException('远端文件为空，无法同步。');
+    return WebDavFile(text, resp.headers['etag']);
+  }
+
+  Future<String> download({
+    required String url,
+    required String username,
+    required String password,
+  }) async {
+    final file = await fetch(url: url, username: username, password: password);
+    if (file == null) throw WebDavException('远端文件不存在（首次使用请先上传备份）。');
+    return file.text;
   }
 
   Future<String> probe({

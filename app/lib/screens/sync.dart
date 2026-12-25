@@ -1,4 +1,6 @@
-// WebDAV 云备份页面：手动上传/下载完整备份，不作自动冲突合并
+// WebDAV 云备份页面：手动上传/下载与带合并的同步
+import 'dart:convert';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
@@ -79,6 +81,45 @@ class _SyncPageState extends State<SyncPage> {
     return result == true;
   }
 
+  Future<void> _mergeSync() async {
+    if (busy) return;
+    final ok = await _confirm(
+      '合并并同步？',
+      '将读取远端备份，与本机进度按规则合并，然后把合并结果写回远端。学习目标、时长、偏好、外观等设置以本机为准。',
+    );
+    if (!ok) return;
+    setState(() => busy = true);
+    try {
+      final remote = await service.fetch(url: url.text, username: user.text.trim(), password: password.text);
+      if (remote == null) {
+        await service.upload(url: url.text, username: user.text.trim(), password: password.text, jsonText: widget.state.exportBackup());
+        _setNotice('远端尚无备份，已上传本机备份。');
+        return;
+      }
+      final merged = widget.state.mergedBackup(remote.text);
+      final text = const JsonEncoder.withIndent('  ').convert(merged);
+      await service.upload(
+        url: url.text,
+        username: user.text.trim(),
+        password: password.text,
+        jsonText: text,
+        ifMatch: remote.etag,
+      );
+      final error = widget.state.applyBackupMap(merged);
+      if (error != null) {
+        _setNotice(error, error: true);
+      } else {
+        _setNotice(remote.etag == null || remote.etag!.isEmpty
+            ? '合并同步成功（远端未提供 ETag，无法检测并发修改）。'
+            : '合并同步成功：已合并本机与远端，并写回远端。');
+      }
+    } catch (e) {
+      _setNotice(e is FormatException ? '远端备份格式不正确，无法合并。' : _friendlyError(e), error: true);
+    } finally {
+      if (mounted) setState(() => busy = false);
+    }
+  }
+
   Future<void> _upload() async {
     if (busy) return;
     final ok = await _confirm(
@@ -135,7 +176,7 @@ class _SyncPageState extends State<SyncPage> {
             padding: const EdgeInsets.fromLTRB(18, 6, 18, 28),
             children: [
               const NoticeBanner(
-                '这是手动远端备份/恢复，不是自动双向同步，不做冲突合并。上传会覆盖远端文件；下载恢复会覆盖本机数据。密码只在当前页面使用，不保存、不进入备份。',
+                '这是手动远端备份/恢复与合并同步，不是自动定时同步。上传会覆盖远端文件；下载恢复会覆盖本机数据；合并同步会按规则合并后写回。密码只在当前页面使用，不保存、不进入备份。',
                 warn: true,
               ),
               const SizedBox(height: 14),
@@ -193,6 +234,14 @@ class _SyncPageState extends State<SyncPage> {
                 ),
               ),
               const SizedBox(height: 14),
+              const SizedBox(height: 12),
+              FilledButton.icon(
+                onPressed: busy ? null : _mergeSync,
+                icon: const Icon(Icons.sync_rounded, size: 19),
+                label: const Text('合并并同步（推荐）'),
+                style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(48)),
+              ),
+              const SizedBox(height: 10),
               Row(
                 children: [
                   Expanded(
@@ -230,7 +279,7 @@ class _SyncPageState extends State<SyncPage> {
               ],
               const SizedBox(height: 14),
               const NoticeBanner(
-                '当前限制：只有本机整包备份/恢复，没有账号体系、后台自动同步、定时同步、字段级合并或冲突解决。多设备同时修改时，后上传者会覆盖先上传者。',
+                '合并规则（尽力而为，不是无损 CRDT）：场景/假名/单词进度按最近学习时间选取；收藏与完成对话取并集；跟读自评取较高档；审校意见取更新时间较新者；每日学习量与累计计数取较大值；学习设置以本机为准。仍没有后台自动同步；合并期间若远端被其他设备修改，服务器返回 HTTP 412 时本次写入会中止，需要重新合并。',
               ),
             ],
           ),

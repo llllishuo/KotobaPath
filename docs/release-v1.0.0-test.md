@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `9d4ff4baa50429104be8b99de6ac93931a5b04bc41020a021166ca929d1918dd` |
-| Android | `KotobaPath-Android.apk` | `fdd267d67dd059df67c634a9273a62fa5cac3f99599056fa2ede1f7319d1e259` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `9e4bfce1611df6714e507a75f55dedab3d8b708a59c4952a3d21458318cf872b` |
+| Android | `KotobaPath-Android.apk` | `70b555c68102821d878dacf9bead6d5188e8b5cb9a902912fae2e9fe00361046` |
 
 校验命令（PowerShell）：
 
@@ -29,7 +29,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 口语跟读：听范例 / 慢速、录音、回听、三档自评（不是自动发音评分；录音离页删除、不上传）；新增实验性语音识别检查，与参考句做字面相似度比对。
 - 假名、词汇、听音、输入、语体判断、语义理解、综合与间隔复习。
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
-- WebDAV 远端备份/恢复（实验）：兼容 Nextcloud/群晖等标准 WebDAV，可测试连接、上传和恢复；密码不持久化；当前为手动整包备份，不做自动同步/冲突合并。
+- WebDAV 远端备份/恢复（实验）：兼容 Nextcloud/群晖等标准 WebDAV，可测试连接、上传和恢复；新增“合并并同步”：按规则合并后写回，ETag/If-Match 并发保护（远端变化时 HTTP 412 中止）；密码不持久化；学习设置以本机为准；不是无损 CRDT，无后台自动同步。
 - 应用内审校模式：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
 - Windows 与 Android Release 构建脚本，可复现生成安装包与校验值。
 - Android 发布签名配置：当前内测 APK 使用项目本地发布密钥（证书 DN：`CN=KotobaPath, OU=Learning, O=KotobaPath, L=Beijing, ST=Beijing, C=CN`），不再是 Android Debug 证书；密钥与密码不提交仓库，需所有者离线备份。
@@ -53,7 +53,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 全部日语内容为 AI 种子样稿，尚未经过日语教师或母语编辑逐条审核；审校状态初始为全部 `pending`。
 - 没有声学/音素级发音评分或声调/音节级反馈；只有实验性语音识别字面相似度。识别依赖系统语音服务与日语语言包，Windows 支持为 beta；跟读录音与识别的实际麦克风录放需在 Windows 与 Android 真机人工验证。
 - 多轮对话为固定选项反馈，不是自由角色互换、开放交流或 AI 陪练。
-- 只有本地备份与手动 WebDAV 整包备份/恢复，没有账号、后台自动云同步或自动冲突合并。
+- 只有本地备份、WebDAV 手动备份/恢复与带 ETag 的尽力合并同步，没有账号、后台自动云同步、冲突询问界面或无损合并。
 - Android 未做真机/模拟器运行测试；Windows 已验证启动与页面渲染，但无交互式麦克风验证。
 - Android 已使用项目本地发布密钥内测签名，但密钥未提交、未完成离线备份与 Play 上传密钥配置；Windows 未签名；未上架应用商店，无隐私政策与多语言界面。
 - 当前内容规模为 200 场景 / 190 词汇 / 142 假名 / 13 对话，未达到设计计划中后期 800–1200 词等目标。
@@ -61,7 +61,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 ## 验证
 
 - `flutter analyze`：No issues found
-- `flutter test`：14 项通过
+- `flutter test`：15 项通过
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
 - `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）

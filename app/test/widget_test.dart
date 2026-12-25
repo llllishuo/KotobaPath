@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:kotobapath/app_state.dart';
+import 'package:kotobapath/backup_merge.dart';
 import 'package:kotobapath/exercises.dart';
 import 'package:kotobapath/main.dart';
 import 'package:kotobapath/models.dart';
@@ -242,7 +243,7 @@ void main() {
       }
       if (request.method == 'GET') {
         if (stored == null) return http.Response('', 404);
-        return http.Response(stored!, 200, headers: {'content-type': 'application/json; charset=utf-8'});
+        return http.Response(stored!, 200, headers: {'content-type': 'application/json; charset=utf-8', 'etag': '"v1"'});
       }
       return http.Response('', 405);
     });
@@ -253,9 +254,65 @@ void main() {
     expect(stored, '{"a":1}');
     expect(requests.first.headers['authorization'], 'Basic ${base64Encode(utf8.encode('u:p'))}');
     expect(await service.download(url: url, username: 'u', password: 'p'), '{"a":1}');
+    final file = await service.fetch(url: url, username: 'u', password: 'p');
+    expect(file!.etag, '"v1"');
+    await service.upload(url: url, username: 'u', password: 'p', jsonText: '{"a":2}', ifMatch: file.etag);
+    expect(requests.last.headers['if-match'], '"v1"');
+    expect(stored, '{"a":2}');
     final probe = await service.probe(url: url, username: 'u', password: 'p');
     expect(probe, contains('连接成功'));
     service.close();
+  });
+
+  test('backup merge keeps newest progress, unions collections, local settings', () {
+    final local = {
+      'schema': 1,
+      'settings': {'goal': '日常生活', 'dailyMinutes': 15},
+      'progress': {
+        'a': {'box': 2, 'correct': 3, 'wrong': 0, 'last': '2026-12-20T10:00:00Z'},
+        'b': {'box': 1, 'correct': 1, 'wrong': 0, 'last': '2026-12-19T10:00:00Z'},
+        'onlyLocal': {'box': 1, 'correct': 1, 'wrong': 0},
+      },
+      'favorites': ['d1'],
+      'completedDialogues': ['dlg1'],
+      'shadowingRatings': {'k1': 2},
+      'reviewStatuses': {'s1': 'pending', 's2': 'needs-change'},
+      'reviewComments': {'s1': '', 's2': '本机意见'},
+      'reviewUpdated': {'s1': '2026-12-20T00:00:00Z', 's2': '2026-12-20T00:00:00Z'},
+      'studyLog': {'2026-12-20': 5},
+      'totalAnswered': 10,
+      'totalCorrect': 8,
+    };
+    final remote = {
+      'schema': 1,
+      'settings': {'goal': '旅行日语', 'dailyMinutes': 30},
+      'progress': {
+        'a': {'box': 4, 'correct': 9, 'wrong': 1, 'last': '2026-12-18T10:00:00Z'},
+        'b': {'box': 5, 'correct': 8, 'wrong': 1, 'last': '2026-12-21T10:00:00Z'},
+      },
+      'favorites': ['d2'],
+      'completedDialogues': ['dlg2'],
+      'shadowingRatings': {'k1': 1, 'k2': 2},
+      'reviewStatuses': {'s1': 'approved', 's2': 'approved'},
+      'reviewComments': {'s1': 'ok', 's2': '远端意见'},
+      'reviewUpdated': {'s1': '2026-12-21T00:00:00Z', 's2': '2026-12-21T00:00:00Z'},
+      'studyLog': {'2026-12-20': 9},
+      'totalAnswered': 12,
+      'totalCorrect': 10,
+    };
+    final merged = mergeBackupMaps(local, remote);
+    expect(merged['settings'], local['settings']);
+    expect(merged['progress']['a']['box'], 2);
+    expect(merged['progress']['b']['box'], 5);
+    expect((merged['progress'] as Map).containsKey('onlyLocal'), isTrue);
+    expect(merged['favorites'], ['d1', 'd2']);
+    expect(merged['completedDialogues'], ['dlg1', 'dlg2']);
+    expect(merged['shadowingRatings'], {'k1': 2, 'k2': 2});
+    expect(merged['reviewStatuses']['s2'], 'approved');
+    expect(merged['reviewComments']['s2'], '远端意见');
+    expect(merged['studyLog'], {'2026-12-20': 9});
+    expect(merged['totalAnswered'], 12);
+    expect(merged['totalCorrect'], 10);
   });
 
   testWidgets('sync page renders the manual WebDAV backup controls', (tester) async {
@@ -266,6 +323,7 @@ void main() {
     expect(find.text('测试连接'), findsOneWidget);
     expect(find.text('上传备份'), findsOneWidget);
     expect(find.text('下载并恢复'), findsOneWidget);
+    expect(find.text('合并并同步（推荐）'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 1));
   });

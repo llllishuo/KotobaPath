@@ -6,6 +6,7 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'backup_merge.dart';
 import 'models.dart';
 
 class AppSettings {
@@ -572,9 +573,18 @@ class AppState extends ChangeNotifier {
 
   String exportBackup() => const JsonEncoder.withIndent('  ').convert(backupJson());
 
-  String? importBackup(String text) {
+  /// 计算本机备份与远端备份的合并结果，但不改动本机状态。
+  Map<String, dynamic> mergedBackup(String remoteText) {
+    final map = jsonDecode(remoteText) as Map<String, dynamic>;
+    if (map['schema'] is! int || map['progress'] is! Map) {
+      throw const FormatException('远端备份格式不正确：缺少 schema 或 progress。');
+    }
+    return mergeBackupMaps(backupJson(), map);
+  }
+
+  /// 应用一份已校验/已合并的备份映射，返回 null 表示成功。
+  String? applyBackupMap(Map<String, dynamic> map) {
     try {
-      final map = jsonDecode(text) as Map<String, dynamic>;
       if (map['schema'] is! int || map['progress'] is! Map) return '备份格式不正确：缺少 schema 或 progress。';
       final p = map['progress'] as Map<String, dynamic>;
       final parsed = <String, StudyProgress>{};
@@ -595,6 +605,15 @@ class AppState extends ChangeNotifier {
       notifyListeners();
       _saveSoon();
       return null;
+    } catch (_) {
+      return '无法解析备份：请确认内容是完整 JSON。';
+    }
+  }
+
+  String? importBackup(String text) {
+    try {
+      final map = jsonDecode(text) as Map<String, dynamic>;
+      return applyBackupMap(map);
     } catch (_) {
       return '无法解析备份：请确认粘贴的是完整 JSON。';
     }
