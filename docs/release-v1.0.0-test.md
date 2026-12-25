@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `cab6f20646e2c8b5c67b06068d747de3b07c5357cddd795648caf92b8f3c04d8` |
-| Android | `KotobaPath-Android.apk` | `445b0547cf602ca6a477053e24f85ee49fafef335a706abd2b7d597d048820b1` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `cd3692427b69b8597f70cf244531dffb86b19c1b68707b24043a2259d1f6d887` |
+| Android | `KotobaPath-Android.apk` | `377b144297d4a4f09d1f4ed30f7e5d0dce191d93b8fb024cb7bb858cebe03f97` |
 
 校验命令（PowerShell）：
 
@@ -25,6 +25,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 38 个领域、200 个场景单元（另含 10 个综合功能场景），每个场景含礼貌/敬语与普通/随意路线。
 - 13 段多轮情景对话（41 轮），支持错误反馈、隐藏中文和无字幕挑战。
 - 整句听写：只播放音频与场合线索、要求写出完整句子；支持重复播放，纳入场景语体复习与综合挑战。
+- 学习偏好实际参与计划：听力优先 → 听音/听写；键盘输入 → 回忆/听写；均衡 → 混合题型。
 - 口语跟读：听范例 / 慢速、录音、回听、三档自评（不是自动发音评分；录音离页删除、不上传）。
 - 假名、词汇、听音、输入、语体判断、语义理解、综合与间隔复习。
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
@@ -58,7 +59,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 ## 验证
 
 - `flutter analyze`：No issues found
-- `flutter test`：9 项通过
+- `flutter test`：10 项通过
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
 - `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）

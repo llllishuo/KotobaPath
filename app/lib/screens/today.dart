@@ -64,7 +64,7 @@ class TodayPage extends StatelessWidget {
                     children: [
                       Text('${_greeting()}，欢迎回来', style: theme.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800)),
                       const SizedBox(height: 4),
-                      Text('${_dateText()} · 目标：${state.settings.goal}', style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+                      Text('${_dateText()} · 目标：${state.settings.goal}${state.settings.preference == '均衡' ? '' : ' · 偏好：${state.settings.preference}'}', style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
                     ],
                   ),
                 ),

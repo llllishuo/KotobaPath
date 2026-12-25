@@ -87,6 +87,32 @@ void main() {
     expect(session.every((x) => x.kind == ExerciseKind.dictation && x.isInput), isTrue);
   });
 
+  test('learning preference changes the practice mix', () {
+    final s = repo.scenes.first;
+    final balanced = ExerciseFactory(repo, seed: 1).sceneSession(s, compact: true);
+    final listening = ExerciseFactory(repo, seed: 1).sceneSession(s, compact: true, preference: '听力优先');
+    final keyboard = ExerciseFactory(repo, seed: 1).sceneSession(s, compact: true, preference: '键盘输入');
+    expect(balanced.map((e) => e.kind).toSet(), {
+      ExerciseKind.registerChoice,
+      ExerciseKind.meaningChoice,
+      ExerciseKind.recall,
+    });
+    expect(listening.map((e) => e.kind).toSet(), {
+      ExerciseKind.registerChoice,
+      ExerciseKind.listening,
+      ExerciseKind.dictation,
+    });
+    expect(keyboard.map((e) => e.kind).toSet(), {
+      ExerciseKind.registerChoice,
+      ExerciseKind.recall,
+      ExerciseKind.dictation,
+    });
+    for (var i = 0; i < 12; i++) {
+      final e = ExerciseFactory(repo, seed: i).exerciseForKey(s.politeKey, preference: '听力优先');
+      expect(e!.kind, anyOf(ExerciseKind.listening, ExerciseKind.dictation));
+    }
+  });
+
   testWidgets('onboarding starts daily plan and all main tabs render', (tester) async {
     final state = AppState.memory(repo);
     await tester.pumpWidget(KotobaApp(repo: repo, state: state));

@@ -217,16 +217,31 @@ class ExerciseFactory {
     );
   }
 
-  List<Exercise> sceneSession(Scene s, {bool compact = false}) {
+  List<Exercise> sceneSession(Scene s, {bool compact = false, String preference = '均衡'}) {
+    if (compact) {
+      final list = <Exercise>[registerChoice(s)];
+      if (preference == '听力优先') {
+        list.add(listening(s, s.formal, s.politeKey));
+        list.add(dictation(s, s.formal, s.politeKey));
+      } else if (preference == '键盘输入') {
+        list.add(recall(s, s.formal, s.politeKey));
+        list.add(dictation(s, s.formal, s.politeKey));
+      } else {
+        list.add(meaningChoice(s, s.formal, s.politeKey));
+        list.add(recall(s, s.formal, s.politeKey));
+      }
+      list.shuffle(_rng);
+      return list;
+    }
     final list = <Exercise>[
       registerChoice(s),
       meaningChoice(s, s.formal, s.politeKey),
-      if (!compact) meaningChoice(s, s.casual, s.casualKey),
+      meaningChoice(s, s.casual, s.casualKey),
       recall(s, s.formal, s.politeKey),
-      if (!compact) recall(s, s.casual, s.casualKey),
-      if (!compact) listening(s, s.formal, s.politeKey),
-      if (!compact) dictation(s, s.formal, s.politeKey),
-      if (!compact) dictation(s, s.casual, s.casualKey),
+      recall(s, s.casual, s.casualKey),
+      listening(s, s.formal, s.politeKey),
+      dictation(s, s.formal, s.politeKey),
+      dictation(s, s.casual, s.casualKey),
     ];
     list.shuffle(_rng);
     return list;
@@ -318,13 +333,13 @@ class ExerciseFactory {
     }
     final out = <Exercise>[];
     for (final key in keys) {
-      final e = exerciseForKey(key);
+      final e = exerciseForKey(key, preference: state.settings.preference);
       if (e != null) out.add(e);
     }
     return out;
   }
 
-  Exercise? exerciseForKey(String key) {
+  Exercise? exerciseForKey(String key, {String preference = '均衡'}) {
     if (key.startsWith('scene:')) {
       final parts = key.split(':');
       if (parts.length < 4) return null;
@@ -334,9 +349,15 @@ class ExerciseFactory {
       final formal = parts.last == 'p';
       final v = formal ? s.formal : s.casual;
       final tracked = formal ? s.politeKey : s.casualKey;
-      return _rng.nextInt(3) == 0
-          ? dictation(s, v, tracked)
-          : (_rng.nextBool() ? meaningChoice(s, v, tracked) : recall(s, v, tracked));
+      if (preference == '听力优先') {
+        return _rng.nextInt(5) == 0 ? listening(s, v, tracked) : dictation(s, v, tracked);
+      }
+      if (preference == '键盘输入') {
+        return _rng.nextInt(5) == 0 ? recall(s, v, tracked) : dictation(s, v, tracked);
+      }
+      final r = _rng.nextInt(5);
+      if (r == 0) return dictation(s, v, tracked);
+      return _rng.nextBool() ? meaningChoice(s, v, tracked) : recall(s, v, tracked);
     }
     if (key.startsWith('kana:')) {
       final k = repo.kanaById(key);
@@ -359,7 +380,7 @@ class ExerciseFactory {
         final scenes = state.nextNewScenes(task.count);
         final out = <Exercise>[];
         for (final s in scenes) {
-          out.addAll(sceneSession(s, compact: true));
+          out.addAll(sceneSession(s, compact: true, preference: state.settings.preference));
         }
         return out;
       case 'kana':
@@ -399,24 +420,28 @@ class ExerciseFactory {
   List<Exercise> mixedSession(AppState state, int count) {
     final out = <Exercise>[];
     final pool = repo.scenes.toList()..shuffle(_rng);
+    final preference = state.settings.preference;
     var i = 0;
     while (out.length < count && i < pool.length) {
       final s = pool[i++];
       final r = _rng.nextInt(100);
-      if (r < 28) {
+      Exercise sceneVariant() {
+        final formal = _rng.nextBool();
+        final v = formal ? s.formal : s.casual;
+        final key = formal ? s.politeKey : s.casualKey;
+        if (preference == '听力优先') {
+          return r < 55 ? listening(s, v, key) : dictation(s, v, key);
+        }
+        if (preference == '键盘输入') {
+          return r < 55 ? recall(s, v, key) : dictation(s, v, key);
+        }
+        return r < 55 ? meaningChoice(s, v, key) : recall(s, v, key);
+      }
+
+      if (r < 18) {
         out.add(registerChoice(s));
-      } else if (r < 52) {
-        final formal = _rng.nextBool();
-        final v = formal ? s.formal : s.casual;
-        out.add(meaningChoice(s, v, formal ? s.politeKey : s.casualKey));
-      } else if (r < 72) {
-        final formal = _rng.nextBool();
-        final v = formal ? s.formal : s.casual;
-        out.add(recall(s, v, formal ? s.politeKey : s.casualKey));
       } else if (r < 88) {
-        final formal = _rng.nextBool();
-        final v = formal ? s.formal : s.casual;
-        out.add(dictation(s, v, formal ? s.politeKey : s.casualKey));
+        out.add(sceneVariant());
       } else {
         out.add(kanaExercise(repo.kana[_rng.nextInt(repo.kana.length)], repo.kana));
       }

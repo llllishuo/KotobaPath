@@ -162,6 +162,9 @@ class _OnboardingPageState extends State<OnboardingPage> {
                           );
                         }).toList(),
                       ),
+                      const SizedBox(height: 6),
+                      Text('听力优先会增加听音与听写；键盘输入会增加拼写与听写。两种偏好都会保留场景语体判断。',
+                          style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.4)),
                       const SizedBox(height: 18),
                       const NoticeBanner(
                         '当前内置的是 38 个领域、200 个场景单元的种子内容（A 模式：AI 样稿）。敬语、方言、医疗、法律和灾害场景正式发布前仍需日语母语审校；应用会保留待审标记。',

@@ -293,7 +293,7 @@ class AppState extends ChangeNotifier {
       DailyTask(
         id: 'scenes',
         title: '新场景',
-        subtitle: '按「${settings.goal}」优先挑 $newCount 个未学场景',
+        subtitle: '按「${settings.goal}」优先挑 $newCount 个未学场景${settings.preference == '均衡' ? '' : ' · ${settings.preference}'}',
         count: newCount,
         kind: 'scenes',
       ),
