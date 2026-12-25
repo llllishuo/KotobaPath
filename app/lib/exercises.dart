@@ -9,6 +9,7 @@ enum ExerciseKind {
   meaningChoice,
   recall,
   listening,
+  dictation,
   kanaToRomaji,
   romajiToKana,
   wordMeaning,
@@ -199,6 +200,23 @@ class ExerciseFactory {
     );
   }
 
+  /// 整句听写：只给音频和场合线索，要求写出完整的日语句子。
+  Exercise dictation(Scene s, SceneVariant v, String trackingKey) {
+    return Exercise(
+      id: '${s.id}:dictation:$trackingKey:${_rng.nextInt(1 << 30)}',
+      kind: ExerciseKind.dictation,
+      prompt: '整句听写：点击播放，写下你听到的完整句子。',
+      context: v.context,
+      answer: v.jp,
+      accepted: [v.jp.replaceAll('。', ''), v.jp.replaceAll('？', ''), v.jp.replaceAll('！', '')],
+      explanation: '听写原句（${v.label}）：${v.jp}\n中文：${v.cn}\n${s.note}',
+      trackingKey: trackingKey,
+      audioText: v.jp,
+      hint: '${v.label} · ${v.style} · 句长 ${v.jp.characters} 字 · 先听整句，再按语块写。',
+      isInput: true,
+    );
+  }
+
   List<Exercise> sceneSession(Scene s, {bool compact = false}) {
     final list = <Exercise>[
       registerChoice(s),
@@ -207,6 +225,8 @@ class ExerciseFactory {
       recall(s, s.formal, s.politeKey),
       if (!compact) recall(s, s.casual, s.casualKey),
       if (!compact) listening(s, s.formal, s.politeKey),
+      if (!compact) dictation(s, s.formal, s.politeKey),
+      if (!compact) dictation(s, s.casual, s.casualKey),
     ];
     list.shuffle(_rng);
     return list;
@@ -314,7 +334,9 @@ class ExerciseFactory {
       final formal = parts.last == 'p';
       final v = formal ? s.formal : s.casual;
       final tracked = formal ? s.politeKey : s.casualKey;
-      return _rng.nextBool() ? meaningChoice(s, v, tracked) : recall(s, v, tracked);
+      return _rng.nextInt(3) == 0
+          ? dictation(s, v, tracked)
+          : (_rng.nextBool() ? meaningChoice(s, v, tracked) : recall(s, v, tracked));
     }
     if (key.startsWith('kana:')) {
       final k = repo.kanaById(key);
@@ -360,6 +382,15 @@ class ExerciseFactory {
     }).toList();
   }
 
+  List<Exercise> dictationSession(int count) {
+    final pool = repo.scenes.toList()..shuffle(_rng);
+    return pool.take(count).map((s) {
+      final formal = _rng.nextBool();
+      final v = formal ? s.formal : s.casual;
+      return dictation(s, v, formal ? s.politeKey : s.casualKey);
+    }).toList();
+  }
+
   List<Exercise> registerSession(int count) {
     final pool = repo.scenes.toList()..shuffle(_rng);
     return pool.take(count).map((s) => registerChoice(s)).toList();
@@ -372,16 +403,20 @@ class ExerciseFactory {
     while (out.length < count && i < pool.length) {
       final s = pool[i++];
       final r = _rng.nextInt(100);
-      if (r < 35) {
+      if (r < 28) {
         out.add(registerChoice(s));
-      } else if (r < 65) {
+      } else if (r < 52) {
         final formal = _rng.nextBool();
         final v = formal ? s.formal : s.casual;
         out.add(meaningChoice(s, v, formal ? s.politeKey : s.casualKey));
-      } else if (r < 85) {
+      } else if (r < 72) {
         final formal = _rng.nextBool();
         final v = formal ? s.formal : s.casual;
         out.add(recall(s, v, formal ? s.politeKey : s.casualKey));
+      } else if (r < 88) {
+        final formal = _rng.nextBool();
+        final v = formal ? s.formal : s.casual;
+        out.add(dictation(s, v, formal ? s.politeKey : s.casualKey));
       } else {
         out.add(kanaExercise(repo.kana[_rng.nextInt(repo.kana.length)], repo.kana));
       }

@@ -38,6 +38,8 @@ class PracticePage extends StatelessWidget {
           () => _start(context, '场景语体', factory.registerSession(8))),
       _Mode('听音训练', '系统日语语音 · 辨义与语境', Icons.headphones_rounded, const Color(0xFF6A1B9A),
           () => _start(context, '听音训练', factory.listeningSession(6))),
+      _Mode('整句听写', '听日语写整句 · 拼写与语体', Icons.keyboard_alt_outlined, const Color(0xFF00695C),
+          () => _start(context, '整句听写', factory.dictationSession(6))),
       _Mode('综合挑战', '场景 + 假名混合 · 10 题', Icons.auto_awesome_rounded, const Color(0xFFC2185B),
           () => _start(context, '综合挑战', factory.mixedSession(state, 10))),
       _Mode('到期复习', '按间隔与薄弱项抽取', Icons.replay_rounded, const Color(0xFF00796B),

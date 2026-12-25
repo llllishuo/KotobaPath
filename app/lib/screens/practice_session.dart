@@ -50,6 +50,10 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
 
   bool get _isListening => current.kind == ExerciseKind.listening;
 
+  bool get _isDictation => current.kind == ExerciseKind.dictation;
+
+  bool get _isAudioPrompt => _isListening || _isDictation;
+
   bool get _canSubmit {
     if (submitted) return true;
     if (current.isInput) return controller.text.trim().isNotEmpty;
@@ -59,13 +63,14 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
   Future<void> _autoSpeak() async {
     if (widget.exercises.isEmpty) return;
     if (!widget.state.settings.ttsEnabled) {
-      if (_isListening && !showListenText) {
+      if (_isAudioPrompt && !showListenText) {
         setState(() => showListenText = true);
       }
       return;
     }
     if (current.audioText == null) return;
     if (current.kind == ExerciseKind.listening ||
+        current.kind == ExerciseKind.dictation ||
         current.kind == ExerciseKind.kanaToRomaji ||
         current.kind == ExerciseKind.romajiToKana) {
       await SpeechService.instance.speak(current.audioText!);
@@ -119,6 +124,8 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
         return '主动回忆 · 键盘输入';
       case ExerciseKind.listening:
         return '听音辨义';
+      case ExerciseKind.dictation:
+        return '整句听写 · 键盘输入';
       case ExerciseKind.kanaToRomaji:
         return '假名 → 读音';
       case ExerciseKind.romajiToKana:
@@ -204,6 +211,8 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
                     const SizedBox(height: 20),
                     if (e.kind == ExerciseKind.listening)
                       _buildListeningPrompt(context, theme, e)
+                    else if (e.kind == ExerciseKind.dictation)
+                      _buildDictationPrompt(context, theme, e)
                     else ...[
                       Text(e.prompt, style: theme.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800, height: 1.35)),
                       if (e.jp != null && e.kind != ExerciseKind.meaningChoice && e.kind != ExerciseKind.registerChoice) ...[
@@ -305,6 +314,45 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
             child: TextButton(
               onPressed: () => setState(() => showListenText = true),
               child: const Text('语音不可用？显示原句按阅读完成'),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _buildDictationPrompt(BuildContext context, ThemeData theme, Exercise e) {
+    final canShow = showListenText || !widget.state.settings.ttsEnabled;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(e.prompt, style: theme.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800, height: 1.35)),
+        const SizedBox(height: 14),
+        Center(
+          child: OutlinedButton.icon(
+            onPressed: () async {
+              final ok = await SpeechService.instance.speak(e.audioText ?? '');
+              if (!ok && context.mounted) {
+                setState(() => showListenText = true);
+                showSnack(context, '系统日语语音不可用，已显示原句；可先抄写再完成听写。');
+              }
+            },
+            icon: const Icon(Icons.volume_up_rounded),
+            label: const Text('播放 / 再听一次'),
+            style: OutlinedButton.styleFrom(minimumSize: const Size(220, 54)),
+          ),
+        ),
+        const SizedBox(height: 8),
+        Center(
+          child: Text(
+            canShow ? '原句（语音不可用时的替代）：${e.audioText ?? ''}' : '只听音频，不显示句子；可重复播放。',
+            style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+          ),
+        ),
+        if (!canShow)
+          Center(
+            child: TextButton(
+              onPressed: () => setState(() => showListenText = true),
+              child: const Text('语音不可用？显示原句按抄写完成'),
             ),
           ),
       ],

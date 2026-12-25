@@ -70,6 +70,23 @@ void main() {
     expect(checkExercise(e, text: '持ち帰り'), isFalse);
   });
 
+  test('dictation hides the sentence, uses audio, and checks typed text', () {
+    final s = repo.scenes.first;
+    final factory = ExerciseFactory(repo, seed: 7);
+    final e = factory.dictation(s, s.formal, s.politeKey);
+    expect(e.kind, ExerciseKind.dictation);
+    expect(e.isInput, isTrue);
+    expect(e.jp, isNull);
+    expect(e.audioText, s.formal.jp);
+    expect(e.prompt.contains('听写'), isTrue);
+    expect(checkExercise(e, text: s.formal.jp), isTrue);
+    expect(checkExercise(e, text: s.formal.jp.replaceAll('。', '')), isTrue);
+    expect(checkExercise(e, text: 'まったく違う文'), isFalse);
+    final session = factory.dictationSession(6);
+    expect(session.length, 6);
+    expect(session.every((x) => x.kind == ExerciseKind.dictation && x.isInput), isTrue);
+  });
+
   testWidgets('onboarding starts daily plan and all main tabs render', (tester) async {
     final state = AppState.memory(repo);
     await tester.pumpWidget(KotobaApp(repo: repo, state: state));

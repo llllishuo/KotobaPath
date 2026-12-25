@@ -529,6 +529,21 @@ class _SceneDetailPageState extends State<SceneDetailPage> {
               ),
               const SizedBox(height: 8),
               OutlinedButton.icon(
+                onPressed: () {
+                  final ex = [
+                    widget.factory.dictation(s, s.formal, s.politeKey),
+                    widget.factory.dictation(s, s.casual, s.casualKey),
+                  ];
+                  Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) => PracticeSessionPage(title: '${s.title} · 听写', exercises: ex, state: widget.state),
+                  ));
+                },
+                icon: const Icon(Icons.keyboard_alt_outlined),
+                label: const Text('听写这两句'),
+                style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(46)),
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
                 onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => ShadowingPage(repo: widget.repo, state: widget.state, initialScene: s, initialFormal: true),
                 )),
