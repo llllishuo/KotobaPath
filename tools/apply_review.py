@@ -22,7 +22,8 @@ curriculum = json.loads((CONTENT / "curriculum.json").read_text(encoding="utf-8"
 dialogues = json.loads((CONTENT / "dialogues.json").read_text(encoding="utf-8"))
 scene_ids = {s["id"] for s in curriculum["scenes"]}
 dialogue_ids = {d["id"] for d in dialogues["dialogues"]}
-all_ids = scene_ids | dialogue_ids
+word_ids = {w["id"] for w in curriculum["words"]}
+all_ids = scene_ids | dialogue_ids | word_ids
 
 if len(sys.argv) < 2:
     print("Usage: python tools/apply_review.py <review_result.json>")
@@ -71,6 +72,7 @@ for key in sorted(all_ids):
 
 scene_counts = Counter(normalized[k]["status"] for k in scene_ids)
 dialogue_counts = Counter(normalized[k]["status"] for k in dialogue_ids)
+word_counts = Counter(normalized[k]["status"] for k in word_ids)
 reviewer = data.get("reviewer", "")
 exported_at = data.get("exportedAt", "")
 
@@ -83,6 +85,7 @@ out = {
     "counts": {
         "scenes": dict(scene_counts),
         "dialogues": dict(dialogue_counts),
+        "words": dict(word_counts),
     },
     "decisions": normalized,
 }
@@ -101,6 +104,7 @@ lines = [
     "",
     f"- 场景：待审 {scene_counts.get('pending', 0)} / 通过 {scene_counts.get('approved', 0)} / 需修改 {scene_counts.get('needs-change', 0)}",
     f"- 对话：待审 {dialogue_counts.get('pending', 0)} / 通过 {dialogue_counts.get('approved', 0)} / 需修改 {dialogue_counts.get('needs-change', 0)}",
+    f"- 词汇：待审 {word_counts.get('pending', 0)} / 通过 {word_counts.get('approved', 0)} / 需修改 {word_counts.get('needs-change', 0)}",
     "",
     "> 只有明确标记为 approved 的条目才表示审校人认为通过；未出现在导出文件中的条目仍为 pending。本摘要不会自动修改课程内容。",
     "",
@@ -117,3 +121,4 @@ print("Wrote", REVIEW / "review_status.json")
 print("Wrote", REVIEW / "审校结果摘要.md")
 print("Scene status:", dict(scene_counts))
 print("Dialogue status:", dict(dialogue_counts))
+print("Word status:", dict(word_counts))

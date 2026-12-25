@@ -447,6 +447,9 @@ class AppState extends ChangeNotifier {
     for (final d in repo.dialogues) {
       yield d.id;
     }
+    for (final w in repo.words) {
+      yield w.id;
+    }
   }
 
   String reviewStatusOf(String key) => reviewStatuses[key] ?? 'pending';

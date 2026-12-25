@@ -199,14 +199,15 @@ void main() {
 
   test('review decisions default to pending and export explicitly', () {
     final state = AppState.memory(repo);
-    expect(state.reviewCount('pending'), repo.scenes.length + repo.dialogues.length);
+    final total = repo.scenes.length + repo.dialogues.length + repo.words.length;
+    expect(state.reviewCount('pending'), total);
     final id = repo.scenes.first.id;
     state.setReviewDecision(id, 'needs-change', '敬语方向需母语确认');
     expect(state.reviewCount('needs-change'), 1);
-    expect(state.reviewCount('pending'), repo.scenes.length + repo.dialogues.length - 1);
+    expect(state.reviewCount('pending'), total - 1);
     final exported = state.exportReviewJson();
     expect(exported['version'], 1);
-    expect((exported['decisions'] as Map).length, repo.scenes.length + repo.dialogues.length);
+    expect((exported['decisions'] as Map).length, total);
     expect(exported['decisions'][id]['status'], 'needs-change');
     expect(exported['decisions'][id]['comment'], '敬语方向需母语确认');
   });
@@ -228,6 +229,27 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(state.reviewStatusOf(scene.id), 'needs-change');
     expect(state.reviewComments[scene.id], '需要母语审校');
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('review mode can save a vocabulary decision', (tester) async {
+    final state = AppState.memory(repo);
+    final word = repo.words.first;
+    await tester.pumpWidget(MaterialApp(home: ReviewModePage(repo: repo, state: state)));
+    await tester.pump(const Duration(milliseconds: 300));
+    await tester.tap(find.text('词汇 190'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.textContaining(word.kanji).first);
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('保存审校决定'), findsOneWidget);
+    await tester.tap(find.text('需修改').last);
+    await tester.pump();
+    await tester.enterText(find.byType(TextField).last, '读音需确认');
+    await tester.tap(find.text('保存审校决定'));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(state.reviewStatusOf(word.id), 'needs-change');
+    expect(state.reviewComments[word.id], '读音需确认');
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 1));
   });

@@ -2,7 +2,7 @@
   "version": 1,
   "contentVersion": "0.3.0-seed",
   "reviewer": "",
-  "exportedAt": "2026-12-25T17:55:00+08:00",
+  "exportedAt": "2026-12-25T19:00:00+08:00",
   "validatedAt": "",
   "counts": {
     "scenes": {
@@ -10,6 +10,9 @@
     },
     "dialogues": {
       "pending": 13
+    },
+    "words": {
+      "pending": 190
     }
   },
   "decisions": {
@@ -1074,6 +1077,956 @@
       "updatedAt": ""
     },
     "scene:f01:9": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d01:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d01:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d01:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d01:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d01:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d02:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d02:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d02:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d02:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d02:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d03:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d03:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d03:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d03:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d03:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d04:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d04:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d04:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d04:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d04:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d05:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d05:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d05:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d05:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d05:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d06:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d06:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d06:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d06:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d06:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d07:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d07:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d07:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d07:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d07:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d08:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d08:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d08:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d08:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d08:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d09:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d09:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d09:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d09:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d09:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d10:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d10:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d10:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d10:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d10:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d11:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d11:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d11:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d11:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d11:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d12:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d12:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d12:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d12:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d12:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d13:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d13:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d13:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d13:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d13:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d14:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d14:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d14:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d14:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d14:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d15:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d15:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d15:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d15:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d15:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d16:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d16:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d16:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d16:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d16:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d17:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d17:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d17:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d17:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d17:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d18:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d18:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d18:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d18:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d18:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d19:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d19:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d19:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d19:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d19:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d20:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d20:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d20:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d20:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d20:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d21:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d21:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d21:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d21:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d21:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d22:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d22:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d22:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d22:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d22:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d23:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d23:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d23:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d23:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d23:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d24:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d24:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d24:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d24:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d24:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d25:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d25:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d25:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d25:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d25:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d26:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d26:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d26:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d26:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d26:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d27:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d27:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d27:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d27:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d27:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d28:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d28:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d28:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d28:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d28:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d29:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d29:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d29:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d29:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d29:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d30:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d30:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d30:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d30:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d30:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d31:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d31:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d31:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d31:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d31:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d32:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d32:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d32:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d32:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d32:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d33:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d33:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d33:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d33:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d33:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d34:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d34:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d34:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d34:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d34:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d35:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d35:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d35:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d35:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d35:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d36:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d36:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d36:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d36:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d36:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d37:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d37:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d37:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d37:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d37:5": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d38:1": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d38:2": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d38:3": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d38:4": {
+      "status": "pending",
+      "comment": "",
+      "updatedAt": ""
+    },
+    "word:d38:5": {
       "status": "pending",
       "comment": "",
       "updatedAt": ""

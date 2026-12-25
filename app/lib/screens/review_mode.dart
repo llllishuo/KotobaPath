@@ -61,10 +61,12 @@ class _ReviewModePageState extends State<ReviewModePage> {
     final theme = Theme.of(context);
     final sceneCount = widget.repo.scenes.length;
     final dialogueCount = widget.repo.dialogues.length;
+    final wordCount = widget.repo.words.length;
     final filteredScenes = widget.repo.scenes.where((s) => filter == 'all' || widget.state.reviewStatusOf(s.id) == filter).toList();
     final filteredDialogues = widget.repo.dialogues.where((d) => filter == 'all' || widget.state.reviewStatusOf(d.id) == filter).toList();
+    final filteredWords = widget.repo.words.where((w) => filter == 'all' || widget.state.reviewStatusOf(w.id) == filter).toList();
     return DefaultTabController(
-      length: 2,
+      length: 3,
       child: Scaffold(
         appBar: AppBar(
           title: const Text('内容审校（本地）'),
@@ -127,6 +129,7 @@ class _ReviewModePageState extends State<ReviewModePage> {
                   tabs: [
                     Tab(text: '场景 $sceneCount'),
                     Tab(text: '对话 $dialogueCount'),
+                    Tab(text: '词汇 $wordCount'),
                   ],
                 ),
                 Expanded(
@@ -134,6 +137,7 @@ class _ReviewModePageState extends State<ReviewModePage> {
                     children: [
                       _sceneList(theme, filteredScenes),
                       _dialogueList(theme, filteredDialogues),
+                      _wordList(theme, filteredWords),
                     ],
                   ),
                 ),
@@ -227,6 +231,41 @@ class _ReviewModePageState extends State<ReviewModePage> {
             id: d.id,
             title: '${d.title} · ${d.style}',
             reference: d.turns.map((t) => '${t.speaker}：${t.jp}\n${t.cn}').join('\n\n'),
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _wordList(ThemeData theme, List<WordItem> words) {
+    return ListView.builder(
+      padding: const EdgeInsets.fromLTRB(14, 8, 14, 24),
+      itemCount: words.length + 1,
+      itemBuilder: (context, i) {
+        if (i == 0) {
+          return const Padding(
+            padding: EdgeInsets.only(bottom: 10),
+            child: NoticeBanner(
+              '审校词汇时请检查：汉字写法、假名读音、中文释义、领域语境，以及是否存在多义、误译或读音不准确。',
+              warn: true,
+            ),
+          );
+        }
+        final w = words[i - 1];
+        final domainName = widget.repo.domainById(w.domainId)?.name ?? w.domainId;
+        final status = widget.state.reviewStatusOf(w.id);
+        final comment = widget.state.reviewComments[w.id] ?? '';
+        return _reviewCard(
+          key: w.id,
+          theme: theme,
+          title: '${w.kanji}（${w.kana}）',
+          subtitle: '$domainName · ${w.cn}',
+          status: status,
+          comment: comment,
+          onTap: () => _editDecision(
+            id: w.id,
+            title: '${w.kanji}（${w.kana}）',
+            reference: '汉字：${w.kanji}\n假名：${w.kana}\n中文：${w.cn}\n领域：$domainName\n\n检查：汉字写法、假名读音、中文释义、领域语境、多义与误译。',
           ),
         );
       },

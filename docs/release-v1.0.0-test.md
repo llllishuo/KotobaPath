@@ -8,8 +8,8 @@
 
 | 平台 | 文件 | SHA-256 |
 |---|---|---|
-| Windows x64 | `KotobaPath-Windows-x64.zip` | `9e4bfce1611df6714e507a75f55dedab3d8b708a59c4952a3d21458318cf872b` |
-| Android | `KotobaPath-Android.apk` | `70b555c68102821d878dacf9bead6d5188e8b5cb9a902912fae2e9fe00361046` |
+| Windows x64 | `KotobaPath-Windows-x64.zip` | `12400a1399f4cd048986a1b47cedefff23b0aabb23de73738327f024ab6cc752` |
+| Android | `KotobaPath-Android.apk` | `dcc66a15659c1acaf0c9c11410548b78a5fe3f3c524353c4594fafed1865829d` |
 
 校验命令（PowerShell）：
 
@@ -30,7 +30,7 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 - 假名、词汇、听音、输入、语体判断、语义理解、综合与间隔复习。
 - 每日学习计划、连续天数、一周节奏、薄弱项、本地备份/恢复。
 - WebDAV 远端备份/恢复（实验）：兼容 Nextcloud/群晖等标准 WebDAV，可测试连接、上传和恢复；新增“合并并同步”：按规则合并后写回，ETag/If-Match 并发保护（远端变化时 HTTP 412 中止）；密码不持久化；学习设置以本机为准；不是无损 CRDT，无后台自动同步。
-- 应用内审校模式：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
+- 应用内审校模式（场景 200 / 对话 13 / 词汇 190，共 403 项）：逐条“待审 / 通过 / 需修改”、审校意见、导出 JSON；`tools/apply_review.py` 校验并生成摘要。
 - Windows 与 Android Release 构建脚本，可复现生成安装包与校验值。
 - Android 发布签名配置：当前内测 APK 使用项目本地发布密钥（证书 DN：`CN=KotobaPath, OU=Learning, O=KotobaPath, L=Beijing, ST=Beijing, C=CN`），不再是 Android Debug 证书；密钥与密码不提交仓库，需所有者离线备份。
 
@@ -61,10 +61,10 @@ Get-FileHash .\KotobaPath-Android.apk -Algorithm SHA256
 ## 验证
 
 - `flutter analyze`：No issues found
-- `flutter test`：15 项通过
+- `flutter test`：16 项通过
 - `tools/build_release.ps1`：端到端运行成功
 - Windows zip：解压后启动，窗口响应正常
-- `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13）
+- `tools/apply_review.py`：全待审导出校验通过（场景 200、对话 13、词汇 190）
 - Android APK：`aapt` 核对包名 `com.kotobapath.kotobapath`、应用名「言路 KotobaPath」、minSdk 24 / targetSdk 36、`RECORD_AUDIO` 权限、Flutter 资源与三 ABI 引擎库；`apksigner verify` 确认签名证书 DN 为 `CN=KotobaPath`
 
 ## 反馈
