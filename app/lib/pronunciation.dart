@@ -1,7 +1,7 @@
 // 口语识别结果的字面相似度（不是声学/音素级发音评分）
 import 'exercises.dart';
 
-double pronunciationSimilarity(String target, String recognized) {
+double textSimilarity(String target, String recognized) {
   final a = normalizeAnswer(target);
   final b = normalizeAnswer(recognized);
   if (a.isEmpty || b.isEmpty) return 0;
@@ -22,6 +22,9 @@ double pronunciationSimilarity(String target, String recognized) {
   final longest = ar.length > br.length ? ar.length : br.length;
   return ((1 - distance / longest) * 1000).round() / 1000;
 }
+
+/// 语音识别的字面匹配度；不是发音评分。
+double pronunciationSimilarity(String target, String recognized) => textSimilarity(target, recognized);
 
 String similarityFeedback(double score) {
   if (score >= 0.8) return '识别文本与参考句高度接近。';

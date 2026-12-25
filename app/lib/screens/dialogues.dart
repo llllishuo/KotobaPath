@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../common.dart';
 import '../models.dart';
+import '../pronunciation.dart';
 import '../speech_service.dart';
 
 class DialogueListPage extends StatelessWidget {
@@ -131,6 +132,10 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
   int mistakes = 0;
   String? feedback;
   int? wrongChoice;
+  bool freeMode = false;
+  bool freeMistakeCounted = false;
+  double? freeSimilarity;
+  final TextEditingController freeController = TextEditingController();
   final List<_ChatMessage> messages = [];
   final ScrollController scrollController = ScrollController();
 
@@ -143,6 +148,7 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
   @override
   void dispose() {
     scrollController.dispose();
+    freeController.dispose();
     super.dispose();
   }
 
@@ -154,6 +160,9 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
     mistakes = 0;
     feedback = null;
     wrongChoice = null;
+    freeMistakeCounted = false;
+    freeSimilarity = null;
+    freeController.clear();
     messages.clear();
     if (d.turns.isNotEmpty) {
       final t = d.turns.first;
@@ -184,10 +193,17 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
       });
       return;
     }
+    _advanceWith(choice.text, choice.cn);
+  }
+
+  void _advanceWith(String learnerText, String learnerCn) {
     setState(() {
       feedback = null;
       wrongChoice = null;
-      messages.add(_ChatMessage(speaker: '你', jp: choice.text, cn: choice.cn, learner: true));
+      freeSimilarity = null;
+      freeMistakeCounted = false;
+      freeController.clear();
+      messages.add(_ChatMessage(speaker: '你', jp: learnerText, cn: learnerCn, learner: true));
       if (index + 1 >= d.turns.length) {
         finished = true;
       } else {
@@ -202,6 +218,41 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
       _speakCurrent();
     }
     _scrollToBottom();
+  }
+
+  void _submitFree() {
+    if (finished || !freeMode) return;
+    final input = freeController.text.trim();
+    if (input.isEmpty) {
+      showSnack(context, '请先输入你的日语回应。');
+      return;
+    }
+    final turn = d.turns[index];
+    final best = turn.choices.firstWhere((c) => c.correct);
+    final similarity = textSimilarity(best.text, input);
+    if (similarity >= 0.85) {
+      _advanceWith(input, best.cn);
+      return;
+    }
+    setState(() {
+      if (!freeMistakeCounted) {
+        mistakes++;
+        freeMistakeCounted = true;
+      }
+      freeSimilarity = similarity;
+      feedback = '参考表达：${best.text}\n字面相似度：${(similarity * 100).round()}%。系统只做字面比对，不判断语义等价；可修改后重试，或选择“不会，看参考并继续”。';
+    });
+  }
+
+  void _skipFree() {
+    if (finished || !freeMode) return;
+    final turn = d.turns[index];
+    final best = turn.choices.firstWhere((c) => c.correct);
+    if (!freeMistakeCounted) {
+      mistakes++;
+      freeMistakeCounted = true;
+    }
+    _advanceWith(best.text, best.cn);
   }
 
   void _scrollToBottom() {
@@ -220,6 +271,14 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
       appBar: AppBar(
         title: Text(d.title),
         actions: [
+          IconButton(
+            tooltip: freeMode ? '切换到选择模式' : '切换到自由回答模式',
+            onPressed: () => setState(() {
+              freeMode = !freeMode;
+              _reset();
+            }),
+            icon: Icon(freeMode ? Icons.list_alt_rounded : Icons.keyboard_alt_outlined),
+          ),
           IconButton(
             tooltip: hideCn ? '显示中文' : '隐藏中文',
             onPressed: () => setState(() => hideCn = !hideCn),
@@ -252,6 +311,7 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
                             icon: d.style.contains('普通') ? Icons.chat_bubble_outline_rounded : Icons.workspace_premium_rounded),
                         Pill(d.style, color: d.style.contains('普通') ? kTeal : kAmber),
                         Pill(finished ? '已完成' : '第 ${index + 1}/${d.turns.length} 轮', color: theme.colorScheme.onSurfaceVariant),
+                        Pill(freeMode ? '自由回答' : '选择回应', color: freeMode ? kAmber : kTeal, icon: freeMode ? Icons.keyboard_alt_outlined : Icons.touch_app_outlined),
                       ],
                     ),
                     const SizedBox(height: 8),
@@ -274,7 +334,7 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
                   boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.08), blurRadius: 16, offset: const Offset(0, -4))],
                 ),
                 padding: EdgeInsets.fromLTRB(16, 14, 16, 14 + MediaQuery.of(context).padding.bottom),
-                child: finished ? _completion(context, theme) : _choices(context, theme, turn!),
+                child: finished ? _completion(context, theme) : (freeMode ? _freeInput(context, theme) : _choices(context, theme, turn!)),
               ),
             ],
           ),
@@ -385,6 +445,74 @@ class _DialoguePlayerPageState extends State<DialoguePlayerPage> {
             ),
           ),
         ],
+      ],
+    );
+  }
+
+  Widget _freeInput(BuildContext context, ThemeData theme) {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Text('自由回答（参考比对）', style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+            const Spacer(),
+            Text('不是语义评分', style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+          ],
+        ),
+        const SizedBox(height: 4),
+        Text('请尽量用参考表达作答；系统只做字面相似度比对，不判断语义等价。',
+            style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.4)),
+        const SizedBox(height: 8),
+        TextField(
+          controller: freeController,
+          enabled: true,
+          autocorrect: false,
+          enableSuggestions: false,
+          textInputAction: TextInputAction.done,
+          onChanged: (_) {
+            if (feedback != null) setState(() => feedback = null);
+          },
+          onSubmitted: (_) => _submitFree(),
+          decoration: const InputDecoration(
+            hintText: '输入你的日语回应…',
+            contentPadding: EdgeInsets.symmetric(horizontal: 13, vertical: 12),
+            isDense: true,
+          ),
+        ),
+        if (feedback != null) ...[
+          const SizedBox(height: 8),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(11),
+            decoration: BoxDecoration(color: kAmber.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(12)),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Icon(Icons.lightbulb_outline_rounded, size: 18, color: kAmber),
+                const SizedBox(width: 7),
+                Expanded(child: Text(feedback!, style: theme.textTheme.bodySmall?.copyWith(height: 1.45))),
+              ],
+            ),
+          ),
+        ],
+        const SizedBox(height: 8),
+        Row(
+          children: [
+            TextButton.icon(
+              onPressed: _skipFree,
+              icon: const Icon(Icons.visibility_outlined, size: 18),
+              label: const Text('不会，看参考并继续'),
+            ),
+            const Spacer(),
+            FilledButton.icon(
+              onPressed: _submitFree,
+              icon: const Icon(Icons.send_rounded, size: 18),
+              label: const Text('提交回答'),
+            ),
+          ],
+        ),
       ],
     );
   }

@@ -161,6 +161,24 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
   });
 
+  testWidgets('dialogue free-answer mode accepts the reference response', (tester) async {
+    final state = AppState.memory(repo);
+    state.settings.ttsEnabled = false;
+    final d = repo.dialogues.first;
+    await tester.pumpWidget(MaterialApp(home: DialoguePlayerPage(dialogue: d, state: state)));
+    await tester.pump(const Duration(milliseconds: 300));
+    await tester.tap(find.byTooltip('切换到自由回答模式'));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('自由回答（参考比对）'), findsOneWidget);
+    final correct = d.turns[0].choices.firstWhere((c) => c.correct);
+    await tester.enterText(find.byType(TextField), correct.text);
+    await tester.tap(find.text('提交回答'));
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text(d.turns[1].jp), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+  });
+
   testWidgets('shadowing page renders and records a self-rating', (tester) async {
     final state = AppState.memory(repo);
     state.settings.ttsEnabled = false;
